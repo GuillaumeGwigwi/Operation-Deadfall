@@ -1,0 +1,1297 @@
+[
+  {
+    "id": "FactionsBySchoolTable",
+    "title": "Factions by School",
+    "rows": [
+      [
+        "School",
+        "Faction"
+      ],
+      [
+        "Abjuration",
+        "Sheltering Hands"
+      ],
+      [
+        "Conjuration",
+        "Horizon Weavers"
+      ],
+      [
+        "Divination",
+        "Seers of Sea and Sky"
+      ],
+      [
+        "Enchantment",
+        "Bejeweled Conclave"
+      ],
+      [
+        "Evocation",
+        "Crucible Keepers"
+      ],
+      [
+        "Illusion",
+        "Phantasmic Circus"
+      ],
+      [
+        "Necromancy",
+        "Covenant of the Grave"
+      ],
+      [
+        "Transmutation",
+        "Bringers of Cosmic Dawn"
+      ]
+    ],
+    "csv": "tables/01-FactionsBySchoolTable.csv"
+  },
+  {
+    "id": "FactionsByClassTable",
+    "title": "Factions by Class",
+    "rows": [
+      [
+        "Class",
+        "Suitable Factions"
+      ],
+      [
+        "Barbarian",
+        "Crucible Keepers"
+      ],
+      [
+        "Bard",
+        "Bejeweled Conclave, Ninth Quill, Phantasmic Circus"
+      ],
+      [
+        "Cleric",
+        "Covenant of the Grave, Seers of Sea and Sky, Sheltering Hands"
+      ],
+      [
+        "Druid",
+        "Crucible Keepers, Horizon Weavers, Seers of Sea and Sky"
+      ],
+      [
+        "Fighter",
+        "Ninth Quill, Sheltering Hands"
+      ],
+      [
+        "Monk",
+        "Covenant of the Grave, Sheltering Hands"
+      ],
+      [
+        "Paladin",
+        "Sheltering Hands"
+      ],
+      [
+        "Ranger",
+        "Horizon Weavers, Seers of Sea and Sky"
+      ],
+      [
+        "Rogue",
+        "Bejeweled Conclave, Ninth Quill, Phantasmic Circus"
+      ],
+      [
+        "Sorcerer",
+        "Bejeweled Conclave, Bringers of Cosmic Dawn, Crucible Keepers"
+      ],
+      [
+        "Warlock",
+        "Bejeweled Conclave, Bringers of Cosmic Dawn, Ninth Quill"
+      ],
+      [
+        "Wizard",
+        "All"
+      ]
+    ],
+    "csv": "tables/02-FactionsByClassTable.csv"
+  },
+  {
+    "id": "FactionAttitudesTable",
+    "title": "Faction Attitudes",
+    "rows": [
+      [
+        "",
+        "Bejeweled Conclave",
+        "Bringers of Cosmic Dawn",
+        "Covenant of the Grave",
+        "Crucible Keepers",
+        "Horizon Weavers",
+        "Ninth Quill",
+        "Phantasmic Circus",
+        "Seers of Sea and Sky",
+        "Sheltering Hands"
+      ],
+      [
+        "Bejeweled Conclave",
+        "F",
+        "I",
+        "H",
+        "H",
+        "F",
+        "H",
+        "F",
+        "I",
+        "I"
+      ],
+      [
+        "Bringers of Cosmic Dawn",
+        "I",
+        "F",
+        "I",
+        "I",
+        "I",
+        "H",
+        "I",
+        "I",
+        "H"
+      ],
+      [
+        "Covenant of the Grave",
+        "H",
+        "I",
+        "F",
+        "I",
+        "I",
+        "H",
+        "H",
+        "I",
+        "I"
+      ],
+      [
+        "Crucible Keepers",
+        "H",
+        "I",
+        "I",
+        "F",
+        "I",
+        "H",
+        "I",
+        "F",
+        "I"
+      ],
+      [
+        "Horizon Weavers",
+        "F",
+        "I",
+        "I",
+        "I",
+        "F",
+        "H",
+        "I",
+        "I",
+        "F"
+      ],
+      [
+        "Ninth Quill",
+        "H",
+        "H",
+        "H",
+        "H",
+        "H",
+        "F",
+        "H",
+        "H",
+        "H"
+      ],
+      [
+        "Phantasmic Circus",
+        "F",
+        "I",
+        "H",
+        "I",
+        "I",
+        "H",
+        "F",
+        "I",
+        "I"
+      ],
+      [
+        "Seers of Sea and Sky",
+        "I",
+        "I",
+        "I",
+        "F",
+        "I",
+        "H",
+        "I",
+        "F",
+        "I"
+      ],
+      [
+        "Sheltering Hands",
+        "I",
+        "H",
+        "I",
+        "I",
+        "F",
+        "H",
+        "I",
+        "I",
+        "F"
+      ]
+    ],
+    "csv": "tables/03-FactionAttitudesTable.csv"
+  },
+  {
+    "id": "BejeweledConclaveRenownTable",
+    "title": "Bejeweled Conclave Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "You can consult the Bejeweled Conclave before meeting a significant figure for the first time to learn a personal secret—humorous, embarrassing, or otherwise socially relevant—about that person."
+      ],
+      [
+        "5+",
+        "You can stay in Lurewood Mansion or any other residence operated by the conclave, providing you a Modest lifestyle for free. If you have just returned from a dangerous locale, conclave members insist you first take a bath."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the Bejeweled Conclave gives you one Uncommon magic item—usually a Ring or a Wondrous Item."
+      ],
+      [
+        "15+",
+        "Your lifestyle at Lurewood Manor or any conclave residence increases to Comfortable . Additionally, you can request the aid of 1d4 Spies for a mission. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "20+",
+        "If you are arrested for anything short of treason in any land where the Bejeweled Conclave operates, the conclave finds a way to have your charges dismissed."
+      ],
+      [
+        "25+",
+        "You can arrange for a meeting with Madame Hestia Ilverne. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, the conclave teaches you its entrancing magic. You always have the Enthrall spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "At your instruction, one of the conclave members casts Modify Memory (save DC 15) for free on a target of your choice. You must have met or seen the target at least once within the last 30 days, and the spell is cast within 24 hours of you choosing your target. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "50+",
+        "Members of the conclave openly share information with you. Additionally, the first time your Renown Score reaches 50, the Bejeweled Conclave imparts a significant secret about you that you didn’t know. This secret is up to the DM and might take the form of a supernatural gift (see the Dungeon Master’s Guide )."
+      ]
+    ],
+    "csv": "tables/04-BejeweledConclaveRenownTable.csv"
+  },
+  {
+    "id": "BejeweledConclaveTrinketsTable",
+    "title": "Bejeweled Conclave Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinket"
+      ],
+      [
+        "1",
+        "An empty perfume bottle that smells faintly of longing"
+      ],
+      [
+        "2",
+        "Three love letters in the same handwriting, signed with different names"
+      ],
+      [
+        "3",
+        "A silk scarf with several hidden pockets"
+      ],
+      [
+        "4",
+        "The signature page from a contract"
+      ],
+      [
+        "5",
+        "A drinking glass carved with a comet"
+      ],
+      [
+        "6",
+        "A gaudy engagement ring with a fake gem"
+      ]
+    ],
+    "csv": "tables/05-BejeweledConclaveTrinketsTable.csv"
+  },
+  {
+    "id": "AlienEntitiesTable",
+    "title": "Alien Entities",
+    "rows": [
+      [
+        "1d6",
+        "Entity"
+      ],
+      [
+        "1",
+        "Atropus, the World Born Dead, is a malevolent entity the size of a planetoid that drifts ever closer to the world."
+      ],
+      [
+        "2",
+        "Dendar, the Night Serpent, is a colossal beast that feeds on nightmares generated by its warped mind."
+      ],
+      [
+        "3",
+        "Tharizdun, the Chained God, is a dark spiral of roiling nothingness. It seeks freedom from its millennia-long imprisonment and the extinction of all life."
+      ],
+      [
+        "4",
+        "Xhalovix is an amalgamation of 9,999 mutated planets preparing to ascend to godhood once it has transformed its ten-thousandth world."
+      ],
+      [
+        "5",
+        "Trapped beneath a ruined city, Zargon the Returner seeks loyal worshippers to restore his mutation-steeped realm of slime and decadence. The dark sky reveals his malign will to those who know how to interpret it."
+      ],
+      [
+        "6",
+        "Ejected from the Negative Plane, a nameless evil entity drives mortals to despair by twisting reality into impossible forms."
+      ]
+    ],
+    "csv": "tables/06-AlienEntitiesTable.csv"
+  },
+  {
+    "id": "CosmicDawnRenownTable",
+    "title": "Bringers of Cosmic Dawn Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "You can freely enter Dawnrise Canyon, though you are afforded no specific protections from its dangers."
+      ],
+      [
+        "5+",
+        "The Bringers of Cosmic Dawn warns you when you travel near places with Far Realm influence or a significant number of Aberrations."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the Bringers of Cosmic Dawn gives you an Uncommon magic item from the Scroll, Potion, or Wondrous Item category."
+      ],
+      [
+        "15+",
+        "1d4 Cultists , convinced you embody a prophecy, become your loyal followers. You can order this retinue to assist you for one mission. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "20+",
+        "You can buy Common and Uncommon Spell Scrolls that contain Transmutation spells from faction members."
+      ],
+      [
+        "25+",
+        "1d4 Cultist Fanatics join your retinue of loyal followers."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, the faction teaches you its transmuting magic. You always have the Alter Self spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "You can buy Rare Spell Scrolls that contain Transmutation spells from faction members."
+      ],
+      [
+        "50+",
+        "Faction members openly share information with you. Additionally, the first time your Renown score reaches 50, you can undertake voluntary mutations to enhance your physiology. You have Advantage on saving throws made to avoid or end the Grappled and Poisoned conditions."
+      ]
+    ],
+    "csv": "tables/07-CosmicDawnRenownTable.csv"
+  },
+  {
+    "id": "CosmicDawnTrinketsTable",
+    "title": "Bringers of Cosmic Dawn Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinket"
+      ],
+      [
+        "1",
+        "A razor-sharp, violet-tinted talon"
+      ],
+      [
+        "2",
+        "An uneven spyglass lens that casts flickering pale-green light"
+      ],
+      [
+        "3",
+        "A stone carved with stars in an unfamiliar constellation"
+      ],
+      [
+        "4",
+        "Fragments of a prophecy about flumphs"
+      ],
+      [
+        "5",
+        "A fern frond that twitches like a tentacle"
+      ],
+      [
+        "6",
+        "A small box containing a worm that won’t die"
+      ]
+    ],
+    "csv": "tables/08-CosmicDawnTrinketsTable.csv"
+  },
+  {
+    "id": "UndeadMembersTable",
+    "title": "Undead Members",
+    "rows": [
+      [
+        "Name",
+        "Description"
+      ],
+      [
+        "Adlin Humbington",
+        "A bookish Ghost who haunts his surgical theater, Adlin is so tied to his experiments that he’s unaware he’s dead."
+      ],
+      [
+        "Kadra Faldrig",
+        "The Lawful Neutral Lich Kadra hides that she’s undead so her highly regarded insights into lichdom seem inspired by intellect rather than a study of her own nature."
+      ],
+      [
+        "Melodin the Risen",
+        "A determined Revenant , Melodin is a Gravetender of the Pale Tower who seeks to avenge herself against her predecessor by proving herself the superior administrator."
+      ]
+    ],
+    "csv": "tables/09-UndeadMembersTable.csv"
+  },
+  {
+    "id": "CovenantOfTheGraveRenownTable",
+    "title": "Covenant of the Grave Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "You receive free lodging at the Pale Tower and can access its extensive subterranean libraries. The covenant safely contains or destroys malevolent magic items you surrender to its care."
+      ],
+      [
+        "5+",
+        "You can purchase the costly Material components required for Necromancy spells you can cast from covenant members."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the covenant gives you an Uncommon magic item from the Rod or Wand category."
+      ],
+      [
+        "15+",
+        "Covenant members freely cast the Remove Curse spell on you and your allies."
+      ],
+      [
+        "20+",
+        "You earn the honorary title of Necrodemic. When you surrender a magic item to the covenant, the covenant gifts you a different magic item of an equal or lesser rarity from the same category as the surrendered item."
+      ],
+      [
+        "25+",
+        "You can arrange for a meeting with any of the faction’s Gravetenders. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, the faction shares necromantic secrets with you. You always have the Speak with Dead spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "You earn the honorary title of Arisen Necrodemic. You can request the help of 1d4 Mages for one mission. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "50+",
+        "If you or one of your allies dies and the body is brought to the Pale Tower, a covenant member casts a Resurrection spell, targeting the deceased. This reward is free the first time you use it. On subsequent occasions, you must provide any Material components normally consumed by the spell."
+      ]
+    ],
+    "csv": "tables/10-CovenantOfTheGraveRenownTable.csv"
+  },
+  {
+    "id": "CovenantOfTheGraveTrinketsTable",
+    "title": "Covenant of the Grave Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinket"
+      ],
+      [
+        "1",
+        "A tin of grave dirt"
+      ],
+      [
+        "2",
+        "A self-sterilizing trephine"
+      ],
+      [
+        "3",
+        "A chapbook with illustrations of graveyards"
+      ],
+      [
+        "4",
+        "A zombie’s twitching toe"
+      ],
+      [
+        "5",
+        "A small wreath of dried flowers in an old box"
+      ],
+      [
+        "6",
+        "A mysterious organ in a jar of amber fluid"
+      ]
+    ],
+    "csv": "tables/11-CovenantOfTheGraveTrinketsTable.csv"
+  },
+  {
+    "id": "PendingDisastersTable",
+    "title": "Pending Disasters",
+    "rows": [
+      [
+        "1d4",
+        "Disaster"
+      ],
+      [
+        "1",
+        "An undersea volcano near a busy bay is showing signs of an imminent eruption. Crucible Keepers who can operate underwater rush to study it and warn those nearby of its dangers."
+      ],
+      [
+        "2",
+        "Oracles predict a terrible earthquake will devastate a metropolis in the next few weeks. Crucible Keepers race to construct magical pylons to absorb its earth-rending energy."
+      ],
+      [
+        "3",
+        "A gate to the Elemental Plane of Fire is expected to appear in remote farmland. Crucible Keepers hope to stabilize and eventually close the gate—but before closing it, they want to venture through it to study planar conflagrations."
+      ],
+      [
+        "4",
+        "An ancient white dragon that planned to bury a peaceful valley beneath an avalanche has been slain. Crucible Keepers study the weakened snowpack so they can redirect the avalanche away from the nearby villages."
+      ]
+    ],
+    "csv": "tables/12-PendingDisastersTable.csv"
+  },
+  {
+    "id": "CrucibleKeepersRenownTable",
+    "title": "Crucible Keepers Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "The Crucible Keepers sends you advance notice of natural disasters in your area."
+      ],
+      [
+        "5+",
+        "The Crucible Keepers permits you and your companions to stay at the Caldera Arcadium."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the Crucible Keepers gives you an Uncommon magic item from the Wand or Weapon category."
+      ],
+      [
+        "15+",
+        "You can buy Common and Uncommon Spell Scrolls that contain Evocation spells while at the Caldera Arcadium."
+      ],
+      [
+        "20+",
+        "A reckless Mage Apprentice becomes your loyal fan. You can order this apprentice to assist you for one mission. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "25+",
+        "Eljar Charscale or Nadia Flameheart meets with you at your request. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, the Crucible Keepers teaches you magic to guard you from the elements. You always have the Daylight spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "Faction members openly share information with you. You can buy Rare Spell Scrolls that contain Evocation spells while at the Caldera Arcadium."
+      ],
+      [
+        "50+",
+        "You can call for an Efreeti to aid you with a single task; the DM determines whether the efreeti can grant a Wish. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ]
+    ],
+    "csv": "tables/13-CrucibleKeepersRenownTable.csv"
+  },
+  {
+    "id": "CrucibleKeepersTrinketsTable",
+    "title": "Crucible Keepers Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinket"
+      ],
+      [
+        "1",
+        "A piece of metal pierced by a tornado-driven twig"
+      ],
+      [
+        "2",
+        "A tattered, salt-stained doll"
+      ],
+      [
+        "3",
+        "A chunk of volcanic glass"
+      ],
+      [
+        "4",
+        "Broken wind chimes"
+      ],
+      [
+        "5",
+        "A seashell blackened by a great fire"
+      ],
+      [
+        "6",
+        "Bark seared with lightning-shaped lines"
+      ]
+    ],
+    "csv": "tables/14-CrucibleKeepersTrinketsTable.csv"
+  },
+  {
+    "id": "PlanarWayStationTable",
+    "title": "Planar Way Stations",
+    "rows": [
+      [
+        "1d6",
+        "Station"
+      ],
+      [
+        "1",
+        "A gnome named Molly Nettle (Small Conjurer Archmage ) keeps a gingerbread house in the Feywild where she welcomes Horizon Weavers but shoos away all others. She doesn’t understand why visitors find her residence and her child-shaped cookie sculptures off-putting."
+      ],
+      [
+        "2",
+        "The Tidepool Larder is an air-filled grotto on the Elemental Plane of Water, stocked with salted fish and other seafood. The reclusive Marid caretaker, Baliob, hides from visitors and doesn’t charge for supplies."
+      ],
+      [
+        "3",
+        "A dour Githzerai Psion named Ut maintains a peaceful monastery called Ninebells on a rocky island in Limbo. Ut lets non-Horizon Weavers stay no more than nine hours."
+      ],
+      [
+        "4",
+        "Scuttlebeam is a beached ship in a Feywild forest. Its married keepers, a goliath named Rusty Jenk (Medium Pirate Captain ) and an orc named Trellie (Medium Mage ), don’t remember how the ship got here."
+      ],
+      [
+        "5",
+        "Falling Up, a floating inn in the Elemental Plane of Air, is managed by three human, semiretired Horizon Weavers (Medium Mages ), all eager to swap tales."
+      ],
+      [
+        "6",
+        "A way station in Bytopia called the Shuttle’s Rest was recently reduced to ruins by an enormous, clawed creature."
+      ]
+    ],
+    "csv": "tables/15-PlanarWayStationTable.csv"
+  },
+  {
+    "id": "HorizonWeaversRenownTable",
+    "title": "Horizon Weavers Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "You can consult with the Horizon Weavers to receive general information about a plane you intend to visit."
+      ],
+      [
+        "5+",
+        "You can stay in any way station maintained by a Horizon Weaver (including the Spiral Conservatory)."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the faction gives you an Uncommon magic item from the Armor or Wondrous Item category. Alternatively, if you’re a member, the faction can craft your faction cloak into an Uncommon magic item of your choice."
+      ],
+      [
+        "15+",
+        "You receive a 10 percent discount when buying armor, weapons, and adventuring gear from a Horizon Weaver way station."
+      ],
+      [
+        "20+",
+        "You are given one of a pair of Sending Stones ; the other is held by a mid-level faction member. If you are lost in an extraplanar location the faction can reach, you can use the Sending Stone to call the faction for help. 1d4 Scout Captains then arrive to escort you to a safe destination. If your Renown Score drops below 20, your Sending Stone is confiscated."
+      ],
+      [
+        "25+",
+        "The discount you receive at way stations increases to 20 percent."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, the faction teaches you to traverse liminal spaces. You always have the Misty Step spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "You can arrange for a meeting with any of the faction’s Gatemakers. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "50+",
+        "Faction members can cast the Plane Shift spell at your behest, transporting you and your allies to an extraplanar location of your choice. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ]
+    ],
+    "csv": "tables/16-HorizonWeaversRenownTable.csv"
+  },
+  {
+    "id": "HorizonWeaversTrinketsTable",
+    "title": "Horizon Weavers Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinket"
+      ],
+      [
+        "1",
+        "A compass that spins lazily"
+      ],
+      [
+        "2",
+        "A map of a lost valley"
+      ],
+      [
+        "3",
+        "A chip of ice that never melts"
+      ],
+      [
+        "4",
+        "A ring inscribed “bring me home again”"
+      ],
+      [
+        "5",
+        "Wicker from the basket of a hot air balloon"
+      ],
+      [
+        "6",
+        "Four orange leaves with unfamiliar shapes"
+      ]
+    ],
+    "csv": "tables/17-HorizonWeaversTrinketsTable.csv"
+  },
+  {
+    "id": "RandomPlanarDestinationTable",
+    "title": "Random Planar Destination",
+    "rows": [
+      [
+        "1d100",
+        "Destination"
+      ],
+      [
+        "01–04",
+        "Abyss"
+      ],
+      [
+        "05–08",
+        "Acheron"
+      ],
+      [
+        "09–12",
+        "Arborea"
+      ],
+      [
+        "13–16",
+        "Arcadia"
+      ],
+      [
+        "17–20",
+        "Astral Plane"
+      ],
+      [
+        "21–24",
+        "Beastlands"
+      ],
+      [
+        "25–28",
+        "Bytopia"
+      ],
+      [
+        "29–32",
+        "Carceri"
+      ],
+      [
+        "33–36",
+        "Elemental Plane of Air"
+      ],
+      [
+        "37–40",
+        "Elemental Plane of Earth"
+      ],
+      [
+        "41–44",
+        "Elemental Plane of Fire"
+      ],
+      [
+        "45–48",
+        "Elemental Plane of Water"
+      ],
+      [
+        "49–52",
+        "Elysium"
+      ],
+      [
+        "53–56",
+        "Ethereal Plane"
+      ],
+      [
+        "57–60",
+        "Feywild"
+      ],
+      [
+        "61–64",
+        "Gehenna"
+      ],
+      [
+        "65–68",
+        "Hades"
+      ],
+      [
+        "69–72",
+        "Limbo"
+      ],
+      [
+        "73–76",
+        "Mechanus"
+      ],
+      [
+        "77–80",
+        "Mount Celestia"
+      ],
+      [
+        "81–84",
+        "Nine Hells"
+      ],
+      [
+        "85–88",
+        "Outlands"
+      ],
+      [
+        "89–92",
+        "Pandemonium"
+      ],
+      [
+        "93–96",
+        "Shadowfell"
+      ],
+      [
+        "97–00",
+        "Ysgard"
+      ]
+    ],
+    "csv": "tables/18-RandomPlanarDestinationTable.csv"
+  },
+  {
+    "id": "NinthQuillRenownTable",
+    "title": "Ninth Quill Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "You and your companions receive free lodging at Ninth Quill safe houses, which are present in many cities."
+      ],
+      [
+        "5+",
+        "You can buy Common potions and Spell Scrolls from Ninth Quill members."
+      ],
+      [
+        "10+",
+        "If the authorities are searching for you, the Ninth Quill dispatches numerous faction members who are magically disguised to look like you. This might allow you to evade capture for days or months, at the DM’s discretion. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "15",
+        "The first time your Renown Score reaches 15, the Ninth Quill gives you an Uncommon magic item from the Repository."
+      ],
+      [
+        "20+",
+        "You receive a magical decoder that allows you to read written Thieves’ Cant. If your Renown Score drops below 20, this decoder is confiscated."
+      ],
+      [
+        "25+",
+        "The Ninth Quill can provide you with a believable but useless duplicate of a magic item you show them. Creating the duplicate takes 1d4 days of work. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, Ninth Quill faction members teach you how to magically shroud yourself. You always have the Nondetection spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "You can buy Uncommon and Rare potions and Spell Scrolls from Ninth Quill members."
+      ],
+      [
+        "50",
+        "The first time your Renown Score reaches 50, the Ninth Quill gives you a Very Rare magic item that another faction desperately wants to recover."
+      ]
+    ],
+    "csv": "tables/19-NinthQuillRenownTable.csv"
+  },
+  {
+    "id": "NinthQuillTrinketsTable",
+    "title": "Ninth Quill Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinkets"
+      ],
+      [
+        "1",
+        "A long fake beard"
+      ],
+      [
+        "2",
+        "A fancy pen that never runs out of ink"
+      ],
+      [
+        "3",
+        "A bag of broken teeth"
+      ],
+      [
+        "4",
+        "A scrap of paper with several crossed-out passwords and the word “caiman” circled"
+      ],
+      [
+        "5",
+        "Two identical playing cards with unfamiliar suits"
+      ],
+      [
+        "6",
+        "A featureless mask with small eyeholes"
+      ]
+    ],
+    "csv": "tables/20-NinthQuillTrinketsTable.csv"
+  },
+  {
+    "id": "PhantasmicCircusActsTable",
+    "title": "Phantasmic Circus Acts",
+    "rows": [
+      [
+        "1d6",
+        "Circus Acts"
+      ],
+      [
+        "1",
+        "Several Gladiators fight a beholder, which is an illusion—a hidden Performer Legend uses the Major Image spell to simulate the monster."
+      ],
+      [
+        "2",
+        "Six trained mammoths form a pyramid, and a giant toad hops up to the top; all the animals are realistic illusions."
+      ],
+      [
+        "3",
+        "A Performer Maestro sings an eerie ballad about a shipwreck while Performers on trapezes swing over and through the illusion of a grand, doomed galley."
+      ],
+      [
+        "4",
+        "Two Satyrs play a compelling melody while they lead volunteers from the audience through a cage of glaring lions; the volunteers and lions are illusions."
+      ],
+      [
+        "5",
+        "Two Knights joust while riding horses cloaked in illusions to look like rhinoceroses."
+      ],
+      [
+        "6",
+        "A Performer Maestro navigates a wondrous illusory forest and grows 50 feet tall to step over the tallest tree at the act’s conclusion."
+      ]
+    ],
+    "csv": "tables/21-PhantasmicCircusActsTable.csv"
+  },
+  {
+    "id": "PhantasmicCircusRenownTable",
+    "title": "Phantasmic Circus Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "You can travel with the Phantasmic Circus, receiving food and cramped lodging (a Poor lifestyle) while you do. You can attend performances for free."
+      ],
+      [
+        "5+",
+        "After a performance, faction members freely share with you 1d6 rumors heard from the audience members."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the Phantasmic Circus gives you an Uncommon magic item from the Wand or Wondrous Item category."
+      ],
+      [
+        "15+",
+        "A troupe of 1d3 + 1 Performers become your loyal followers. The troupe performs simple tasks, such as restocking supplies or gathering information, but they won’t willingly put themselves in danger."
+      ],
+      [
+        "20+",
+        "You can buy Common and Uncommon Spell Scrolls that contain Illusion spells from faction members."
+      ],
+      [
+        "25+",
+        "Your troupe gains an additional 1d4 Performers . Additionally, you can ask your troupe to help you with one dangerous mission. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, circus members share their illusory tricks with you. You always have the Mirror Image spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "You can arrange for a meeting with any of the faction’s Wondermakers or, when at the Mirage Lyceum, with the First Maestros. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "50+",
+        "1d4 Performer Maestros and an additional 1d6 Performers join your troupe."
+      ]
+    ],
+    "csv": "tables/22-PhantasmicCircusRenownTable.csv"
+  },
+  {
+    "id": "PhantasmicCircusTrinketsTable",
+    "title": "Phantasmic Circus Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinkets"
+      ],
+      [
+        "1",
+        "An advertisement for a past circus performance, featuring your likeness"
+      ],
+      [
+        "2",
+        "A small tin of white greasepaint"
+      ],
+      [
+        "3",
+        "A green wire stem that produces an illusory flower for 1 minute when brandished dramatically"
+      ],
+      [
+        "4",
+        "A fine silk ribbon, two inches wide and nine feet long"
+      ],
+      [
+        "5",
+        "Bronze finger cymbals"
+      ],
+      [
+        "6",
+        "A battered top hat"
+      ]
+    ],
+    "csv": "tables/23-PhantasmicCircusTrinketsTable.csv"
+  },
+  {
+    "id": "NotableSeersTable",
+    "title": "Notable Seers",
+    "rows": [
+      [
+        "Name",
+        "Description"
+      ],
+      [
+        "Gnarlbeak",
+        "Gnarlbeak, a Giant Owl , survived a demon attack in her youth and has become an expert on predicting fiendish incursions by studying lightning storms."
+      ],
+      [
+        "Kaekylin",
+        "The sardonic, blue-feathered Aarakocra Aeromancer Kaekylin is eager to discuss cloud formations."
+      ],
+      [
+        "Quellishar",
+        "An Adult Bronze Dragon , Quellishar can’t speak and uses graceful dances to communicate truths he sees in the movements of the tides."
+      ],
+      [
+        "Tuppet Seaclaw",
+        "Tuppet, a pensive Sea Hag , shares insights gained by watching schools of fish migrate; she’s understanding if clients are cautious about interacting with a hag."
+      ],
+      [
+        "Vort",
+        "The Water Weird Vort uses tide pools to perform scrying rituals."
+      ]
+    ],
+    "csv": "tables/24-NotableSeersTable.csv"
+  },
+  {
+    "id": "SeersOfSeaAndSkyRenownTable",
+    "title": "Seers of Sea and Sky Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "You can hire sailors and dockworkers as hirelings for half the usual cost."
+      ],
+      [
+        "5+",
+        "You can purchase the costly Material components required for Divination spells you can cast from faction members."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the seers give you an Uncommon magic item from the Rod, Staff, or Wand category."
+      ],
+      [
+        "15+",
+        "The seers arrange ship’s passage for you on any seagoing voyage at no cost."
+      ],
+      [
+        "20+",
+        "Allies of the seers rescue you from drowning or shipwreck, if they can reach you."
+      ],
+      [
+        "25+",
+        "You can request the aid of 1d6 Aarakocra Skirmishers for one mission of your choice. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, seers share their magical insight with you. You always have the Locate Object spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "You can request for one of the seers to cast the Divination spell for free on your behalf. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "50+",
+        "Faction members openly share information with you. Additionally, you can arrange for an audience with the Founders. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ]
+    ],
+    "csv": "tables/25-SeersOfSeaAndSkyRenownTable.csv"
+  },
+  {
+    "id": "SeersOfSeaAndSkyTrinketsTable",
+    "title": "Seers of Sea and Sky Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinkets"
+      ],
+      [
+        "1",
+        "A piece of driftwood with natural whorls and gnarls that spell out your name"
+      ],
+      [
+        "2",
+        "A windsock"
+      ],
+      [
+        "3",
+        "A tide chart for an unfamiliar seashore"
+      ],
+      [
+        "4",
+        "A roll of seaweed with cryptic symbols written on it in octopus ink"
+      ],
+      [
+        "5",
+        "A small cog from a lighthouse’s turning mechanism"
+      ],
+      [
+        "6",
+        "Four oddly shaped white feathers that fit together to form a perfect triangle"
+      ]
+    ],
+    "csv": "tables/26-SeersOfSeaAndSkyTrinketsTable.csv"
+  },
+  {
+    "id": "LeadershipCouncilTable",
+    "title": "Leadership Council",
+    "rows": [
+      [
+        "Name",
+        "Council Member"
+      ],
+      [
+        "Elbeezar Ghont",
+        "Elbeezar (Medium Mage ), a human, comes from a farming village that supplies the faction’s soup kitchens."
+      ],
+      [
+        "Nylusk the Golden",
+        "Nylusk (Medium Mage), an orc, proudly walks with a limp earned while breaking up a riot."
+      ],
+      [
+        "Opener-of-Thought",
+        "Opener-of-Thought is a Deva who prefers the form of a placid orangutan."
+      ],
+      [
+        "Slade Margid",
+        "Slade (Medium Archpriest ), who is a human, believes the organization should put more resources into helping communities form long-term solutions."
+      ],
+      [
+        "Zosh Curvin",
+        "Zosh (Small Mage), a halfling, believes the organization should focus on providing emergency aid rather than pursuing long-term solutions."
+      ]
+    ],
+    "csv": "tables/27-LeadershipCouncilTable.csv"
+  },
+  {
+    "id": "ShelteringHandsRenownTable",
+    "title": "Sheltering Hands Renown",
+    "rows": [
+      [
+        "Renown Score",
+        "Reward"
+      ],
+      [
+        "3+",
+        "The Sheltering Hands provides you with simple food and lodging anywhere members are providing it to others."
+      ],
+      [
+        "5+",
+        "A Sheltering Hands member can cast Lesser Restoration on you or an ally in any town or city where the faction operates. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ],
+      [
+        "10",
+        "The first time your Renown Score reaches 10, the seers give you an Uncommon magic item from the Armor or Staff category."
+      ],
+      [
+        "15+",
+        "The Sheltering Hands hides and protects any magical item you want to ensure remains out of the hands of evil."
+      ],
+      [
+        "20",
+        "If you or your companions are at risk of suffering from dehydration or malnutrition while within 5 miles of a town or city where the faction operates, faction members bring you enough food and water to meet your needs."
+      ],
+      [
+        "25+",
+        "A Sheltering Hands member can cast the Greater Restoration spell on you or an ally in any town or city where the faction operates. This reward is free the first time you use it. On subsequent occasions, you must provide any Material components normally consumed by the spell."
+      ],
+      [
+        "30",
+        "The first time your Renown Score reaches 30, faction members teach you to magically protect those you care for. You always have the Warding Bond spell prepared, and you can cast it once without expending a spell slot. You regain the ability to cast it in this way when you finish a Long Rest . Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this reward). You can also cast this spell using any spell slots you have of the appropriate level."
+      ],
+      [
+        "40+",
+        "You receive a 20 percent discount on spellcasting services purchased from faction members."
+      ],
+      [
+        "50+",
+        "Faction members openly share information with you. Additionally, you can arrange for an audience with the council members. Once you use this reward, you can’t do so again until your Renown Score increases."
+      ]
+    ],
+    "csv": "tables/28-ShelteringHandsRenownTable.csv"
+  },
+  {
+    "id": "ShelteringHandsTrinketsTable",
+    "title": "Sheltering Hands Trinkets",
+    "rows": [
+      [
+        "1d6",
+        "Trinkets"
+      ],
+      [
+        "1",
+        "A tin of lotion to ease rashes"
+      ],
+      [
+        "2",
+        "A religious tract for an unfamiliar deity of healing"
+      ],
+      [
+        "3",
+        "A child’s drawing of two parents smiling"
+      ],
+      [
+        "4",
+        "A utensil with a fork on one end and spoon on the other"
+      ],
+      [
+        "5",
+        "A pouch of sweet spices"
+      ],
+      [
+        "6",
+        "A windup toy soldier holding a large shield"
+      ]
+    ],
+    "csv": "tables/29-ShelteringHandsTrinketsTable.csv"
+  }
+]

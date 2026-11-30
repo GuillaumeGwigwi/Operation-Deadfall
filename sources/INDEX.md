@@ -19,6 +19,12 @@ Secrets et contenus du livre : usage local privé.
 
 - [Dragon Delves — The Dragon of Najkir](chapters/dragon-delves-the-dragon-of-najkir/README.md) — [Texte extrait](chapters/dragon-delves-the-dragon-of-najkir/chapter.md). HTML fourni par le MJ ; niveau 7, une ou deux séances annoncées par la source. Fiches intégrées conservées ; images absentes. Import séparé du catalogue automatique Deadfall.
 
+## Sources complémentaires de règles et de contexte
+
+- [Arcana Unleashed · Magical Factions](chapters/arcana-unleashed-magical-factions/README.md) · [Lecture illustrée](chapters/arcana-unleashed-magical-factions/chapter.html). Chapitre 4 fourni par le MJ, avec neuf factions, les règles de renom et les attitudes entre organisations. Référence indépendante de la chronologie de campagne.
+
+- [Factions of the Realms](chapters/factions-of-the-realms/README.md) · [Lecture illustrée](chapters/factions-of-the-realms/chapter.html). Grandes factions de Faerûn, réseaux criminels, relations et installations.
+
 ## Adaptations proposées — MJ
 
 - [Préludes thayens](propositions/preludes-thay/README.md) — Les Cavernes du Chaos à Gauros et Le Dragon d’Alaor ; deux livres Homebrewery continus, HTML MJ autonomes. Transpositions proposées, non encore validées comme canon.

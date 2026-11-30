@@ -1,0 +1,1553 @@
+{
+  "source_url": "https://www.dndbeyond.com/sources/dnd/frhof/factions-of-the-realms",
+  "provenance": "HTML directly supplied by the user; not fetched from D&D Beyond",
+  "audience": "mj",
+  "title": "Factions of the Realms",
+  "source_sha256": "5751b1df6c1dee09b1c854b487665d7cac39e43c0dc5de31ab27628f5254b359",
+  "counts": {
+    "sections": 14,
+    "assets": 28,
+    "tables": 22,
+    "zulkirs": 0,
+    "tharchs": 0,
+    "wards": 0
+  },
+  "assets": [
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-001.factions-of-the-realms-tapestry.png",
+      "path": "assets/illustrations/06-001.factions-of-the-realms-tapestry.png",
+      "audience": "mj",
+      "artist": "CHRIS SEAMAN",
+      "caption": "",
+      "figure_id": "imgoftherealmstapestry",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 2286,
+      "bytes": 3004288,
+      "sha256": "bc193f760dd5050d8155f2a8d3d4001409d2ce5773ee560ca3a38898fe14e774"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-002.cult-of-the-dragon.png",
+      "path": "assets/illustrations/06-002.cult-of-the-dragon.png",
+      "audience": "mj",
+      "artist": "HELDER ALMEIDA",
+      "caption": "",
+      "figure_id": "imgofthedragon",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1049,
+      "bytes": 167643,
+      "sha256": "ec3acb35ee163a0ec54458dc50c11d123b4b399009f05fb9a9fbf82dd8739917"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-003.cult-of-the-dragon-items.png",
+      "path": "assets/illustrations/06-003.cult-of-the-dragon-items.png",
+      "audience": "mj",
+      "artist": "COUPLEOFKOOKS",
+      "caption": "",
+      "figure_id": "imgofthedragonitems",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1053,
+      "bytes": 634096,
+      "sha256": "1b651bc166d119a4eb751c5b88e865f98fdc563f3f2c8b26300c097051b194bc"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-004.cult-of-the-dragon-archive.png",
+      "path": "assets/illustrations/06-004.cult-of-the-dragon-archive.png",
+      "audience": "mj",
+      "artist": "DOMENICO CAVA",
+      "caption": "A gold dragon’s skeleton hangs at the center of a Cult of the Dragon Archive.",
+      "figure_id": "imgofthedragonarchive",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1096,
+      "bytes": 1219829,
+      "sha256": "970d21b84af10881698137277583585a0ae56c3108119ad5817837822e3c9880"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-005.emerald-enclave.png",
+      "path": "assets/illustrations/06-005.emerald-enclave.png",
+      "audience": "mj",
+      "artist": "OLGA DREBAS",
+      "caption": "",
+      "figure_id": "imgenclave",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1706,
+      "bytes": 433107,
+      "sha256": "224b5a1549674ac1f42ed8a63d5131119f20ca493fd4264d3d2c07230062a588"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-006.enclave-circles.png",
+      "path": "assets/illustrations/06-006.enclave-circles.png",
+      "audience": "mj",
+      "artist": "COUPLEOFKOOKS",
+      "caption": "From left to right: Circle of Air, Circle of the Ancients, Circle of the Giants, Circle of the Land, Circle of the Moon, Circle of Wildfire",
+      "figure_id": "imgcircles",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1128,
+      "bytes": 604751,
+      "sha256": "40241d34f40d464808456ff9aa82597bcacb30fc4d6cd75bf6efcb6bf9419959"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-007.centaur-caretaker.png",
+      "path": "assets/illustrations/06-007.centaur-caretaker.png",
+      "audience": "mj",
+      "artist": "SWATCHES STUDIO",
+      "caption": "A centaur Caretaker enjoys an idyllic day with blink dogs and a pixie in an Emerald Enclave Grove.",
+      "figure_id": "imgcaretaker",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1091,
+      "bytes": 864020,
+      "sha256": "0a08df7cd2515da59a2b75c878da9429192edf056a336ec185b4171034696173"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-008.harpers.png",
+      "path": "assets/illustrations/06-008.harpers.png",
+      "audience": "mj",
+      "artist": "OLGA DREBAS",
+      "caption": "",
+      "figure_id": "",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1403,
+      "bytes": 296280,
+      "sha256": "b6444df37d00607dfb41119e10043f561ed18d2cacaa70c755a499899d05e951"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-009.harpers-items.png",
+      "path": "assets/illustrations/06-009.harpers-items.png",
+      "audience": "mj",
+      "artist": "RALUCA MARINESCU",
+      "caption": "",
+      "figure_id": "imgitems",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1105,
+      "bytes": 626638,
+      "sha256": "5951aa1f9bc0b17d96f332c9b30afa89a2581d32bfe9b1ff250a23496915ef31"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-010.harper-hideouts.png",
+      "path": "assets/illustrations/06-010.harper-hideouts.png",
+      "audience": "mj",
+      "artist": "EREL MAATITA",
+      "caption": "Harper hideouts provide refuge for Harpers from across Faerûn.",
+      "figure_id": "imghideouts",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1093,
+      "bytes": 776061,
+      "sha256": "b89a6033eb5d4fb79438bd9ebcc45b4f2f6d2517b927021966cd4247abc4b4c1"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-011.lords-alliance.png",
+      "path": "assets/illustrations/06-011.lords-alliance.png",
+      "audience": "mj",
+      "artist": "OLGA DREBAS",
+      "caption": "",
+      "figure_id": "imgalliance",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1310,
+      "bytes": 289434,
+      "sha256": "373a00ad78fbf0bb20351648508f71ddc200ab7593e14715c02de435b6f8b253"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-012.coat-of-arms.png",
+      "path": "assets/illustrations/06-012.coat-of-arms.png",
+      "audience": "mj",
+      "artist": "CONCEPTOPOLIS",
+      "caption": "From Left to Right: Amphail, Baldur's Gate, Daggerford, Longsaddle, Mirabar, Mithral Hall, Neverwinter, Silverymoon, Waterdeep, Yartar",
+      "figure_id": "imgofarms",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 944,
+      "bytes": 375273,
+      "sha256": "b2259ceb79aad0545973a194274149a18ae4177a7fc6f47e39a2cf9c0dc30c90"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-013.noble-residence.png",
+      "path": "assets/illustrations/06-013.noble-residence.png",
+      "audience": "mj",
+      "artist": "SAM KEISER",
+      "caption": "Working for the Lords’ Alliance has its perks, including a handsomely furnished noble residence.",
+      "figure_id": "imgresidence",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1088,
+      "bytes": 1075401,
+      "sha256": "113e5d682df7f2547b1fa2cff11b16f9903000485de8b2551149fd07259e39b3"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-014.order-of-the-gauntlet.png",
+      "path": "assets/illustrations/06-014.order-of-the-gauntlet.png",
+      "audience": "mj",
+      "artist": "OLGA DREBAS",
+      "caption": "",
+      "figure_id": "imgofthegauntlet",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1297,
+      "bytes": 316695,
+      "sha256": "d89908d23ade671f80e12bf545f95b404c76e2d9f7c4f1ed434a879a976b5d39"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-015.order-of-the-guantlet-items.png",
+      "path": "assets/illustrations/06-015.order-of-the-guantlet-items.png",
+      "audience": "mj",
+      "artist": "COUPLEOFKOOKS",
+      "caption": "",
+      "figure_id": "imgoftheguantletitems",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1085,
+      "bytes": 576992,
+      "sha256": "4a39269984773730c9eb7190bed0d5ec7f27f093b419104afa265d7ad8a6bc65"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-016.jousters-entertain.png",
+      "path": "assets/illustrations/06-016.jousters-entertain.png",
+      "audience": "mj",
+      "artist": "CAIO E SANTOS",
+      "caption": "Jousters entertain a raucous crowd in a Order of the Gauntlet Tournament Field.",
+      "figure_id": "imgentertain",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1093,
+      "bytes": 774355,
+      "sha256": "e2f854a8d655e0982a6607ba9fe6e06f6b1970be0ba96048f2972a3d83239316"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-017.purple-dragon-knights.png",
+      "path": "assets/illustrations/06-017.purple-dragon-knights.png",
+      "audience": "mj",
+      "artist": "HELDER ALMEIDA",
+      "caption": "",
+      "figure_id": "imgdragonknights",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1598,
+      "bytes": 326085,
+      "sha256": "a27c102625f5de1768e8e1971336c4325b883578c9f82fd71b0df51b54add53b"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-018.purple-dragon-items.png",
+      "path": "assets/illustrations/06-018.purple-dragon-items.png",
+      "audience": "mj",
+      "artist": "JANE KATSUBO",
+      "caption": "",
+      "figure_id": "imgdragonitems",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1060,
+      "bytes": 481805,
+      "sha256": "b9dc9bad042588f9a00563ce0f043121d7f842603be810977560bd194dfdce52"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-019.amethyst-dragon-den.png",
+      "path": "assets/illustrations/06-019.amethyst-dragon-den.png",
+      "audience": "mj",
+      "artist": "SAM KEISER",
+      "caption": "An Amethyst Dragon Den is a peaceful training ground for dragon and knight alike.",
+      "figure_id": "imgdragonden",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1090,
+      "bytes": 829598,
+      "sha256": "5279c7d4bd66699c2aca54086decc8dae8d446f75a9988d830c44b9ca251742d"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-020.red-wizards.png",
+      "path": "assets/illustrations/06-020.red-wizards.png",
+      "audience": "mj",
+      "artist": "SWATCHES STUDIO",
+      "caption": "",
+      "figure_id": "imgwizards",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1313,
+      "bytes": 219797,
+      "sha256": "5bbe0161acb01ef8feace11899b0a7425db9f5d073e85b79b51d9a159e77d6a1"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-021.red-wizrds-items.png",
+      "path": "assets/illustrations/06-021.red-wizrds-items.png",
+      "audience": "mj",
+      "artist": "JANE KATSUBO",
+      "caption": "",
+      "figure_id": "imgwizrdsitems",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1095,
+      "bytes": 635348,
+      "sha256": "d4240b10fe7fc4a3c11384d2d5b9a19625dfa65ac83c3e2c4cb65b66b2cc070c"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-022.skeletal-bastion-defender-arises.png",
+      "path": "assets/illustrations/06-022.skeletal-bastion-defender-arises.png",
+      "audience": "mj",
+      "artist": "CAIO E SANTOS",
+      "caption": "A skeletal Bastion Defender arises from its coffin in a Red Wizard Necropolis.",
+      "figure_id": "imgbastiondefenderarises",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1096,
+      "bytes": 782725,
+      "sha256": "065171e3bf49820d2e1f41b87cb94a7b3b55cb1a7b2428f38dd020cfd050fab5"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-023.zhentarim.png",
+      "path": "assets/illustrations/06-023.zhentarim.png",
+      "audience": "mj",
+      "artist": "OLGA DREBAS",
+      "caption": "",
+      "figure_id": "",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 850,
+      "height": 1238,
+      "bytes": 200064,
+      "sha256": "b81ab15abe7ead41ee41a92500ed5d3376f3fbd7d6082ebce3143784818d537d"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-024.zhentarim-items.png",
+      "path": "assets/illustrations/06-024.zhentarim-items.png",
+      "audience": "mj",
+      "artist": "COUPLEOFKOOKS",
+      "caption": "",
+      "figure_id": "imgzhentarimitems",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1102,
+      "bytes": 549708,
+      "sha256": "0993a895243385942833a4e8f7ce4d14e54cab0a141c0d2325296abcdb9b1606"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-025.zhentarim-travel-stations.png",
+      "path": "assets/illustrations/06-025.zhentarim-travel-stations.png",
+      "audience": "mj",
+      "artist": "EREL MAATITA",
+      "caption": "Zhents use Zhentarim Travel Stations to prepare themselves for long-distance mercantile journeys.",
+      "figure_id": "imgtravelstations",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1091,
+      "bytes": 674848,
+      "sha256": "25f1f03d7acecf21bb7b6bd1108fc95dbb6d50038b539b9960b0ad43da43bdba"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-026.streets-of-baldurs-gate.png",
+      "path": "assets/illustrations/06-026.streets-of-baldurs-gate.png",
+      "audience": "mj",
+      "artist": "IGNATIUS BUDI",
+      "caption": "On the streets of a city like Baldur’s Gate, none are safe from the Shadow Thieves.",
+      "figure_id": "imgofbaldursgate",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1090,
+      "bytes": 715191,
+      "sha256": "28e6319bc289b0fa892538086bcb0d330547f1418c5587cfde2a06d3a5591f31"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-027.flaming-fist-mercenary-fights.png",
+      "path": "assets/illustrations/06-027.flaming-fist-mercenary-fights.png",
+      "audience": "mj",
+      "artist": "PINDURSKI",
+      "caption": "A Flaming Fist mercenary fights off devil worshipers in Baldur’s Gate.",
+      "figure_id": "imgfistmercenaryfights",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1097,
+      "bytes": 903352,
+      "sha256": "8a94c251445db9715e451092c8fe2912d9570a706b686f46eb3d6be0dfd09014"
+    },
+    {
+      "url": "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-028.wizard-alustriel-silverhand.png",
+      "path": "assets/illustrations/06-028.wizard-alustriel-silverhand.png",
+      "audience": "mj",
+      "artist": "IRINA NORDSOL",
+      "caption": "A retinue of Spellguards flanks the wizard Alustriel Silverhand in Silverymoon.",
+      "figure_id": "imgalustrielsilverhand",
+      "status": "downloaded",
+      "kind": "cdn",
+      "format": "PNG",
+      "width": 1700,
+      "height": 1089,
+      "bytes": 767612,
+      "sha256": "f8d6c70efd496cde703eb048744d3fbb2a0772b523b8bef919c600023fdc41e6"
+    }
+  ],
+  "sections": [
+    {
+      "id": "Introduction",
+      "title": "Introduction"
+    },
+    {
+      "id": "FactionDescriptions",
+      "title": "Faction Descriptions"
+    },
+    {
+      "id": "SpecialFacilities",
+      "title": "Special Facilities"
+    },
+    {
+      "id": "FactionRelationships",
+      "title": "Faction Relationships"
+    },
+    {
+      "id": "CultoftheDragon",
+      "title": "Cult of the Dragon"
+    },
+    {
+      "id": "EmeraldEnclave",
+      "title": "Emerald Enclave"
+    },
+    {
+      "id": "Harpers",
+      "title": "Harpers"
+    },
+    {
+      "id": "LordsAlliance",
+      "title": "Lordsʼ Alliance"
+    },
+    {
+      "id": "OrderGauntlet",
+      "title": "Order of the Gauntlet"
+    },
+    {
+      "id": "ThePurpleDragonKnights",
+      "title": "The Purple Dragon Knights"
+    },
+    {
+      "id": "RedWizards",
+      "title": "Red Wizards"
+    },
+    {
+      "id": "Zhentarim",
+      "title": "Zhentarim"
+    },
+    {
+      "id": "CriminalSyndicates",
+      "title": "Criminal Syndicates"
+    },
+    {
+      "id": "OtherOrganizations",
+      "title": "Other Organizations"
+    }
+  ],
+  "entities": [],
+  "links": [
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-001.factions-of-the-realms-tapestry.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-002.cult-of-the-dragon.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-003.cult-of-the-dragon-items.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-004.cult-of-the-dragon-archive.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-005.emerald-enclave.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-006.enclave-circles.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-007.centaur-caretaker.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-008.harpers.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-009.harpers-items.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-010.harper-hideouts.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-011.lords-alliance.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-012.coat-of-arms.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-013.noble-residence.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-014.order-of-the-gauntlet.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-015.order-of-the-guantlet-items.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-016.jousters-entertain.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-017.purple-dragon-knights.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-018.purple-dragon-items.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-019.amethyst-dragon-den.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-020.red-wizards.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-021.red-wizrds-items.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-022.skeletal-bastion-defender-arises.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-023.zhentarim.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-024.zhentarim-items.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-025.zhentarim-travel-stations.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-026.streets-of-baldurs-gate.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-027.flaming-fist-mercenary-fights.png",
+    "https://media.dndbeyond.com/compendium-images/frhof/JPqEhaazCgax0B8c/06-028.wizard-alustriel-silverhand.png",
+    "https://www.dndbeyond.com/equipment/24-lance",
+    "https://www.dndbeyond.com/equipment/462-exotic-saddle",
+    "https://www.dndbeyond.com/equipment/466-riding-saddle",
+    "https://www.dndbeyond.com/equipment/542-disguise-kit",
+    "https://www.dndbeyond.com/magic-items/10771756-thayan-spell-tattoo",
+    "https://www.dndbeyond.com/magic-items/10771764-harper-pin",
+    "https://www.dndbeyond.com/magic-items/10771768-tome-of-the-dragon",
+    "https://www.dndbeyond.com/magic-items/8960641-potion-of-healing",
+    "https://www.dndbeyond.com/magic-items/9228539-elven-chain",
+    "https://www.dndbeyond.com/magic-items/9228722-hewards-handy-haversack",
+    "https://www.dndbeyond.com/magic-items/9228911-orb-of-direction",
+    "https://www.dndbeyond.com/magic-items/9229085-spell-scroll",
+    "https://www.dndbeyond.com/monsters/4775839-riding-horse",
+    "https://www.dndbeyond.com/monsters/4775845-sprite",
+    "https://www.dndbeyond.com/monsters/4830980-blink-dog",
+    "https://www.dndbeyond.com/monsters/4831023-mage",
+    "https://www.dndbeyond.com/monsters/4904636-cultist",
+    "https://www.dndbeyond.com/monsters/4904746-cultist-fanatic",
+    "https://www.dndbeyond.com/monsters/4904816-knight",
+    "https://www.dndbeyond.com/monsters/5174957-scout",
+    "https://www.dndbeyond.com/monsters/5194905-awakened-shrub",
+    "https://www.dndbeyond.com/monsters/5194906-awakened-tree",
+    "https://www.dndbeyond.com/monsters/5194923-beholder",
+    "https://www.dndbeyond.com/monsters/5194939-centaur-trooper",
+    "https://www.dndbeyond.com/monsters/5194977-dryad",
+    "https://www.dndbeyond.com/monsters/5195136-myconid-adult",
+    "https://www.dndbeyond.com/monsters/5195139-myconid-sprout",
+    "https://www.dndbeyond.com/monsters/5195164-pixie",
+    "https://www.dndbeyond.com/monsters/5195195-satyr",
+    "https://www.dndbeyond.com/monsters/5195217-spy",
+    "https://www.dndbeyond.com/monsters/5195236-treant",
+    "https://www.dndbeyond.com/monsters/5195246-unicorn",
+    "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#Armor",
+    "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#LifestyleExpenses",
+    "https://www.dndbeyond.com/sources/dnd/br-2024/equipment#Weapons",
+    "https://www.dndbeyond.com/sources/dnd/dmg-2024",
+    "https://www.dndbeyond.com/sources/dnd/dmg-2024/bastions",
+    "https://www.dndbeyond.com/sources/dnd/dmg-2024/running-the-game#Travel",
+    "https://www.dndbeyond.com/sources/dnd/fraif/magic-items#HarperPin",
+    "https://www.dndbeyond.com/sources/dnd/free-rules/playing-the-game#Skills",
+    "https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#FriendlyAttitude",
+    "https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#HeroicInspiration",
+    "https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#HostileAttitude",
+    "https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#IndifferentAttitude",
+    "https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#StudyAction",
+    "https://www.dndbeyond.com/sources/dnd/frhof/a-guide-to-the-realms#LordsAlliance",
+    "https://www.dndbeyond.com/sources/dnd/frhof/magic-of-faerun#CircleMagic",
+    "https://www.dndbeyond.com/sources/dnd/ftod",
+    "https://www.dndbeyond.com/sources/dnd/mm-2024",
+    "https://www.dndbeyond.com/spells/2618953-resurrection",
+    "https://www.dndbeyond.com/spells/2618973-clone",
+    "https://www.dndbeyond.com/spells/2618987-commune",
+    "https://www.dndbeyond.com/spells/2619010-legend-lore",
+    "https://www.dndbeyond.com/spells/2619015-sending",
+    "https://www.dndbeyond.com/spells/2619221-zone-of-truth",
+    "https://www.dndbeyond.com/spells/2619222-alarm"
+  ],
+  "tables": [
+    {
+      "id": "FactionAttitudes",
+      "title": "Faction Attitudes",
+      "rows": [
+        [
+          "",
+          "Cult of the Dragon",
+          "Emerald Enclave",
+          "Harpers",
+          "Lords’ Alliance",
+          "Order of the Gauntlet",
+          "Purple Dragon Knights",
+          "Red Wizards",
+          "Zhentarim"
+        ],
+        [
+          "Cult of the Dragon",
+          "F",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "I",
+          "F"
+        ],
+        [
+          "Emerald Enclave",
+          "H",
+          "F",
+          "F",
+          "I",
+          "F",
+          "I",
+          "H",
+          "H"
+        ],
+        [
+          "Harpers",
+          "H",
+          "F",
+          "F",
+          "F",
+          "F",
+          "I",
+          "H",
+          "H"
+        ],
+        [
+          "Lords’ Alliance",
+          "H",
+          "I",
+          "F",
+          "F",
+          "F",
+          "F",
+          "H",
+          "H"
+        ],
+        [
+          "Order of the Gauntlet",
+          "H",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "H",
+          "H"
+        ],
+        [
+          "Purple Dragon Knights",
+          "H",
+          "I",
+          "I",
+          "F",
+          "F",
+          "F",
+          "H",
+          "I"
+        ],
+        [
+          "Red Wizards",
+          "I",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "I",
+          "F"
+        ],
+        [
+          "Zhentarim",
+          "F",
+          "H",
+          "H",
+          "H",
+          "H",
+          "I",
+          "F",
+          "F"
+        ]
+      ],
+      "csv": "tables/01-FactionAttitudes.csv"
+    },
+    {
+      "id": "CultoftheDragonRenown",
+      "title": "Cult of the Dragon Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "The Cult of the Dragon provides you a Poor lifestyle for free at its hideouts."
+        ],
+        [
+          "5+",
+          "You can hire Cult of the Dragon hirelings for half the usual cost."
+        ],
+        [
+          "10",
+          "You receive the honorary rank of dragonclaw. The first time your Renown Score reaches 10, the cult rewards you with one random Uncommon magic item."
+        ],
+        [
+          "15+",
+          "You receive the honorary rank of dragonwing. You can assign a squad of up to six Cultists to perform any task that doesn’t directly conflict with the cult’s doctrine. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ],
+        [
+          "25+",
+          "You receive the honorary rank of dragonfang. You can request the aid of one Cultist Fanatic for a mission. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ],
+        [
+          "30",
+          "The first time your Renown Score reaches 30, the cult rewards you with one random Rare magic item."
+        ],
+        [
+          "40+",
+          "You receive the honorary rank of dragonsoul. You can call in a favor to make a specific Humanoid creature “disappear” for 1d10 days. You must know the name of the target creature, but you don’t need to know their location. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ],
+        [
+          "50+",
+          "You receive the honorary rank of Wearer of Purple. All cultists obey your instruction and openly provide you information. In addition, you can request an audience with the cult’s inner circle. Once you use this reward, you can’t do so again."
+        ]
+      ],
+      "csv": "tables/02-CultoftheDragonRenown.csv"
+    },
+    {
+      "id": "CultoftheDragonTrinkets",
+      "title": "Cult of the Dragon Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "A dragon claw pendant on a leather cord"
+        ],
+        [
+          "2",
+          "Ashes of a dracolich in a small brass canister"
+        ],
+        [
+          "3",
+          "A map of an unknown dragon’s lair"
+        ],
+        [
+          "4",
+          "A black pearl etched with a Draconic rune"
+        ],
+        [
+          "5",
+          "A drop of dragon’s blood preserved in amber"
+        ],
+        [
+          "6",
+          "A scrap of purple silk"
+        ]
+      ],
+      "csv": "tables/03-CultoftheDragonTrinkets.csv"
+    },
+    {
+      "id": "DragonscarredBlessings",
+      "title": "Dragonscarred Blessings",
+      "rows": [
+        [
+          "1d8",
+          "Physical Feature"
+        ],
+        [
+          "1",
+          "You bear a facial scar in the shape of a dragon."
+        ],
+        [
+          "2",
+          "You have vestigial dragon horns, vestigial wings, or a vestigial tail."
+        ],
+        [
+          "3",
+          "Your eyes have slitted pupils and vividly colored irises."
+        ],
+        [
+          "4",
+          "Parts of your skin are covered in patches of reptilian scales."
+        ],
+        [
+          "5",
+          "Your blood is icy cold."
+        ],
+        [
+          "6",
+          "A flame crackles inside your chest, and you exhale bits of ash with every breath."
+        ],
+        [
+          "7",
+          "You crave and can digest foods your species would normally find inedible, such as whole eggs, raw poultry, dirt, or bones."
+        ],
+        [
+          "8",
+          "Your hair stands on end and crackles with static electricity."
+        ]
+      ],
+      "csv": "tables/04-DragonscarredBlessings.csv"
+    },
+    {
+      "id": "EmeraldEnclaveRenown",
+      "title": "Emerald Enclave Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "You can hire Emerald Enclave hirelings for half the usual cost."
+        ],
+        [
+          "5+",
+          "You can request a Caretaker ( Scout ) to accompany you on a journey and help you navigate, forage, and search. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ],
+        [
+          "10",
+          "The first time your Renown Score reaches 10, a Caretaker teaches you Druidic."
+        ],
+        [
+          "15+",
+          "You can buy Common and Uncommon potions and Spell Scrolls from the Emerald Enclave."
+        ],
+        [
+          "25+",
+          "If you or your companions are at risk of suffering from dehydration or malnutrition while within 10 miles of an enclave site, Caretakers bring you enough food and water to meet your needs."
+        ],
+        [
+          "30",
+          "The first time your Renown Score reaches 30, Caretakers provide you with 1d4 Potions of Healing (superior)."
+        ],
+        [
+          "40+",
+          "Your eyes turn bright green. Centaurs, treants, unicorns, and all Beasts are Friendly to you by default."
+        ],
+        [
+          "50+",
+          "Members of the Emerald Enclave openly share information with you. In addition, you can request a single audience with the Three. Once you use this reward, you can’t do so again."
+        ]
+      ],
+      "csv": "tables/05-EmeraldEnclaveRenown.csv"
+    },
+    {
+      "id": "EmeraldEnclaveTrinkets",
+      "title": "Emerald Enclave Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "A pair of earrings made from oak leaves that never wilt"
+        ],
+        [
+          "2",
+          "A miniature model cottage made of twigs"
+        ],
+        [
+          "3",
+          "A green-glowing firefly in a bottle"
+        ],
+        [
+          "4",
+          "A gourd that sounds like rustling leaves when held to one’s ear"
+        ],
+        [
+          "5",
+          "A preserved rabbit’s foot on a leather strap"
+        ],
+        [
+          "6",
+          "An antler shaped like an Elvish rune"
+        ]
+      ],
+      "csv": "tables/06-EmeraldEnclaveTrinkets.csv"
+    },
+    {
+      "id": "EmeraldEnclaveGroveCreatures",
+      "title": "Emerald Enclave Grove Creatures",
+      "rows": [
+        [
+          "Creature",
+          "Size"
+        ],
+        [
+          "Awakened Shrub",
+          "Small"
+        ],
+        [
+          "Awakened Tree",
+          "Huge"
+        ],
+        [
+          "Blink Dog",
+          "Medium"
+        ],
+        [
+          "Centaur Trooper",
+          "Large"
+        ],
+        [
+          "Dryad",
+          "Medium"
+        ],
+        [
+          "Myconid Adult",
+          "Medium"
+        ],
+        [
+          "Myconid Sprout",
+          "Small"
+        ],
+        [
+          "Pixie",
+          "Tiny"
+        ],
+        [
+          "Satyr",
+          "Medium"
+        ],
+        [
+          "Sprite",
+          "Tiny"
+        ],
+        [
+          "Treant",
+          "Large"
+        ],
+        [
+          "Unicorn",
+          "Large"
+        ]
+      ],
+      "csv": "tables/07-EmeraldEnclaveGroveCreatures.csv"
+    },
+    {
+      "id": "HarperPersonas2",
+      "title": "Harper Personas",
+      "rows": [
+        [
+          "1d8",
+          "Persona"
+        ],
+        [
+          "1",
+          "Rusty Riba, a rowdy smith with a folksy accent, filthy fingernails, and a quick temper"
+        ],
+        [
+          "2",
+          "Father Temino, a morose priest of Amaunator, Helm, Chauntea, or another well-known deity, who offers somber counsel in a monotone"
+        ],
+        [
+          "3",
+          "Pippi Toobs, a talented but overeager busker, whose performances include whistling, sleight of hand, and foot juggling"
+        ],
+        [
+          "4",
+          "Aargus, a humorless patriarch who’s always complaining about his seven good-for-nothing kids who ran off to become adventurers"
+        ],
+        [
+          "5",
+          "Aunt Cecilia, a silent sage, friend of animals, and inveterate winker, who’s never without a bag of birdseed"
+        ],
+        [
+          "6",
+          "Johann Overbridge, a scatterbrained rookie guard in ill-fitting armor who never has his papers in order"
+        ],
+        [
+          "7",
+          "Vincent, a young thrill seeker and shameless heartbreaker with a fresh black eye and a cocky grin"
+        ],
+        [
+          "8",
+          "Liza Lily, a flower seller with worried expression and a chronic cough, who looks even more pathetic than her wilted posies"
+        ]
+      ],
+      "csv": "tables/08-HarperPersonas2.csv"
+    },
+    {
+      "id": "HarperRenown",
+      "title": "Harper Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "You can stay in any Harper stronghold. While there, the Harpers provide you a Modest lifestyle for free."
+        ],
+        [
+          "5+",
+          "You can buy Common potions and scrolls at Harper strongholds."
+        ],
+        [
+          "10",
+          "The first time your Renown Score reaches 10, you learn one persona from the Harper Personas table."
+        ],
+        [
+          "15+",
+          "You receive a 15 percent discount when you buy potions, scrolls, and adventuring gear at Harper strongholds."
+        ],
+        [
+          "25",
+          "The first time your Renown Score reaches 25, you receive a Harper Pin (silver) (see Forgotten Realms: Adventures in Faerûn) and learn an additional persona from the Harper Personas table."
+        ],
+        [
+          "30+",
+          "When you enter a settlement for the first time, local Harpers freely share any notable rumors and important intel with you."
+        ],
+        [
+          "40",
+          "The first time your Renown Score reaches 40, you receive a Harper Pin (golden) (see Forgotten Realms: Adventures in Faerûn) and learn an additional persona from the Harper Personas table."
+        ],
+        [
+          "50+",
+          "You can request a single audience with the High Harpers. Once you use this reward, you can’t do so again."
+        ]
+      ],
+      "csv": "tables/09-HarperRenown.csv"
+    },
+    {
+      "id": "HarperTrinkets",
+      "title": "Harper Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "A broken harmonica"
+        ],
+        [
+          "2",
+          "A powder compact with a hidden compartment"
+        ],
+        [
+          "3",
+          "A 2-foot-long peacock feather"
+        ],
+        [
+          "4",
+          "A trick coin that’s heads on both sides"
+        ],
+        [
+          "5",
+          "A pair of red-tinted spectacles"
+        ],
+        [
+          "6",
+          "A scroll of sheet music for an unknown instrument"
+        ]
+      ],
+      "csv": "tables/10-HarperTrinkets.csv"
+    },
+    {
+      "id": "LordsAllianceRenown",
+      "title": "Lords’ Alliance Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "Nobles from Amphail, Daggerford, and Yartar are Friendly to you by default."
+        ],
+        [
+          "5+",
+          "While in an alliance settlement whose nobles are Friendly to you by default, you can buy potions and Spell Scrolls from an alliance quartermaster at a 10 percent discount. A Spell Scroll bought with this discount can contain a spell of level 3 or lower."
+        ],
+        [
+          "10",
+          "The first time your Renown Score reaches 10, your lord gives you one random Uncommon magic item."
+        ],
+        [
+          "15+",
+          "Nobles from Longsaddle, Mirabar, and Neverwinter are Friendly to you by default."
+        ],
+        [
+          "25+",
+          "In any Lords’ Alliance settlement, you can enlist a spellcaster to cast the Sending spell for you at no charge, targeting an alliance representative."
+        ],
+        [
+          "30+",
+          "Nobles from Baldur’s Gate, Mithral Hall, Silverymoon, and Waterdeep are Friendly to you by default."
+        ],
+        [
+          "40",
+          "The first time your Renown Score reaches 40, your lord gives you one random Rare magic item."
+        ],
+        [
+          "50+",
+          "You can request an audience with any representative of the Lords’ Alliance. In addition, you can request a detail of up to three Knights to accompany you for one mission. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ]
+      ],
+      "csv": "tables/11-LordsAllianceRenown.csv"
+    },
+    {
+      "id": "LordsAllianceTrinkets",
+      "title": "Lords’ Alliance Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "A scrap from a defeated army’s banner"
+        ],
+        [
+          "2",
+          "A bit and bridle engraved with the name of a famous steed"
+        ],
+        [
+          "3",
+          "The broken blade of a sword used in a famous battle"
+        ],
+        [
+          "4",
+          "The left glove of a lord who went mysteriously missing"
+        ],
+        [
+          "5",
+          "An articulated toy horse and knight"
+        ],
+        [
+          "6",
+          "A spaulder emblazoned with the insignia of an unidentified lord"
+        ]
+      ],
+      "csv": "tables/12-LordsAllianceTrinkets.csv"
+    },
+    {
+      "id": "OrderoftheGauntletRenown",
+      "title": "Order of the Gauntlet Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "You can stay freely at any chapter of the Order of the Gauntlet, which provides you with a Modest lifestyle."
+        ],
+        [
+          "5+",
+          "You earn the honorary title of knight of the guard. Patrons and priests of any temple or shrine of Helm, Hoar, Tor, or Tyr are Friendly to you by default."
+        ],
+        [
+          "10",
+          "The first time your Renown Score reaches 10, the order gifts you one random Uncommon magic item from the Armor, Ring, or Weapon category."
+        ],
+        [
+          "15+",
+          "You earn the honorary title of knight of the banner. Spellcasters at any temple or shrine at which priests are Friendly to you by default and will cast spells of level 2 or lower for you for free."
+        ],
+        [
+          "25+",
+          "When you visit a temple at which priests are Friendly to you by default, you can enlist 1d4 Knights to aid you for 10 days. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ],
+        [
+          "30+",
+          "You earn the honorary title of knight of justice. Patrons and priests of any temple, shrine, or other established presence of a deity associated with a good-aligned plane of existence are Friendly to you by default."
+        ],
+        [
+          "40",
+          "The first time your Renown Score reaches 40, the order gifts you one random Rare magic item from the Armor, Ring, or Weapon category."
+        ],
+        [
+          "50+",
+          "You earn the honorary title of chapter knight. If you or one of your allies dies and the body is brought to a temple at which priests are Friendly to you by default, agents of the order cast the Resurrection spell, targeting the deceased. This reward is free the first time you use it. On subsequent occasions, you must provide any Material components normally consumed by the spell."
+        ]
+      ],
+      "csv": "tables/13-OrderoftheGauntletRenown.csv"
+    },
+    {
+      "id": "OrderoftheGauntletTrinkets",
+      "title": "Order of the Gauntlet Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "A white feather as heavy as lead"
+        ],
+        [
+          "2",
+          "An empty vial made from stained glass"
+        ],
+        [
+          "3",
+          "A single cone of gold-flecked incense"
+        ],
+        [
+          "4",
+          "A silken blindfold"
+        ],
+        [
+          "5",
+          "One half of a pair of manacles"
+        ],
+        [
+          "6",
+          "A tarnished aspergillum"
+        ]
+      ],
+      "csv": "tables/14-OrderoftheGauntletTrinkets.csv"
+    },
+    {
+      "id": "PurpleDragonKnightsRenown",
+      "title": "Purple Dragon Knights Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "The Purple Dragon Knights provide you a Comfortable lifestyle for free at Purplemont, the faction’s fortress in Suzail."
+        ],
+        [
+          "5+",
+          "You can hire Cormyrean hirelings for half the usual cost."
+        ],
+        [
+          "10",
+          "The first time your Renown Score reaches 10, the Purple Dragon Knights give you an Uncommon magic item from the Armor or Weapon category."
+        ],
+        [
+          "15+",
+          "You are given an honorary Cormyrean knighthood. The royal family of Cormyr is Friendly to you by default."
+        ],
+        [
+          "25+",
+          "Amethyst dragons are Friendly to you by default."
+        ],
+        [
+          "30+",
+          "You can command a troop of 1d6 Knights to help you on a mission or complete one task that doesn’t go against the Purple Dragon Knights’ core principles. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ],
+        [
+          "40+",
+          "You are trusted by the Purple Dragon Knights’ Great Knight, who confides in you and provides information."
+        ],
+        [
+          "50+",
+          "You are asked to take care of an amethyst dragon egg until it hatches. Additionally, you can call on a High Knight to perform a major favor for you, such as granting a private audience with the royal family. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ]
+      ],
+      "csv": "tables/15-PurpleDragonKnightsRenown.csv"
+    },
+    {
+      "id": "PurpleDragonKnightTrinkets",
+      "title": "Purple Dragon Knight Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "An amethyst dragon wyrmling’s claw"
+        ],
+        [
+          "2",
+          "A common purple quartz cut to resemble a dragon’s eye"
+        ],
+        [
+          "3",
+          "A signal whistle audible only to amethyst dragons"
+        ],
+        [
+          "4",
+          "A robin’s egg encased in amber"
+        ],
+        [
+          "5",
+          "A whetstone that leaves any blade it hones faintly glittery"
+        ],
+        [
+          "6",
+          "A vamplate taken from a slain rival jouster"
+        ]
+      ],
+      "csv": "tables/16-PurpleDragonKnightTrinkets.csv"
+    },
+    {
+      "id": "AmethystDragonQuests",
+      "title": "Amethyst Dragon Quests",
+      "rows": [
+        [
+          "1d6",
+          "Quest"
+        ],
+        [
+          "1",
+          "“Destroy a cell of the Cult of the Dragon, and bring me the cult leader’s head.”"
+        ],
+        [
+          "2",
+          "“Find a lance that befits my majesty.”"
+        ],
+        [
+          "3",
+          "“Travel to another world. Return to me only once you have something worth showing.”"
+        ],
+        [
+          "4",
+          "“A psychic disturbance pains me. Locate the monster causing this, and slay it.”"
+        ],
+        [
+          "5",
+          "“I yearn to see an aerie atop a mountain of unparalleled beauty. Take this amethyst to such a place.”"
+        ],
+        [
+          "6",
+          "“I sense the presence of a wayward flumph somewhere on this world. Help this flumph find its cloister.”"
+        ]
+      ],
+      "csv": "tables/17-AmethystDragonQuests.csv"
+    },
+    {
+      "id": "RedWizardsRenown",
+      "title": "Red Wizards Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "You know the locations of Thayan enclaves around Faerûn and can enter and stay in them, providing you a Comfortable lifestyle for free."
+        ],
+        [
+          "5+",
+          "You can buy the following kinds of adventuring gear from Thayan merchants at half cost: Arcane Focus, Ink, Ink Pen, Paper, Parchment, Potion of Healing , and Spell Scroll (cantrip or level 1)."
+        ],
+        [
+          "10",
+          "The first time your Renown Score reaches 10, the Red Wizards give you an Uncommon magic item from the Rod, Staff, or Wand category."
+        ],
+        [
+          "15+",
+          "You have Advantage on ability checks made to influence a creature while bartering to buy or sell a magic item."
+        ],
+        [
+          "25+",
+          "You gain access to a tattoo artist who can ink Thayan Spell Tattoos on your body (see “Tattoo Magic” below)."
+        ],
+        [
+          "30",
+          "The first time your Renown Score reaches 30, the Red Wizards give you a Rare magic item from the Rod, Staff, Wand, or Wondrous Item category."
+        ],
+        [
+          "40+",
+          "When preparing to cast a Circle spell (see chapter 5 ) in a town or larger settlement, you can recruit 1d4 Mages to assist you for free. The mages arrive in 1d10 days. Once you use this reward, you can’t do so again until your Renown Score increases."
+        ],
+        [
+          "50",
+          "The first time your Renown Score reaches 50, the Red Wizards give you a Very Rare magic item from the Rod, Staff, Wand, or Wondrous Item category."
+        ]
+      ],
+      "csv": "tables/18-RedWizardsRenown.csv"
+    },
+    {
+      "id": "RedWizardTrinkets",
+      "title": "Red Wizard Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "A gnarled wand made from petrified yew"
+        ],
+        [
+          "2",
+          "A glass jar containing the preserved heart of an unknown animal"
+        ],
+        [
+          "3",
+          "A unicorn figurine carved from obsidian"
+        ],
+        [
+          "4",
+          "A tattoo needle made from one of your own bones"
+        ],
+        [
+          "5",
+          "A bronze amulet in the shape of a scorpion"
+        ],
+        [
+          "6",
+          "A razor made of crimson steel"
+        ]
+      ],
+      "csv": "tables/19-RedWizardTrinkets.csv"
+    },
+    {
+      "id": "ZhentarimRenown",
+      "title": "Zhentarim Renown",
+      "rows": [
+        [
+          "Renown Score",
+          "Reward"
+        ],
+        [
+          "3+",
+          "You earn the honorary title of fang. You can stay in Zhentarim-controlled safe houses and inns, providing you a Poor lifestyle for free."
+        ],
+        [
+          "5+",
+          "You can reliably sell stolen goods in settlements."
+        ],
+        [
+          "10",
+          "The first time your Renown Score reaches 10, you receive a random Uncommon magic item."
+        ],
+        [
+          "15+",
+          "You earn the honorary title of wolf. You receive a 10% discount when buying weapons, armor, and adventuring gear in Zhentarim-controlled markets."
+        ],
+        [
+          "25+",
+          "You earn the honorary title of viper. In Zhentarim-controlled settlements, you have Advantage on Charisma ( Intimidation ) checks made to influence others."
+        ],
+        [
+          "30+",
+          "You can assign a group of up to six Spies to complete a task that doesn’t interfere with the Zhentarim’s business. Once you use this reward, you can’t do so again until your Renown Score increases. In addition, the first time your Renown Score reaches 30, an ardragon gives you a writ for a Zhentarim insignia (see “Zhentarim Insignias” below)."
+        ],
+        [
+          "40+",
+          "You earn the honorary title of ardragon and receive the authority and funds necessary to establish your own Zhentarim outpost. In addition, you can call on a Zhentarim-allied Beholder for help on a single mission. Once you use this reward, you can’t do so again."
+        ],
+        [
+          "50+",
+          "You earn the honorary title of dread lord. In addition, the first time your Renown Score reaches 50, Zhentarim agents cast the Clone spell, targeting you, for free."
+        ]
+      ],
+      "csv": "tables/20-ZhentarimRenown.csv"
+    },
+    {
+      "id": "ZhentarimTrinkets",
+      "title": "Zhentarim Trinkets",
+      "rows": [
+        [
+          "1d6",
+          "Trinket"
+        ],
+        [
+          "1",
+          "A broken dagger etched with your name"
+        ],
+        [
+          "2",
+          "A glass eye that always turns to face you"
+        ],
+        [
+          "3",
+          "A gold-colored serpent’s tooth"
+        ],
+        [
+          "4",
+          "A counterfeit gold coin"
+        ],
+        [
+          "5",
+          "A crystal tattoo needle"
+        ],
+        [
+          "6",
+          "A contract on a slip of parchment that’s impervious to creases, tears, and fire"
+        ]
+      ],
+      "csv": "tables/21-ZhentarimTrinkets.csv"
+    },
+    {
+      "id": "CheeseBagContents",
+      "title": "Cheese Bag Contents",
+      "rows": [
+        [
+          "1d12",
+          "Cheese Variety"
+        ],
+        [
+          "1",
+          "Arabellan cheddar"
+        ],
+        [
+          "2",
+          "Chessentan lotus cheese"
+        ],
+        [
+          "3",
+          "Damarite red"
+        ],
+        [
+          "4",
+          "Elturian gray"
+        ],
+        [
+          "5",
+          "Farmer’s cheese"
+        ],
+        [
+          "6",
+          "Green Calishite"
+        ],
+        [
+          "7",
+          "Mist cheese"
+        ],
+        [
+          "8",
+          "Nut cheese"
+        ],
+        [
+          "9",
+          "Pepper cheese"
+        ],
+        [
+          "10",
+          "Turmish brick"
+        ],
+        [
+          "11",
+          "Vilhon blanc"
+        ],
+        [
+          "12",
+          "Waterdhavian"
+        ]
+      ],
+      "csv": "tables/22-CheeseBagContents.csv"
+    }
+  ]
+}
