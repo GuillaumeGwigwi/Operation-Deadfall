@@ -1,0 +1,63 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [],
+  "encounters": [
+    {
+      "id": "cdc-i2",
+      "name": "I2 · Les striges endormies",
+      "description": "Trois striges pendent au plafond parmi les dépouilles desséchées de petits animaux. Elles s’éveillent sous une lumière vive ou au moindre bruit dépassant un murmure. Les personnages peuvent voir la faible lueur des scarabées voisins sans que celle-ci réveille les parasites.",
+      "tactics": "Obscurité, sauf lueur des scarabées. Réveiller les parasites au bruit ou à la lumière vive.",
+      "objectives": "Passer en chuchotant vers la lueur de I3.",
+      "events": "",
+      "gmNotes": "I1 · L’entrée piétinée — Des os ont été enfoncés dans le sol par des sabots lourds. Un test de Sagesse (Survie) DD 11 permet d’identifier les traces d’une créature bipède de grande taille et de suivre sa piste vers l’ouest.",
+      "groups": [
+        {
+          "templateId": "stirge",
+          "count": 3,
+          "hpMode": "template",
+          "playerName": "Stirge"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-i3",
+      "name": "I3 · Les scarabées lumineux",
+      "description": "Deux scarabées de feu géants cherchent des larves au pied de vieux murs. Ils sont indifférents et se défendent si on les attaque. Un test de Sagesse (Dressage) DD 12 permet de gagner la confiance de l’un d’eux ; agiter une lumière donne l’Avantage. Un scarabée favorable suit le personnage dans ces galeries et éclaire les lieux. Sa lumière lui donne l’Avantage pour remarquer les portes secrètes, comme dans l’aventure d’origine. Il ne quitte pas ce domaine.\nLa porte vers le repaire des gobelours et celle qui donne sur la cache du labyrinthe se découvrent par une recherche et un test de Sagesse (Perception) DD 15, si aucune autre approche ne les a déjà révélées.",
+      "tactics": "Obscurité, sauf lueur des scarabées. Ils se défendent seulement en cas d’agression.",
+      "objectives": "Gagner un guide lumineux pour découvrir les passages.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "scarabee-de-feu-geant",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Scarabée de feu géant"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-i4",
+      "name": "I4 · Le labyrinthe de terre et de brique",
+      "description": "Le minotaure rôde entre des piliers épais. Les marques de cornes et les traces de sabots permettent de suivre ses déplacements. Il attaque à vue et ne répond pas aux supplications. Une diversion, une fuite ou un contournement peuvent néanmoins réussir ; la victoire n’exige pas forcément de le tuer.",
+      "tactics": "Obscurité, sauf lueur des scarabées. Suivre les traces entre les piliers. Le minotaure charge à vue.",
+      "objectives": "Le détourner pour accéder à la cache.",
+      "events": "",
+      "gmNotes": "I5 · La cache des bandits — Un coffre a été laissé par des bandits que le minotaure a tués. Il contient 120 po et un objet magique.",
+      "groups": [
+        {
+          "templateId": "minotaure-de-baphomet",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Minotaure de Baphomet"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [],
+  "encounters": [
+    {
+      "id": "cdc-d4",
+      "name": "D4 · Le trône d’anniversaire",
+      "description": "Une cheffe gobeline et quatre guerriers gobelins dansent autour d’un siège bancal. La cheffe porte un chapeau de fête et souffle dans un mirliton. En voyant des intrus, elle exige de savoir qui les a invités.\nLes gobelins sont hostiles, mais un test de Charisme (Persuasion) DD 13 peut désamorcer la rencontre. Un présent impressionnant, un objet magique ou un cadeau préparé dans la salle voisine obtient le même résultat sans test ; une offrande d’au moins 10 po convient également. La cheffe admet alors les nouveaux venus à sa fête, ce qui permet de négocier la libération de Vinx et la restitution de sa tenture. Elle n’est pas obligée de rendre les deux gratuitement. En cas d’échec du test, les gobelins attaquent les intrus.\nLa tenture, d’une valeur de 90 po, et un objet magique sont cachés sous le coussin du trône. Si Vinx apprend que les personnages veulent conserver la tenture, elle exige qu’ils lui rendent son héritage et les combat s’ils refusent. Un passage à l’ouest rejoint le poste des hobgobelins ; la fête n’en fait pas des alliés sûrs des visiteurs.",
+      "tactics": "Torches, lumière vive. Accepter les cadeaux avant de lancer les dés. Négocier séparément la libération et la tenture.",
+      "objectives": "Retrouver Vinx en D2 et récupérer son héritage.",
+      "events": "Yelena offre au groupe 300 po, le gîte et les repas si Vinx est retrouvée. La libérer en D2 demande une action sans test.",
+      "gmNotes": "D1 · L’entrée décorée — Des gobelins coiffés de bonnets pointus ont été peints sur la paroi. Une inscription mal orthographiée souhaite un bon anniversaire à la cheffe. Les traces d’une petite troupe chaussée conduisent à l’intérieur ; les gardes se sont joints à la fête.\nD3 · La salle des présents — Des cadeaux maladroitement emballés s’accumulent près d’un gâteau écrasé. On y trouve une dent particulièrement longue, une viande déjà mâchée et un champignon à l’odeur infecte. Les personnages peuvent réutiliser ces présents ou se servir de la salle pour mettre au point une entrée en scène.\nD2 · Vinx est ligotée près des tonneaux. Elle a vu les gobelours préparer le raid et les silhouettes en robe traverser le ravin. Elle offre un objet magique caché dans un tonneau si on lui rend sa tenture.",
+      "groups": [
+        {
+          "templateId": "chef-gobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Cheffe gobeline",
+          "label": "Cheffe gobeline"
+        },
+        {
+          "templateId": "guerrier-gobelin",
+          "count": 4,
+          "hpMode": "template",
+          "playerName": "Guerrier gobelin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-d4v",
+      "name": "D4 · La tenture de Vinx",
+      "description": "La tenture, d’une valeur de 90 po, et un objet magique sont cachés sous le coussin du trône. Si Vinx apprend que les personnages veulent conserver la tenture, elle exige qu’ils lui rendent son héritage et les combat s’ils refusent. Un passage à l’ouest rejoint le poste des hobgobelins ; la fête n’en fait pas des alliés sûrs des visiteurs.",
+      "tactics": "Torches, lumière vive. Uniquement si le groupe refuse de rendre la tenture. Vinx est normalement une alliée.",
+      "objectives": "Restituer l’héritage et éviter le duel.",
+      "events": "",
+      "gmNotes": "Adaptation — Vinx (base La Guilde — Éclaireur).\nD2 · Vinx dans l’impasse — La naine est ligotée près de vieux tonneaux. La libérer demande une action et aucun test. Elle est soulagée de reconnaître que Yelena a envoyé du secours, mais sa colère revient dès qu’on évoque la tenture volée. Vinx sait que la tenture se trouve dans la chambre de la cheffe.\nVinx peut raconter ce qu’elle a vu : des gobelours ont demandé des lances et parlé d’une attaque prochaine ; l’un voulait engager l’ogre ; des silhouettes en robes sombres traversent parfois le ravin sans être inquiétées par les pillards. Elle ne sait pas ce qu’elles font dans le sanctuaire. Si le groupe souhaite poursuivre, elle peut l’accompagner et montrer les entrées qu’elle a reconnues ; si les joueurs préfèrent la ramener, elle peut accepter de récupérer plus tard son bien familial.\nAvant sa capture, elle a caché un objet magique dans un tonneau. Si les personnages l’aident à retrouver la tenture, elle leur remet ce bien en remerciement.",
+      "groups": [
+        {
+          "templateId": "eclaireur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Vinx",
+          "label": "Vinx"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-d5",
+      "name": "D5 · Le passage entoilé",
+      "description": "Une araignée géante se cache dans le tunnel méridional. Elle attaque les créatures non gobelines qui entrent dans son territoire. Les toiles gênent le déplacement sans immobiliser : ce sont des terrains difficiles. Une masse de toile de 3 mètres de côté a une CA de 10 et 5 points de vie ; elle est vulnérable au feu et insensible aux dégâts contondants, perforants, de poison et psychiques.\nUne porte secrète, repérable par un test de Sagesse (Perception) DD 15 lors d’une recherche, rejoint la réserve d’Oggdug. Les gobelins connaissent ce chemin et l’évitent lorsqu’ils entendent le dragonnet rouge de l’autre côté.",
+      "tactics": "Torches, lumière vive. Profiter du terrain difficile pour isoler le premier intrus.",
+      "objectives": "Franchir les toiles et trouver le passage vers E3.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "araignee-geante",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Araignée géante"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

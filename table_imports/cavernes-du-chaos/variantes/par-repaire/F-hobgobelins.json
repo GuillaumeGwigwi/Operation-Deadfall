@@ -1,0 +1,108 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [],
+  "encounters": [
+    {
+      "id": "cdc-f1",
+      "name": "F1 · La barricade et le bluff",
+      "description": "Une sentinelle se tient derrière deux barricades de lances. Elle somme les visiteurs de décliner leur intention et invoque les trente guerriers de sa garnison. Un test de Sagesse (Intuition) DD 13 révèle son bluff. Un test de Charisme (Persuasion) DD 14 peut la rendre indifférente ; avoir décelé son mensonge donne l’Avantage. Elle prévient alors le groupe de l’arrivée du cube, sans lui ouvrir librement le poste.\nUne barricade constitue un terrain difficile et inflige 1d6 dégâts perforants à une créature qui la traverse. Elle procure un abri partiel. Elle possède une CA de 15, 4 points de vie et l’immunité aux dégâts de poison et psychiques. Si la sentinelle est débordée, elle sonne du cor et se replie vers le dortoir.",
+      "tactics": "Obscurité. Tenir les barricades. Si la défense cède, sonner du cor puis se replier en F4.",
+      "objectives": "Déceler le bluff et obtenir un avertissement.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "guerrier-hobgobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Guerrier hobgobelin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-f2",
+      "name": "F2 · Le circuit du cube",
+      "description": "Un cube gélatineux parcourt les galeries dans le sens inverse des aiguilles d’une montre. Il accomplit un tour en une minute environ et s’écarte parfois vers le passage des gobelins. Les barricades le maintiennent hors des pièces habitées. Une troupe attentive peut l’attirer vers l’entrée et refermer la porte derrière lui.\nLe cube n’est pas dressé au point de reconnaître des alliés. Il menace toute créature qu’il peut engloutir, y compris les hobgobelins imprudents.",
+      "tactics": "Obscurité. Faire avancer le cube à contresens des aiguilles d’une montre, y compris vers les soldats.",
+      "objectives": "Le détourner ou s’abriter derrière une barricade.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "cube-gelatineux",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Cube gélatineux"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-f4",
+      "name": "F4 · Le dernier coffre",
+      "description": "Un hobgobelin défend un coffre près de douze couchettes, dont quatre seulement ont servi récemment. Si le cor a retenti, les deux archers le rejoignent. Il refuse de livrer les derniers biens de sa compagnie et combat les intrus qui tentent de les prendre.\nLe coffre contient des fourrures valant 75 po, 20 po et un objet magique. Un accord conclu avec la sentinelle peut éviter d’arriver ici comme des assaillants ; il ne transforme pas le gardien en hôte généreux.",
+      "tactics": "Obscurité. Au cor, déplacer les archers de F5. Conserver les PV de la sentinelle si elle se replie ici. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Passer sans dépouiller la compagnie ou prendre le coffre.",
+      "events": "",
+      "gmNotes": "F3 · Le réfectoire protégé — Les barricades tiennent le cube à l’écart des tables. Des couverts trop nombreux pour quatre soldats rendent la faiblesse du groupe perceptible. Les occupants ne tiennent pas de réunion secrète avec le culte ; leurs préoccupations sont la nourriture, leurs armes et la sécurité du poste.",
+      "groups": [
+        {
+          "templateId": "guerrier-hobgobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Guerrier hobgobelin"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Archers",
+          "trigger": "Le cor a sonné.",
+          "groups": [
+            {
+              "templateId": "guerrier-hobgobelin",
+              "count": 2,
+              "hpMode": "template",
+              "playerName": "Guerrier hobgobelin"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Sentinelle",
+          "trigger": "Repli réussi. Reporter ses PV restants.",
+          "groups": [
+            {
+              "templateId": "guerrier-hobgobelin",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Guerrier hobgobelin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-f5",
+      "name": "F5 · La salle d’exercice",
+      "description": "Deux hobgobelins tirent sur des cibles de paille. S’ils n’ont pas été avertis d’une trêve et n’ont pas rejoint le dortoir, ils attaquent les intrus. Le râtelier vidé montre les pertes de la compagnie. Une conversation peut apprendre que des cultistes tentent parfois de recruter des guerriers pour « la vie d’après », proposition qu’ils méprisent.",
+      "tactics": "Obscurité. Jouer seulement si les archers sont encore ici et ignorent la trêve.",
+      "objectives": "Obtenir la piste des recruteurs du culte.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "guerrier-hobgobelin",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Guerrier hobgobelin"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

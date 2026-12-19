@@ -1,0 +1,150 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [],
+  "encounters": [
+    {
+      "id": "cdc-k2",
+      "name": "K2 · Zurf le gardien",
+      "description": "Un zombie ogre se tient dans le couloir. Il s’agit de Zurf, reconnaissable par Oggdug ou par une description donnée par son frère. Il laisse passer ceux qui portent les vêtements du culte et attaque les autres.\nLes personnages peuvent tromper le gardien, le contourner ou le détruire. Si Oggdug les a accompagnés jusque-là, il reconnaît Zurf, mais n’ose pas s’en approcher.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Vérifier les habits de chaque visiteur. Oggdug reste à distance. Robe sombre et broche au crâne fendu. La robe rouge seule ne suffit pas.",
+      "objectives": "Passer le gardien ou libérer Zurf de sa servitude.",
+      "events": "",
+      "gmNotes": "K1 · Le vestibule sombre — La première chambre est laissée dans la pénombre. Le chant de Narthus et l’odeur de Zurf fournissent deux avertissements différents. Les personnages peuvent s’arrêter pour observer sans déclencher automatiquement tout le sanctuaire.",
+      "groups": [
+        {
+          "templateId": "ogre-zombi",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Colosse en décomposition",
+          "label": "Zurf"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-k4",
+      "name": "K4 · Les morts dans l’attente",
+      "description": "Quatre zombies errent dans une pièce nue. Ils attaquent les vivants qui ne portent pas la tenue du culte. Lorsque la cloche sonne, ils rejoignent l’autel s’ils peuvent encore s’y rendre. Une porte bloquée ou une diversion réellement mise en place peut les retarder ; leurs renforts ne traversent pas la pierre.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Les morts ignorent les tenues du culte. Au son de la cloche, rejoindre K5 si possible.",
+      "objectives": "Bloquer le passage vers l’autel ou neutraliser les morts.",
+      "events": "",
+      "gmNotes": "K3 · La chapelle des novices — Quatre piliers soutiennent une voûte au-dessus d’une salle vide. Des marques au sol indiquent les places où les fidèles s’agenouillent. Cette pièce donne de l’espace pour une discussion, une diversion ou une retraite.",
+      "groups": [
+        {
+          "templateId": "zombi",
+          "count": 4,
+          "hpMode": "template",
+          "playerName": "Zombi"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-k5",
+      "name": "K5 · L’autel et la cloche",
+      "description": "Trois autels font face à une estrade garnie de cinq sièges. Des tentures violettes pendent aux murs. Au centre de la salle, une cloche de fer noir est suspendue à un support. Narthus projette du sang sur des amas d’ossements en récitant ses litanies.\nNarthus est hostile aux personnages, même s’ils portent une tenue volée. Il peut les prendre pour des candidats venus se soumettre, mais les questionne avant de les laisser approcher. S’il est interrompu ou démasque une menace, il appelle les intrus des blasphémateurs et tente de sonner la cloche.\nLa sonnerie. Une créature à 1,50 mètre ou moins peut sonner la cloche au prix d’une action Bonus. Les quatre amas d’os de cette salle se relèvent alors en squelettes hostiles ; les zombies de la pièce voisine accourent. Les morts-vivants suivent les ordres de Narthus. Les quatre amas ne fournissent pas une réserve infinie de nouveaux squelettes à chaque sonnerie.\nLes personnages peuvent empêcher le geste, éloigner le battant avec leurs moyens, isoler les renforts ou viser l’officiant. Narthus n’obtient pas une action gratuite entre deux tours parce que le récit veut qu’il termine sa cérémonie. Son profil particulier doit être disponible au MJ avant le combat.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Au tour de Narthus, action bonus à 1,50 m de la cloche. Quatre amas en tout. Vérifier la route depuis K4. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Empêcher la sonnerie et emporter la cloche à la source des Aulnes.",
+      "events": "Sonnerie à gérer manuellement en action bonus à 1,50 m. Utiliser les boutons de renforts pour les os et les zombies disponibles. La cloche est presque indestructible. La détacher et l’emporter met la relique hors de portée de Narthus, mais ne la détruit pas. Prévoir les moyens de décrocher et de transporter cette pièce de fer. Immergée dans la source consacrée décrite plus loin, elle perd définitivement sa puissance.",
+      "gmNotes": "Adaptation — Narthus (base La Guilde — Prêtre).",
+      "groups": [
+        {
+          "templateId": "pretre",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Officiant",
+          "label": "Narthus"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Les os se relèvent",
+          "trigger": "Première sonnerie uniquement.",
+          "groups": [
+            {
+              "templateId": "squelette",
+              "count": 4,
+              "hpMode": "template",
+              "playerName": "Squelette"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Zombi · 1",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        },
+        {
+          "id": "rf-3",
+          "label": "Zombi · 2",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        },
+        {
+          "id": "rf-4",
+          "label": "Zombi · 3",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        },
+        {
+          "id": "rf-5",
+          "label": "Zombi · 4",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-k7",
+      "name": "K7 · Ivlis devant son trophée",
+      "description": "Dans une chambre richement meublée, Ivlis s’agenouille devant une tête de démon fixée au mur. Elle s’adresse à son trophée lorsqu’elle se croit seule. La tête ne répond pas par un pouvoir nouveau.\nIvlis tente d’abord de séduire les personnages par des promesses de puissance, de richesses et d’immortalité. Elle leur demande de se soumettre au culte et d’accepter de devenir des morts-vivants. À un Mage Rouge, elle présente son culte comme une voie qu’aucun zulkir ne lui a offerte. À un guerrier, elle promet de ne plus craindre la mort. Elle n’a aucune raison de raconter tout son passé avant qu’on puisse l’interrompre.\n« Vos maîtres vous féliciteront tant que vous leur serez utiles. Ici, vous pourriez cesser de demander leur permission. »\nCes paroles ouvrent une décision, pas une soumission automatique. Si les personnages refusent ou attaquent, Ivlis combat. Lorsque ses points de vie tombent à 15 ou moins, elle tente de fuir par la porte secrète pour reconstituer son culte ailleurs. Si elle s’échappe, elle emporte ce qu’elle peut réellement atteindre ; elle ne récupère pas la cloche à distance.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Proposer le marché avant l’initiative. À 15 PV ou moins, Ivlis cherche la sortie secrète.",
+      "objectives": "Empêcher sa fuite ou récupérer le brouillon pour Yelena.",
+      "events": "La tête de démon pivote et révèle 100 po, un grenat de 100 po et deux objets magiques. Parmi les effets d’Ivlis se trouve aussi un brouillon non envoyé, raturé et sans adresse de remise. Il n’est pas nécessaire de découvrir la cache du trophée pour le trouver si les personnages examinent ses effets.\n« À qui peut porter une offre au seigneur Szass Tam, zulkir de nécromancie. Je possède une cloche qui relève les os sans attendre le talent d’un mage. Je demande protection et audience en échange de sa remise. Je peux en montrer l’effet. »",
+      "gmNotes": "Adaptation — Ivlis (base La Guilde — Cultiste fanatique).\nLe papier n’a ni réponse jointe, ni marque de réception, ni nom d’intermédiaire identifiable. Ivlis cherche un protecteur ; elle n’a pas établi de contact. Si elle est interrogée, elle admet vouloir obtenir une audience, mais peut exagérer son importance pour négocier sa vie. La cloche conserve ses seuls pouvoirs décrits en K5. Elle n’est ni un prototype du Malefice Mortum ni une création de Szass Tam.\nK6 · La salle des visiteurs — Des sièges confortables entourent une table basse. Ivlis y reçoit ceux qu’elle espère convertir. Les personnages peuvent l’utiliser pour demander une audience ou y découvrir des vêtements réservés aux nouveaux membres.\nK8 · Le faux trésor et la fuite — Un coffre de fer noir s’ouvre lorsque quelqu’un approche à 1,50 mètre et répand 300 fausses pièces d’or. Un examen sommaire suffit à constater leur nature. Ivlis compte sur la cupidité de ses poursuivants pour gagner du temps. Les portes secrètes se découvrent depuis l’extérieur par un test de Sagesse (Perception) DD 15 lors d’une recherche ; elles sont évidentes depuis la pièce cachée.",
+      "groups": [
+        {
+          "templateId": "cultiste-fanatique",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Femme au trophée",
+          "label": "Ivlis"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

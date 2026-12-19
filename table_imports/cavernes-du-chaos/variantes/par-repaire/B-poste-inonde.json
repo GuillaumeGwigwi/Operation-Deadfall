@@ -1,0 +1,223 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [
+    {
+      "id": "cdc-kuo",
+      "name": "Maraudeur kuo-toa",
+      "type": "Aberration",
+      "size": "M",
+      "cr": "1/2",
+      "ac": 13,
+      "hp": 18,
+      "hpFormula": "4d8",
+      "speed": "9 m, nage 9 m",
+      "abilities": {
+        "str": 14,
+        "dex": 12,
+        "con": 10,
+        "int": 10,
+        "wis": 12,
+        "cha": 8
+      },
+      "senses": "Vision dans le noir 36 m",
+      "languages": "commun des profondeurs",
+      "actions": [
+        {
+          "id": "lance",
+          "name": "Harpon",
+          "category": "action",
+          "resolution": "attack",
+          "attackBonus": 4,
+          "melee": true,
+          "damage": [
+            {
+              "dice": "1d8+2",
+              "type": "perforant"
+            }
+          ],
+          "range": "1,5 m"
+        },
+        {
+          "id": "filet",
+          "name": "Filet lesté",
+          "category": "action",
+          "resolution": "save",
+          "range": "4,5 m",
+          "save": {
+            "ability": "dex",
+            "dc": 12,
+            "onSuccess": "none"
+          },
+          "effects": [
+            {
+              "name": "Entravé",
+              "on": "fail",
+              "duration": {
+                "type": "manual"
+              }
+            }
+          ],
+          "description": "Une cible de taille G ou inférieure. Action pour se libérer par un test de Force DD 12. Filet CA 10, 5 PV."
+        },
+        {
+          "id": "amphibie",
+          "name": "Amphibie",
+          "category": "trait",
+          "resolution": "none",
+          "description": "Respire dans l’eau et dans l’air."
+        }
+      ],
+      "initBonus": 1,
+      "gmNotes": "Profil maison pour Gauros. Valeurs proposées, à ajuster selon la table."
+    }
+  ],
+  "encounters": [
+    {
+      "id": "cdc-b2",
+      "name": "B2 · Le guetteur de vapeur",
+      "description": "Le méphite est indifférent et s’ennuie. Il siffle pour attirer un visage près de la fente, puis souffle une vapeur inoffensive en riant. Si on le rejoint par l’intérieur, il feint la bonne volonté et propose de montrer « les trésors des anciens soldats » dans le dortoir occupé par les kuo-toa. Il espère assister à une bagarre.",
+      "tactics": "Obscurité. Le guetteur tente de conduire les visiteurs en B6.",
+      "objectives": "Éviter de se faire attirer au dortoir.",
+      "events": "",
+      "gmNotes": "B1 · La meurtrière — Une fente verticale surveille l’entrée. Si les personnages avancent bruyamment ou avec une lumière vive, un filet de vapeur en sort : le méphite du poste voisin vient regarder. La fente lui procure un abri aux trois quarts.",
+      "groups": [
+        {
+          "templateId": "mephite-de-vapeur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Méphite de vapeur"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-b5",
+      "name": "B5 · Le bassin chaud",
+      "description": "Un méphite poursuit une grenouille au-dessus d’une nappe d’eau tiède profonde d’une trentaine de centimètres. Le bassin est un terrain difficile. Le méphite reste indifférent tant que personne ne gâche son jeu ; s’il se bat, les méphites des postes voisins le rejoignent.",
+      "tactics": "Obscurité. Faire entrer les autres méphites seulement si le jeu dégénère. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Traverser le bassin sans interrompre la chasse à la grenouille.",
+      "events": "",
+      "gmNotes": "B4 · L’armurerie rouillée — Des armes et des armures inutilisables gisent parmi les toiles. Les râteliers anciens montrent que le poste accueillait autrefois des défenseurs.",
+      "groups": [
+        {
+          "templateId": "mephite-de-vapeur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Méphite de vapeur"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Guetteur",
+          "trigger": "Combat dans le bassin",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Méphite de la fontaine",
+          "trigger": "Combat dans le bassin",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-b6",
+      "name": "B6 · L’ancien dortoir",
+      "description": "Deux maraudeurs kuo-toa gravent des signes sur les murs. Hostiles, ils cherchent à maîtriser les intrus pour les enfermer, puis se disputent déjà ce qu’ils en feront. Les méphites leur apportent parfois des visiteurs sans que les deux groupes soient de véritables alliés.",
+      "tactics": "Obscurité. Les maraudeurs veulent des captifs. Les méphites observent.",
+      "objectives": "Éviter la capture ou organiser une évasion depuis B3.",
+      "events": "",
+      "gmNotes": "Adaptation — Maraudeur kuo-toa (profil maison).\nB3 · Les cellules ouvertes — Quatre cellules vides occupent le mur. Deux contiennent des restes sous des vêtements en lambeaux. Les portes ne sont pas verrouillées. Les kuo-toa comptent y enfermer leurs prises ; aucune trace ne permet de croire que Vinx est passée ici.",
+      "groups": [
+        {
+          "templateId": "cdc-kuo",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Maraudeur kuo-toa"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-b7",
+      "name": "B7 · La fontaine rompue",
+      "description": "La source jaillit d’une fontaine brisée et coule vers le bassin. Le troisième méphite écoute le bruit de l’eau. Il attaque s’il est rudement dérangé et appelle alors les autres. Les personnages peuvent aussi l’observer, passer discrètement ou profiter d’une diversion.",
+      "tactics": "Obscurité. Un dérangement brutal provoque son appel. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Passer à la faveur du bruit de l’eau.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "mephite-de-vapeur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Méphite de vapeur"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Guetteur",
+          "trigger": "Appel de la fontaine",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Méphite du bassin",
+          "trigger": "Appel de la fontaine",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-b8",
+      "name": "B8 · Les coffres de la réserve",
+      "description": "Une porte fermée mais non verrouillée donne sur deux coffres. L’un est une mimique, qui attaque lorsqu’une créature s’approche à 1,50 mètre. Le véritable coffre contient 150 po et un objet magique.",
+      "tactics": "Obscurité. Attendre qu’un explorateur soit à portée du faux coffre.",
+      "objectives": "Identifier le véritable coffre.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "mimique",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Coffre"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

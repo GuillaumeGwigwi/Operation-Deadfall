@@ -1,0 +1,903 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [],
+  "encounters": [
+    {
+      "id": "cdc-a2",
+      "name": "A2 · La sentinelle kobold",
+      "description": "Un guerrier kobold monte une garde distraite. Son attitude initiale est indifférente. Il veut surtout éviter de porter seul la responsabilité du dragonnet. Une explication pacifique, une plaisanterie ou une chanson peuvent le disposer favorablement : un test de Charisme (Persuasion, Tromperie ou Représentation) DD 10 convient selon l’approche.\nEn cas de réussite, il prévient les personnages que les « nombreuses-pattes » occupent la galerie voisine. En cas d’échec menaçant, il fuit vers ses compagnons en criant. Il n’attaque pas d’emblée un groupe qui lui parle sans le menacer.",
+      "tactics": "Obscurité. La sentinelle vient au bruit de la chute. Lui laisser poser sa question.",
+      "objectives": "Obtenir son avertissement sans provoquer l’alerte.",
+      "events": "",
+      "gmNotes": "A1 · L’entrée piégée — Un tunnel de terre battue conduit aux logements. Une toile sale dissimule une fosse profonde de 3 mètres. Un personnage qui examine le passage remarque son camouflage grossier ; il est alors possible de longer la fosse. Une chute inflige 1d6 dégâts contondants. Les prises des parois permettent d’en sortir sans difficulté particulière.\nLe bruit d’une chute attire la sentinelle. Elle s’approche, triomphante, et demande aux intrus ce qu’ils veulent avant de comprendre qu’ils peuvent encore se défendre.",
+      "groups": [
+        {
+          "templateId": "guerrier-kobold",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Guerrier kobold"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-a3",
+      "name": "A3 · Le dépotoir aux mille-pattes",
+      "description": "Deux mille-pattes géants fouillent les déchets. Ils attaquent les créatures qui entrent dans leur réduit. Les kobolds les redoutent. Si les personnages les débarrassent de cette menace, ils obtiennent un accueil favorable auprès des occupants du repaire, même si les premières paroles ont été maladroites.",
+      "tactics": "Obscurité. Les deux bêtes jaillissent des détritus dès qu’on entre.",
+      "objectives": "Libérer la galerie pour gagner la confiance des kobolds.",
+      "events": "",
+      "gmNotes": "Adaptation — Mille-pattes géant (profil maison).",
+      "groups": [
+        {
+          "templateId": "cdc-mille",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Mille-pattes géant"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-a4",
+      "name": "A4 · Les couchages en désordre",
+      "description": "Cinq guerriers kobolds discutent devant leurs lits de paille. Ils sont indifférents, sauf si le groupe a tué leur sentinelle. L’un veut rapporter le petit dragon ; un autre soutient qu’un dragon adulte fera d’eux les maîtres du ravin. Aucun ne sait combien de temps il faudrait attendre.\nLa discussion peut renseigner les personnages : les kobolds ont vu une naine traînée vers les cavernes où l’on entend chanter. Ils ignorent son nom. Dans le bric-à-brac des couchages se trouvent 25 po et le petit trésor magique indiqué dans l’annexe des récompenses.",
+      "tactics": "Obscurité. Vérifier le sort de la sentinelle avant de fixer leur attitude.",
+      "objectives": "Retrouver la piste de la naine près des chants.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "guerrier-kobold",
+          "count": 5,
+          "hpMode": "template",
+          "playerName": "Guerrier kobold"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-a5",
+      "name": "A5 · Le dragonnet dans le garde-manger",
+      "description": "Un dragonnet de cuivre est assis entre des sacs de grains et des viandes salées. Deux guerriers kobolds lui présentent des débris brillants. Le dragonnet connaît assez son état pour savoir qu’il n’est pas chez lui, mais ne sait pas retrouver son nid. Il n’a pas encore de nom.\nUn personnage peut l’apaiser par un test de Charisme (Persuasion, Tromperie ou Représentation) DD 10. Offrir au moins 10 po donne l’Avantage au test. S’il est calmé, le dragonnet demande de l’aide pour décider s’il doit rester ou repartir. Les kobolds acceptent sa décision. Les personnages n’ont pas à lui promettre une adoption pour obtenir un renseignement.\nEn cas d’échec du test d’apaisement, ou si les personnages tentent de voler son maigre trésor, le dragonnet attaque. Il se défend également si on l’attaque ; les kobolds se tiennent à l’écart du combat. Si le dragonnet vainc tous les personnages, ceux-ci se réveillent une heure plus tard à l’extérieur de la caverne, avec 1 point de vie chacun. Son tas contient 25 po et un objet magique. Une solution pacifique peut faire du repaire un endroit où reprendre souffle, sans transformer le dragonnet en compagnon de combat automatique.",
+      "tactics": "Obscurité. Les deux kobolds restent à l’écart. Attendre la tentative d’apaisement.",
+      "objectives": "Calmer le petit ou quitter la grotte en vie.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "dragonnet-de-cuivre",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Dragonnet de cuivre"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-b2",
+      "name": "B2 · Le guetteur de vapeur",
+      "description": "Le méphite est indifférent et s’ennuie. Il siffle pour attirer un visage près de la fente, puis souffle une vapeur inoffensive en riant. Si on le rejoint par l’intérieur, il feint la bonne volonté et propose de montrer « les trésors des anciens soldats » dans le dortoir occupé par les kuo-toa. Il espère assister à une bagarre.",
+      "tactics": "Obscurité. Le guetteur tente de conduire les visiteurs en B6.",
+      "objectives": "Éviter de se faire attirer au dortoir.",
+      "events": "",
+      "gmNotes": "B1 · La meurtrière — Une fente verticale surveille l’entrée. Si les personnages avancent bruyamment ou avec une lumière vive, un filet de vapeur en sort : le méphite du poste voisin vient regarder. La fente lui procure un abri aux trois quarts.",
+      "groups": [
+        {
+          "templateId": "mephite-de-vapeur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Méphite de vapeur"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-b5",
+      "name": "B5 · Le bassin chaud",
+      "description": "Un méphite poursuit une grenouille au-dessus d’une nappe d’eau tiède profonde d’une trentaine de centimètres. Le bassin est un terrain difficile. Le méphite reste indifférent tant que personne ne gâche son jeu ; s’il se bat, les méphites des postes voisins le rejoignent.",
+      "tactics": "Obscurité. Faire entrer les autres méphites seulement si le jeu dégénère. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Traverser le bassin sans interrompre la chasse à la grenouille.",
+      "events": "",
+      "gmNotes": "B4 · L’armurerie rouillée — Des armes et des armures inutilisables gisent parmi les toiles. Les râteliers anciens montrent que le poste accueillait autrefois des défenseurs.",
+      "groups": [
+        {
+          "templateId": "mephite-de-vapeur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Méphite de vapeur"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Guetteur",
+          "trigger": "Combat dans le bassin",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Méphite de la fontaine",
+          "trigger": "Combat dans le bassin",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-b6",
+      "name": "B6 · L’ancien dortoir",
+      "description": "Deux maraudeurs kuo-toa gravent des signes sur les murs. Hostiles, ils cherchent à maîtriser les intrus pour les enfermer, puis se disputent déjà ce qu’ils en feront. Les méphites leur apportent parfois des visiteurs sans que les deux groupes soient de véritables alliés.",
+      "tactics": "Obscurité. Les maraudeurs veulent des captifs. Les méphites observent.",
+      "objectives": "Éviter la capture ou organiser une évasion depuis B3.",
+      "events": "",
+      "gmNotes": "Adaptation — Maraudeur kuo-toa (profil maison).\nB3 · Les cellules ouvertes — Quatre cellules vides occupent le mur. Deux contiennent des restes sous des vêtements en lambeaux. Les portes ne sont pas verrouillées. Les kuo-toa comptent y enfermer leurs prises ; aucune trace ne permet de croire que Vinx est passée ici.",
+      "groups": [
+        {
+          "templateId": "cdc-kuo",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Maraudeur kuo-toa"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-b7",
+      "name": "B7 · La fontaine rompue",
+      "description": "La source jaillit d’une fontaine brisée et coule vers le bassin. Le troisième méphite écoute le bruit de l’eau. Il attaque s’il est rudement dérangé et appelle alors les autres. Les personnages peuvent aussi l’observer, passer discrètement ou profiter d’une diversion.",
+      "tactics": "Obscurité. Un dérangement brutal provoque son appel. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Passer à la faveur du bruit de l’eau.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "mephite-de-vapeur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Méphite de vapeur"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Guetteur",
+          "trigger": "Appel de la fontaine",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Méphite du bassin",
+          "trigger": "Appel de la fontaine",
+          "groups": [
+            {
+              "templateId": "mephite-de-vapeur",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Méphite de vapeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-b8",
+      "name": "B8 · Les coffres de la réserve",
+      "description": "Une porte fermée mais non verrouillée donne sur deux coffres. L’un est une mimique, qui attaque lorsqu’une créature s’approche à 1,50 mètre. Le véritable coffre contient 150 po et un objet magique.",
+      "tactics": "Obscurité. Attendre qu’un explorateur soit à portée du faux coffre.",
+      "objectives": "Identifier le véritable coffre.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "mimique",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Coffre"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-c4",
+      "name": "C4 · Le couloir du charognard",
+      "description": "Le charognard rampant se déplace au plafond et attaque les autres créatures à vue. Il cherche à se nourrir ; ses attaques et leurs effets sont ceux de son profil. Les personnages peuvent chercher à l’attirer hors du passage plutôt que de combattre dans la galerie.",
+      "tactics": "Obscurité. Surveiller le plafond. La bête attaque à vue.",
+      "objectives": "Dégager le couloir et rapporter la nouvelle à la nothic.",
+      "events": "",
+      "gmNotes": "Adaptation — Charognard rampant (profil maison).\nC1 · Les runes interrompues — Des motifs géométriques couvrent la pierre. Un test d’Intelligence (Arcanes) DD 13 permet d’y reconnaître des défenses inachevées contre l’observation magique. Elles n’ont aucun effet : elles ne bloquent pas les sorts des personnages.\nC2 · Le cercle calciné — Des bougies noires entourent une figure tracée à la craie. L’intérieur du cercle porte des marques de brûlure. Un test d’Intelligence (Arcanes) DD 13 indique qu’un rituel s’est terminé de manière désastreuse.\nC3 · La bibliothèque humide — Les livres traitent d’alchimie, de géométrie et de métallurgie. Sur une table, un volume à couverture renforcée de fer est ouvert sur une gravure de cloche. Le passage lisible décrit la cloche du Chaos : elle attire les monstres et peut réveiller les morts. Il indique qu’une source consacrée peut détruire son pouvoir.\nLe texte fournit cette information à quiconque prend le temps de le lire. Une annotation décrit un petit bassin sous des aulnes, en contrebas du chemin d’approche. Yelena et les habitants connaissent ce lieu comme la source des Aulnes, un ancien lieu de dévotion à Chauntéa. Ce renseignement donne une issue possible sans révéler d’emblée la position du sanctuaire.",
+      "groups": [
+        {
+          "templateId": "cdc-charognard",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Créature du plafond"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-c5",
+      "name": "C5 · Le laboratoire isolé",
+      "description": "La nothic tourne entre ses paillasses, suivie d’une épée volante animée. Les deux sont d’abord indifférentes. La créature demande aux visiteurs de tuer le charognard afin de pouvoir reprendre ses recherches.\nEn échange, elle offre les possessions du mort de sa cellule. Elle connaît les cultistes, qui lui ont proposé de les rejoindre ; elle les a chassés parce qu’ils voulaient emporter un livre. Si l’on évoque une cloche, elle désigne sa bibliothèque et prévient que les « chanteurs aux os » habitent derrière les galeries de l’ours-hibou. Elle ne connaît pas tous les corridors du sanctuaire.\nLa clé de la réserve est sur une table. La voler sans être remarquée nécessite un test de Dextérité (Escamotage) DD 14. Une tentative découverte déclenche la colère de la nothic et de sa garde. Si les personnages lui parlent de son ancienne forme, elle oscille entre avidité et peur ; elle ne retrouve pas miraculeusement ses souvenirs à la première conversation.",
+      "tactics": "Obscurité. Proposer d’abord le marché. L’épée défend sa maîtresse si on la menace.",
+      "objectives": "Obtenir l’accès à la cellule ou la piste de la cloche en C3.",
+      "events": "",
+      "gmNotes": "Adaptation — Nothic (profil maison).\nC6 · La cellule du malheureux explorateur — Le corps d’un nain repose derrière des barreaux non verrouillés. Il cherchait des richesses et a été tué par la nothic dix jours auparavant. Un test de Sagesse (Médecine) DD 10 révèle les traces de dégâts nécrotiques. Ses effets comprennent 60 po et un objet magique. La nothic ne cache pas son meurtre si on la questionne ; elle présente l’intrusion du nain comme une offense impardonnable.\nC7 · La réserve de recherche — La porte verrouillée s’ouvre avec la clé du laboratoire. Un test de Dextérité (Escamotage) DD 15 avec des outils de voleur permet de crocheter la serrure ; un test de Force (Athlétisme) DD 15 permet de forcer la porte. Un coffre ouvert renferme 100 po et un objet magique.",
+      "groups": [
+        {
+          "templateId": "cdc-nothic",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Silhouette voûtée"
+        },
+        {
+          "templateId": "epee-volante-animee",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Épée volante animée"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-d4",
+      "name": "D4 · Le trône d’anniversaire",
+      "description": "Une cheffe gobeline et quatre guerriers gobelins dansent autour d’un siège bancal. La cheffe porte un chapeau de fête et souffle dans un mirliton. En voyant des intrus, elle exige de savoir qui les a invités.\nLes gobelins sont hostiles, mais un test de Charisme (Persuasion) DD 13 peut désamorcer la rencontre. Un présent impressionnant, un objet magique ou un cadeau préparé dans la salle voisine obtient le même résultat sans test ; une offrande d’au moins 10 po convient également. La cheffe admet alors les nouveaux venus à sa fête, ce qui permet de négocier la libération de Vinx et la restitution de sa tenture. Elle n’est pas obligée de rendre les deux gratuitement. En cas d’échec du test, les gobelins attaquent les intrus.\nLa tenture, d’une valeur de 90 po, et un objet magique sont cachés sous le coussin du trône. Si Vinx apprend que les personnages veulent conserver la tenture, elle exige qu’ils lui rendent son héritage et les combat s’ils refusent. Un passage à l’ouest rejoint le poste des hobgobelins ; la fête n’en fait pas des alliés sûrs des visiteurs.",
+      "tactics": "Torches, lumière vive. Accepter les cadeaux avant de lancer les dés. Négocier séparément la libération et la tenture.",
+      "objectives": "Retrouver Vinx en D2 et récupérer son héritage.",
+      "events": "Yelena offre au groupe 300 po, le gîte et les repas si Vinx est retrouvée. La libérer en D2 demande une action sans test.",
+      "gmNotes": "D1 · L’entrée décorée — Des gobelins coiffés de bonnets pointus ont été peints sur la paroi. Une inscription mal orthographiée souhaite un bon anniversaire à la cheffe. Les traces d’une petite troupe chaussée conduisent à l’intérieur ; les gardes se sont joints à la fête.\nD3 · La salle des présents — Des cadeaux maladroitement emballés s’accumulent près d’un gâteau écrasé. On y trouve une dent particulièrement longue, une viande déjà mâchée et un champignon à l’odeur infecte. Les personnages peuvent réutiliser ces présents ou se servir de la salle pour mettre au point une entrée en scène.\nD2 · Vinx est ligotée près des tonneaux. Elle a vu les gobelours préparer le raid et les silhouettes en robe traverser le ravin. Elle offre un objet magique caché dans un tonneau si on lui rend sa tenture.",
+      "groups": [
+        {
+          "templateId": "chef-gobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Cheffe gobeline",
+          "label": "Cheffe gobeline"
+        },
+        {
+          "templateId": "guerrier-gobelin",
+          "count": 4,
+          "hpMode": "template",
+          "playerName": "Guerrier gobelin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-d4v",
+      "name": "D4 · La tenture de Vinx",
+      "description": "La tenture, d’une valeur de 90 po, et un objet magique sont cachés sous le coussin du trône. Si Vinx apprend que les personnages veulent conserver la tenture, elle exige qu’ils lui rendent son héritage et les combat s’ils refusent. Un passage à l’ouest rejoint le poste des hobgobelins ; la fête n’en fait pas des alliés sûrs des visiteurs.",
+      "tactics": "Torches, lumière vive. Uniquement si le groupe refuse de rendre la tenture. Vinx est normalement une alliée.",
+      "objectives": "Restituer l’héritage et éviter le duel.",
+      "events": "",
+      "gmNotes": "Adaptation — Vinx (base La Guilde — Éclaireur).\nD2 · Vinx dans l’impasse — La naine est ligotée près de vieux tonneaux. La libérer demande une action et aucun test. Elle est soulagée de reconnaître que Yelena a envoyé du secours, mais sa colère revient dès qu’on évoque la tenture volée. Vinx sait que la tenture se trouve dans la chambre de la cheffe.\nVinx peut raconter ce qu’elle a vu : des gobelours ont demandé des lances et parlé d’une attaque prochaine ; l’un voulait engager l’ogre ; des silhouettes en robes sombres traversent parfois le ravin sans être inquiétées par les pillards. Elle ne sait pas ce qu’elles font dans le sanctuaire. Si le groupe souhaite poursuivre, elle peut l’accompagner et montrer les entrées qu’elle a reconnues ; si les joueurs préfèrent la ramener, elle peut accepter de récupérer plus tard son bien familial.\nAvant sa capture, elle a caché un objet magique dans un tonneau. Si les personnages l’aident à retrouver la tenture, elle leur remet ce bien en remerciement.",
+      "groups": [
+        {
+          "templateId": "eclaireur",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Vinx",
+          "label": "Vinx"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-d5",
+      "name": "D5 · Le passage entoilé",
+      "description": "Une araignée géante se cache dans le tunnel méridional. Elle attaque les créatures non gobelines qui entrent dans son territoire. Les toiles gênent le déplacement sans immobiliser : ce sont des terrains difficiles. Une masse de toile de 3 mètres de côté a une CA de 10 et 5 points de vie ; elle est vulnérable au feu et insensible aux dégâts contondants, perforants, de poison et psychiques.\nUne porte secrète, repérable par un test de Sagesse (Perception) DD 15 lors d’une recherche, rejoint la réserve d’Oggdug. Les gobelins connaissent ce chemin et l’évitent lorsqu’ils entendent le dragonnet rouge de l’autre côté.",
+      "tactics": "Torches, lumière vive. Profiter du terrain difficile pour isoler le premier intrus.",
+      "objectives": "Franchir les toiles et trouver le passage vers E3.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "araignee-geante",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Araignée géante"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-e2",
+      "name": "E2 · Le mercenaire sur ses fourrures",
+      "description": "Un ogre est allongé sur des peaux d’ours et se cure les dents avec une épée rouillée. Son premier accueil est hostile : il exige un paiement ou ordonne aux intrus de partir. Un personnage peut l’amuser, le tromper ou l’apaiser par un test de Charisme approprié DD 10. En cas d’échec ou de tentative pour réduire son prix, il attaque. En cas de violence, Oggdug appelle Dent-de-Braise lorsqu’il perd la moitié de ses points de vie.\nEngager Oggdug. Il réclame 25 po aux nouveaux clients pour un combat, puis 50 po pour chaque engagement suivant. Le dragon reçoit la moitié de ses gains. L’ogre accepte de combattre dans le ravin, sauf près de l’ours-hibou et dans le sanctuaire. Il ne devient pas une recrue permanente du groupe.\nSon frère. Si on lui demande pourquoi, Oggdug cesse de fanfaronner. Zurf, son frère aîné, a été tué par l’ours-hibou. Les cultistes ont emporté les restes et les ont relevés. Oggdug a vu son frère garder leur couloir ; il ne veut plus le revoir ainsi. Il peut indiquer l’entrée du sanctuaire sans demander aux personnages de venger Zurf. S’ils proposent de mettre fin à cette servitude, cela lui donne une raison personnelle de leur parler, mais ne supprime pas sa peur.\nSous les peaux sont cachés 60 po, du fromage et de l’eau-de-vie. Oggdug défend ces modestes richesses si quelqu’un essaie de les prendre.",
+      "tactics": "Lumière faible le jour, obscurité la nuit. À mi-vie, appeler Dent-de-Braise si le dragonnet peut intervenir. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Recruter l’ogre, obtenir la piste de Zurf ou se dégager.",
+      "events": "",
+      "gmNotes": "E1 · Le collet à charogne — Une carcasse pourrissante masque un collet. Un test de Sagesse (Perception) DD 13 le repère. Le désarmer exige un test de Dextérité (Escamotage) DD 13 ; un échec le déclenche. Une créature qui touche ou déplace la carcasse doit réussir un jet de sauvegarde de Dextérité DD 12 ou se retrouver suspendue, entravée, à 1,50 mètre du sol. Couper la corde ou réussir un test de Dextérité (Acrobaties) DD 15 permet de se libérer. Le bruit attire l’ogre.",
+      "groups": [
+        {
+          "templateId": "ogre",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Oggdug",
+          "label": "Oggdug"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Dent-de-Braise",
+          "trigger": "Oggdug tombe à la moitié de ses PV et appelle.",
+          "groups": [
+            {
+              "templateId": "dragonnet-rouge",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Dent-de-Braise",
+              "label": "Dent-de-Braise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-e3",
+      "name": "E3 · Le perchoir du dragonnet",
+      "description": "Dent-de-Braise, dragonnet rouge, domine la pièce depuis une corniche haute de 3 mètres. Il réclame 10 po par personnage pour ne pas les brûler. Un test de Charisme (Persuasion) DD 13 peut éviter ce tribut ; flatter sa grandeur donne l’Avantage. Un paiement ou une réussite lui fait ordonner aux personnages de quitter la caverne tant qu’ils le peuvent : ils peuvent repartir sans combat, pas explorer librement son antre. En cas d’échec du test ou s’ils refusent de partir, il attaque.\nS’il est combattu, Oggdug vient voir ce qui se passe. Selon la relation nouée auparavant, l’ogre peut défendre son associé ou profiter du conflit pour se débarrasser d’un partenaire trop exigeant. Le trésor du dragon comprend 50 po et un objet magique parmi des armes et provisions abîmées. La porte secrète vers les gobelins est trop étroite pour l’ogre et donne sur le territoire de l’araignée.",
+      "tactics": "Lumière faible le jour, obscurité la nuit. Le dragon réclame son tribut depuis la corniche. Décider du camp d’Oggdug avant de l’ajouter. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Obtenir le droit de repartir ou vaincre le dragonnet.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "dragonnet-rouge",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Dent-de-Braise",
+          "label": "Dent-de-Braise"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Oggdug",
+          "trigger": "Seulement s’il défend Dent-de-Braise.",
+          "groups": [
+            {
+              "templateId": "ogre",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Oggdug",
+              "label": "Oggdug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-f1",
+      "name": "F1 · La barricade et le bluff",
+      "description": "Une sentinelle se tient derrière deux barricades de lances. Elle somme les visiteurs de décliner leur intention et invoque les trente guerriers de sa garnison. Un test de Sagesse (Intuition) DD 13 révèle son bluff. Un test de Charisme (Persuasion) DD 14 peut la rendre indifférente ; avoir décelé son mensonge donne l’Avantage. Elle prévient alors le groupe de l’arrivée du cube, sans lui ouvrir librement le poste.\nUne barricade constitue un terrain difficile et inflige 1d6 dégâts perforants à une créature qui la traverse. Elle procure un abri partiel. Elle possède une CA de 15, 4 points de vie et l’immunité aux dégâts de poison et psychiques. Si la sentinelle est débordée, elle sonne du cor et se replie vers le dortoir.",
+      "tactics": "Obscurité. Tenir les barricades. Si la défense cède, sonner du cor puis se replier en F4.",
+      "objectives": "Déceler le bluff et obtenir un avertissement.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "guerrier-hobgobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Guerrier hobgobelin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-f2",
+      "name": "F2 · Le circuit du cube",
+      "description": "Un cube gélatineux parcourt les galeries dans le sens inverse des aiguilles d’une montre. Il accomplit un tour en une minute environ et s’écarte parfois vers le passage des gobelins. Les barricades le maintiennent hors des pièces habitées. Une troupe attentive peut l’attirer vers l’entrée et refermer la porte derrière lui.\nLe cube n’est pas dressé au point de reconnaître des alliés. Il menace toute créature qu’il peut engloutir, y compris les hobgobelins imprudents.",
+      "tactics": "Obscurité. Faire avancer le cube à contresens des aiguilles d’une montre, y compris vers les soldats.",
+      "objectives": "Le détourner ou s’abriter derrière une barricade.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "cube-gelatineux",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Cube gélatineux"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-f4",
+      "name": "F4 · Le dernier coffre",
+      "description": "Un hobgobelin défend un coffre près de douze couchettes, dont quatre seulement ont servi récemment. Si le cor a retenti, les deux archers le rejoignent. Il refuse de livrer les derniers biens de sa compagnie et combat les intrus qui tentent de les prendre.\nLe coffre contient des fourrures valant 75 po, 20 po et un objet magique. Un accord conclu avec la sentinelle peut éviter d’arriver ici comme des assaillants ; il ne transforme pas le gardien en hôte généreux.",
+      "tactics": "Obscurité. Au cor, déplacer les archers de F5. Conserver les PV de la sentinelle si elle se replie ici. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Passer sans dépouiller la compagnie ou prendre le coffre.",
+      "events": "",
+      "gmNotes": "F3 · Le réfectoire protégé — Les barricades tiennent le cube à l’écart des tables. Des couverts trop nombreux pour quatre soldats rendent la faiblesse du groupe perceptible. Les occupants ne tiennent pas de réunion secrète avec le culte ; leurs préoccupations sont la nourriture, leurs armes et la sécurité du poste.",
+      "groups": [
+        {
+          "templateId": "guerrier-hobgobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Guerrier hobgobelin"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Archers",
+          "trigger": "Le cor a sonné.",
+          "groups": [
+            {
+              "templateId": "guerrier-hobgobelin",
+              "count": 2,
+              "hpMode": "template",
+              "playerName": "Guerrier hobgobelin"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Sentinelle",
+          "trigger": "Repli réussi. Reporter ses PV restants.",
+          "groups": [
+            {
+              "templateId": "guerrier-hobgobelin",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Guerrier hobgobelin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-f5",
+      "name": "F5 · La salle d’exercice",
+      "description": "Deux hobgobelins tirent sur des cibles de paille. S’ils n’ont pas été avertis d’une trêve et n’ont pas rejoint le dortoir, ils attaquent les intrus. Le râtelier vidé montre les pertes de la compagnie. Une conversation peut apprendre que des cultistes tentent parfois de recruter des guerriers pour « la vie d’après », proposition qu’ils méprisent.",
+      "tactics": "Obscurité. Jouer seulement si les archers sont encore ici et ignorent la trêve.",
+      "objectives": "Obtenir la piste des recruteurs du culte.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "guerrier-hobgobelin",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Guerrier hobgobelin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-g2",
+      "name": "G2 · Le bassin trouble",
+      "description": "Deux vases grises se cachent dans un bassin profond d’une soixantaine de centimètres, qui constitue un terrain difficile. Elles attaquent à moins de 1,50 mètre. L’eau contient une coupe sertie de pierres valant 100 po et un objet magique. Ce qui brille n’est pas un indice nécessaire au culte : les personnages peuvent refuser ce risque.",
+      "tactics": "Obscurité. Révéler les vases à 1,50 m, dans le terrain difficile.",
+      "objectives": "Récupérer la coupe ou renoncer à la plongée.",
+      "events": "",
+      "gmNotes": "Adaptation — Vase grise du bassin (base La Guilde — Vase grise).\nG1 · Les os de l’entrée — Des os rongés se mêlent aux restes d’animaux, de monstres et de voyageurs. Les traces de bec permettent de comprendre que le responsable n’est pas une bande de pillards.",
+      "groups": [
+        {
+          "templateId": "vase-grise",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Masse grisâtre",
+          "label": "Vase grise du bassin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-g5",
+      "name": "G5 · La tanière et le ressaut",
+      "description": "L’ours-hibou tourne entre des nids de feuilles et de branches. Hostile, il attaque les autres créatures à vue. À l’extrémité méridionale, un passage se trouve à 3 mètres au-dessus du sol. Gravir la paroi glissante exige un test de Force (Athlétisme) DD 15. La bête ne poursuit pas les intrus au-delà de ce ressaut.",
+      "tactics": "Obscurité. Poursuivre les intrus jusqu’à l’étroiture, puis abandonner la chasse.",
+      "objectives": "Gagner le ressaut ou se mettre à couvert en G3.",
+      "events": "",
+      "gmNotes": "G3 · L’étroiture — Une fissure ne laisse passer que les créatures de taille M ou inférieure. Un explorateur y est mort contre une stalagmite. L’ours-hibou ne peut pas entrer ; il finit par abandonner une proie qui s’y réfugie. L’étroiture est un refuge utile, non une nouvelle route vers une région absente du plan.\nG4 · Les reliefs de la tanière — Les restes de repas, les carcasses et de grosses pelotes de poils annoncent la proximité de la bête. Les personnages disposent ainsi d’un avertissement avant de déboucher dans son espace. Ils peuvent choisir un leurre ou une diversion ; rien ne garantit que quelques rations suffisent à l’apprivoiser.",
+      "groups": [
+        {
+          "templateId": "ours-hibou",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Ours-hibou"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-g6",
+      "name": "G6 · Les logements des fidèles",
+      "description": "Quatre cultistes se reposent sur des lits, sous des tentures montrant des créatures et des cérémonies sinistres. Ils portent les robes sombres et les broches du crâne fendu. Leur conversation suffit à comprendre qu’ils ne sont pas de simples voyageurs.\nIls sont hostiles aux étrangers, mais un test de Charisme (Tromperie ou Persuasion) DD 13 peut éviter le combat ; une tenue du culte donne l’Avantage. Un faux novice peut obtenir une invitation à rencontrer Narthus dans le sanctuaire, à condition de ne pas prétendre déjà le connaître. Les cultistes savent comment contourner l’ours-hibou et où mène l’escalier du fond. Leurs coffres de lit contiennent chacun 5 po et des effets personnels.",
+      "tactics": "Torches. Écouter la couverture des personnages avant de faire attaquer les fidèles.",
+      "objectives": "Se faire inviter auprès de Narthus.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "cultiste",
+          "count": 4,
+          "hpMode": "template",
+          "playerName": "Cultiste"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-g7",
+      "name": "G7 · La crypte de l’ancien prêtre",
+      "description": "Un nécrophage buveur de vie (Wight Lifedrinker) repose dans un sarcophage. Cet ancien chef du culte s’est relevé après sa mort ; ouvrir sa sépulture le réveille et déclenche son attaque. Un objet magique a été enfermé avec lui.",
+      "tactics": "Obscurité. Attendre l’ouverture de la sépulture.",
+      "objectives": "Refermer la crypte ou vaincre son gardien.",
+      "events": "",
+      "gmNotes": "Adaptation — Nécrophage buveur de vie (base La Guilde — Nécrophage).",
+      "groups": [
+        {
+          "templateId": "necrophage",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Ancien prêtre",
+          "label": "Nécrophage buveur de vie"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-h2",
+      "name": "H2 · La table de guerre",
+      "description": "Deux gobelours se penchent sur un plan grossier du hameau. L’un veut se glisser dans les enclos et ouvrir les portes ; l’autre veut une attaque de face avec Oggdug. Des marques entourent le grenier et les logements des gardes. Ce dessin permet d’avertir Yelena de cibles concrètes.\nLes deux combattants sont hostiles et répondent à une intrusion découverte par la violence. Ils ne connaissent ni le pouvoir exact de la cloche ni un projet de conquête de Thay. Si l’un s’échappe, il cherche ses compagnons dans ce repaire.",
+      "tactics": "Obscurité. Laisser entendre la dispute avant la charge. Un fuyard cherche le chef.",
+      "objectives": "Rapporter le plan du raid à Yelena.",
+      "events": "",
+      "gmNotes": "H1 · Le tunnel masqué — L’entrée est dissimulée par des buissons. Deux grosses voix discutent à l’intérieur. Un personnage qui s’arrête pour écouter n’apprend pas encore le plan entier, mais sait que des habitants sont éveillés avant de se montrer.",
+      "groups": [
+        {
+          "templateId": "guerrier-gobelours",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Guerrier gobelours"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-h3",
+      "name": "H3 · L’escalier au rondin",
+      "description": "Deux guerriers gobelins gardent un escalier. Un rondin de 3 mètres de long est retenu au sommet. À la détection d’un intrus au sud, lancez l’initiative. À leur tour, les gobelins tentent de gagner le sommet. Une créature à 1,50 mètre ou moins du rondin immobile peut le pousser dans l’escalier au prix d’une action. Toutes les créatures sur sa trajectoire effectuent un jet de sauvegarde de Dextérité DD 13. Un échec inflige 2d6 dégâts contondants et renverse la créature ; une réussite réduit les dégâts de moitié sans la renverser.\nLe dispositif est visible avant son déclenchement. Les personnages peuvent arrêter les gardes, éviter l’axe ou employer leurs propres moyens pour immobiliser le bois.",
+      "tactics": "Obscurité. Courir au sommet. Une seule action de rondin pour toute la scène.",
+      "objectives": "Sortir de l’axe ou empêcher la poussée.",
+      "events": "Rondin partagé, une seule utilisation. Action à 1,50 m. JS de Dextérité DD 13 pour chaque créature sur la trajectoire. Échec, 2d6 contondants et À terre. Réussite, moitié des dégâts sans chute.",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "guerrier-gobelin",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Guetteur du rondin",
+          "label": "Guetteur du rondin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-h5",
+      "name": "H5 · Le chef et ses deux souffre-douleur",
+      "description": "Le troisième gobelours réprimande Gargle et Yams, deux guerriers gobelins qui se sont endormis. Il leur ordonne d’attaquer les personnages et les rejoint. Les deux subalternes sont indifférents et ne l’aiment pas.\nUn personnage peut les convaincre qu’ils n’ont rien à gagner à mourir pour lui : test de Charisme (Tromperie ou Persuasion) DD 10, ou Charisme (Intimidation) DD 11. Le test s’effectue avec l’Avantage si le chef est déjà vaincu. Si leur attitude devient favorable, une offre d’au moins 2 po peut les décider à aider contre les autres gobelours et à révéler la porte secrète. Ils ignorent ce qui vit de l’autre côté.\nLa porte se découvre également par un test de Sagesse (Perception) DD 15 lors d’une recherche. Elle mène aux galeries du minotaure. Dans les fourrures se trouvent 25 po et un objet magique.",
+      "tactics": "Obscurité. Le chef envoie Gargle et Yams au contact. Leur laisser le temps de changer de camp.",
+      "objectives": "Briser l’autorité du chef et trouver la porte du labyrinthe.",
+      "events": "",
+      "gmNotes": "H4 · La salle des trophées — Des têtes de bêtes et de victimes sont exposées sur les murs. Plusieurs supports sont encore vides. Les restes confirment la brutalité des pillards ; le MJ adapte la précision de leur description aux limites de la table. Une bourse de 10 po est dissimulée dans les crânes.\nH6 · La chambre du chef — Une autre couche de fourrures cache 25 po et un objet magique. Les possessions du chef montrent qu’il compte surtout s’enrichir. Si les personnages se retirent en emportant le plan du raid, ils ont déjà de quoi protéger le hameau, même si des pillards restent en vie.",
+      "groups": [
+        {
+          "templateId": "guerrier-gobelours",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Chef gobelours",
+          "label": "Chef gobelours"
+        },
+        {
+          "templateId": "guerrier-gobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Gargle",
+          "label": "Gargle"
+        },
+        {
+          "templateId": "guerrier-gobelin",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Yams",
+          "label": "Yams"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-i2",
+      "name": "I2 · Les striges endormies",
+      "description": "Trois striges pendent au plafond parmi les dépouilles desséchées de petits animaux. Elles s’éveillent sous une lumière vive ou au moindre bruit dépassant un murmure. Les personnages peuvent voir la faible lueur des scarabées voisins sans que celle-ci réveille les parasites.",
+      "tactics": "Obscurité, sauf lueur des scarabées. Réveiller les parasites au bruit ou à la lumière vive.",
+      "objectives": "Passer en chuchotant vers la lueur de I3.",
+      "events": "",
+      "gmNotes": "I1 · L’entrée piétinée — Des os ont été enfoncés dans le sol par des sabots lourds. Un test de Sagesse (Survie) DD 11 permet d’identifier les traces d’une créature bipède de grande taille et de suivre sa piste vers l’ouest.",
+      "groups": [
+        {
+          "templateId": "stirge",
+          "count": 3,
+          "hpMode": "template",
+          "playerName": "Stirge"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-i3",
+      "name": "I3 · Les scarabées lumineux",
+      "description": "Deux scarabées de feu géants cherchent des larves au pied de vieux murs. Ils sont indifférents et se défendent si on les attaque. Un test de Sagesse (Dressage) DD 12 permet de gagner la confiance de l’un d’eux ; agiter une lumière donne l’Avantage. Un scarabée favorable suit le personnage dans ces galeries et éclaire les lieux. Sa lumière lui donne l’Avantage pour remarquer les portes secrètes, comme dans l’aventure d’origine. Il ne quitte pas ce domaine.\nLa porte vers le repaire des gobelours et celle qui donne sur la cache du labyrinthe se découvrent par une recherche et un test de Sagesse (Perception) DD 15, si aucune autre approche ne les a déjà révélées.",
+      "tactics": "Obscurité, sauf lueur des scarabées. Ils se défendent seulement en cas d’agression.",
+      "objectives": "Gagner un guide lumineux pour découvrir les passages.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "scarabee-de-feu-geant",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Scarabée de feu géant"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-i4",
+      "name": "I4 · Le labyrinthe de terre et de brique",
+      "description": "Le minotaure rôde entre des piliers épais. Les marques de cornes et les traces de sabots permettent de suivre ses déplacements. Il attaque à vue et ne répond pas aux supplications. Une diversion, une fuite ou un contournement peuvent néanmoins réussir ; la victoire n’exige pas forcément de le tuer.",
+      "tactics": "Obscurité, sauf lueur des scarabées. Suivre les traces entre les piliers. Le minotaure charge à vue.",
+      "objectives": "Le détourner pour accéder à la cache.",
+      "events": "",
+      "gmNotes": "I5 · La cache des bandits — Un coffre a été laissé par des bandits que le minotaure a tués. Il contient 120 po et un objet magique.",
+      "groups": [
+        {
+          "templateId": "minotaure-de-baphomet",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Minotaure de Baphomet"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-j3",
+      "name": "J3 · La chapelle vide",
+      "description": "Deux gnolls examinent les murs. Ils attaquent les intrus et attirent les deux autres. Si les personnages ne laissent qu’un survivant, celui-ci peut se rendre. Un test de Charisme (Intimidation) DD 13 lui fait révéler ce qu’il cherchait : « un trésor dans la bouche du rieur ». S’il prend la fuite sans parler, les lieux permettent toujours de découvrir l’illusion.",
+      "tactics": "Obscurité. Les gnolls de J4 accourent. Décompter les pertes sur quatre au total. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Interroger le dernier survivant sur le diable rieur.",
+      "events": "",
+      "gmNotes": "J1 · Les portes à ferraille — Des armes rouillées et des débris d’armure sont empilés au-dessus d’une double porte entrouverte. Un test de Sagesse (Perception) DD 13 repère l’alarme. La démonter nécessite un test de Dextérité (Escamotage) DD 13 ; un échec fait tomber les débris. Se glisser dans l’ouverture exige un test de Dextérité (Acrobaties) DD 13. Le fracas alerte les quatre gnolls.\nJ2 · Le tas de débris — Les gnolls ont rassemblé des chandeliers cassés, des vêtements pourris et des instruments cérémoniels pour les examiner plus tard. La pièce peut offrir une cache ou des objets à lancer pour détourner l’attention, mais ne contient pas d’ennemi ajouté par défaut.",
+      "groups": [
+        {
+          "templateId": "guerrier-gnoll",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Guerrier gnoll"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Gnolls",
+          "trigger": "Bruit du combat, si encore en J4.",
+          "groups": [
+            {
+              "templateId": "guerrier-gnoll",
+              "count": 2,
+              "hpMode": "template",
+              "playerName": "Guerrier gnoll"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-j4",
+      "name": "J4 · Le diable qui rit",
+      "description": "Une mosaïque noire et rouge montre un diable au-dessus d’une estrade. Deux gnolls se trouvent ici s’ils n’ont pas rejoint le combat voisin. Le visage est un mur illusoire : le toucher révèle immédiatement qu’il n’a aucune substance. Un test d’Intelligence (Investigation) DD 15 peut aussi identifier l’illusion.",
+      "tactics": "Obscurité. Uniquement si les deux fouilleurs sont encore ici.",
+      "objectives": "Traverser le visage illusoire.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "guerrier-gnoll",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Guerrier gnoll"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-j5",
+      "name": "J5 · La crypte cachée",
+      "description": "Quatre sarcophages entourent un coffre. Chacun contient un zombie, ancien explorateur animé par le magicien qui protégeait ce trésor. Toucher le coffre ou un sarcophage réveille les gardiens. Les restes d’un voleur portent 15 po et une pierre valant 100 po ; le coffre contient un objet magique.\nLes fresques démoniaques et les morts-vivants témoignent de la longue histoire du lieu.",
+      "tactics": "Obscurité. Attendre le premier contact avec un sarcophage ou le coffre.",
+      "objectives": "Accéder au trésor de la crypte.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "zombi",
+          "count": 4,
+          "hpMode": "template",
+          "playerName": "Zombi"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-k2",
+      "name": "K2 · Zurf le gardien",
+      "description": "Un zombie ogre se tient dans le couloir. Il s’agit de Zurf, reconnaissable par Oggdug ou par une description donnée par son frère. Il laisse passer ceux qui portent les vêtements du culte et attaque les autres.\nLes personnages peuvent tromper le gardien, le contourner ou le détruire. Si Oggdug les a accompagnés jusque-là, il reconnaît Zurf, mais n’ose pas s’en approcher.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Vérifier les habits de chaque visiteur. Oggdug reste à distance. Robe sombre et broche au crâne fendu. La robe rouge seule ne suffit pas.",
+      "objectives": "Passer le gardien ou libérer Zurf de sa servitude.",
+      "events": "",
+      "gmNotes": "K1 · Le vestibule sombre — La première chambre est laissée dans la pénombre. Le chant de Narthus et l’odeur de Zurf fournissent deux avertissements différents. Les personnages peuvent s’arrêter pour observer sans déclencher automatiquement tout le sanctuaire.",
+      "groups": [
+        {
+          "templateId": "ogre-zombi",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Colosse en décomposition",
+          "label": "Zurf"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-k4",
+      "name": "K4 · Les morts dans l’attente",
+      "description": "Quatre zombies errent dans une pièce nue. Ils attaquent les vivants qui ne portent pas la tenue du culte. Lorsque la cloche sonne, ils rejoignent l’autel s’ils peuvent encore s’y rendre. Une porte bloquée ou une diversion réellement mise en place peut les retarder ; leurs renforts ne traversent pas la pierre.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Les morts ignorent les tenues du culte. Au son de la cloche, rejoindre K5 si possible.",
+      "objectives": "Bloquer le passage vers l’autel ou neutraliser les morts.",
+      "events": "",
+      "gmNotes": "K3 · La chapelle des novices — Quatre piliers soutiennent une voûte au-dessus d’une salle vide. Des marques au sol indiquent les places où les fidèles s’agenouillent. Cette pièce donne de l’espace pour une discussion, une diversion ou une retraite.",
+      "groups": [
+        {
+          "templateId": "zombi",
+          "count": 4,
+          "hpMode": "template",
+          "playerName": "Zombi"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-k5",
+      "name": "K5 · L’autel et la cloche",
+      "description": "Trois autels font face à une estrade garnie de cinq sièges. Des tentures violettes pendent aux murs. Au centre de la salle, une cloche de fer noir est suspendue à un support. Narthus projette du sang sur des amas d’ossements en récitant ses litanies.\nNarthus est hostile aux personnages, même s’ils portent une tenue volée. Il peut les prendre pour des candidats venus se soumettre, mais les questionne avant de les laisser approcher. S’il est interrompu ou démasque une menace, il appelle les intrus des blasphémateurs et tente de sonner la cloche.\nLa sonnerie. Une créature à 1,50 mètre ou moins peut sonner la cloche au prix d’une action Bonus. Les quatre amas d’os de cette salle se relèvent alors en squelettes hostiles ; les zombies de la pièce voisine accourent. Les morts-vivants suivent les ordres de Narthus. Les quatre amas ne fournissent pas une réserve infinie de nouveaux squelettes à chaque sonnerie.\nLes personnages peuvent empêcher le geste, éloigner le battant avec leurs moyens, isoler les renforts ou viser l’officiant. Narthus n’obtient pas une action gratuite entre deux tours parce que le récit veut qu’il termine sa cérémonie. Son profil particulier doit être disponible au MJ avant le combat.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Au tour de Narthus, action bonus à 1,50 m de la cloche. Quatre amas en tout. Vérifier la route depuis K4. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Empêcher la sonnerie et emporter la cloche à la source des Aulnes.",
+      "events": "Sonnerie à gérer manuellement en action bonus à 1,50 m. Utiliser les boutons de renforts pour les os et les zombies disponibles. La cloche est presque indestructible. La détacher et l’emporter met la relique hors de portée de Narthus, mais ne la détruit pas. Prévoir les moyens de décrocher et de transporter cette pièce de fer. Immergée dans la source consacrée décrite plus loin, elle perd définitivement sa puissance.",
+      "gmNotes": "Adaptation — Narthus (base La Guilde — Prêtre).",
+      "groups": [
+        {
+          "templateId": "pretre",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Officiant",
+          "label": "Narthus"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Les os se relèvent",
+          "trigger": "Première sonnerie uniquement.",
+          "groups": [
+            {
+              "templateId": "squelette",
+              "count": 4,
+              "hpMode": "template",
+              "playerName": "Squelette"
+            }
+          ]
+        },
+        {
+          "id": "rf-2",
+          "label": "Zombi · 1",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        },
+        {
+          "id": "rf-3",
+          "label": "Zombi · 2",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        },
+        {
+          "id": "rf-4",
+          "label": "Zombi · 3",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        },
+        {
+          "id": "rf-5",
+          "label": "Zombi · 4",
+          "trigger": "Sonnerie, si ce zombie existe encore et peut rejoindre la salle.",
+          "groups": [
+            {
+              "templateId": "zombi",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Zombi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-k7",
+      "name": "K7 · Ivlis devant son trophée",
+      "description": "Dans une chambre richement meublée, Ivlis s’agenouille devant une tête de démon fixée au mur. Elle s’adresse à son trophée lorsqu’elle se croit seule. La tête ne répond pas par un pouvoir nouveau.\nIvlis tente d’abord de séduire les personnages par des promesses de puissance, de richesses et d’immortalité. Elle leur demande de se soumettre au culte et d’accepter de devenir des morts-vivants. À un Mage Rouge, elle présente son culte comme une voie qu’aucun zulkir ne lui a offerte. À un guerrier, elle promet de ne plus craindre la mort. Elle n’a aucune raison de raconter tout son passé avant qu’on puisse l’interrompre.\n« Vos maîtres vous féliciteront tant que vous leur serez utiles. Ici, vous pourriez cesser de demander leur permission. »\nCes paroles ouvrent une décision, pas une soumission automatique. Si les personnages refusent ou attaquent, Ivlis combat. Lorsque ses points de vie tombent à 15 ou moins, elle tente de fuir par la porte secrète pour reconstituer son culte ailleurs. Si elle s’échappe, elle emporte ce qu’elle peut réellement atteindre ; elle ne récupère pas la cloche à distance.",
+      "tactics": "Flammes rouges, lumière vive sauf en K1. Proposer le marché avant l’initiative. À 15 PV ou moins, Ivlis cherche la sortie secrète.",
+      "objectives": "Empêcher sa fuite ou récupérer le brouillon pour Yelena.",
+      "events": "La tête de démon pivote et révèle 100 po, un grenat de 100 po et deux objets magiques. Parmi les effets d’Ivlis se trouve aussi un brouillon non envoyé, raturé et sans adresse de remise. Il n’est pas nécessaire de découvrir la cache du trophée pour le trouver si les personnages examinent ses effets.\n« À qui peut porter une offre au seigneur Szass Tam, zulkir de nécromancie. Je possède une cloche qui relève les os sans attendre le talent d’un mage. Je demande protection et audience en échange de sa remise. Je peux en montrer l’effet. »",
+      "gmNotes": "Adaptation — Ivlis (base La Guilde — Cultiste fanatique).\nLe papier n’a ni réponse jointe, ni marque de réception, ni nom d’intermédiaire identifiable. Ivlis cherche un protecteur ; elle n’a pas établi de contact. Si elle est interrogée, elle admet vouloir obtenir une audience, mais peut exagérer son importance pour négocier sa vie. La cloche conserve ses seuls pouvoirs décrits en K5. Elle n’est ni un prototype du Malefice Mortum ni une création de Szass Tam.\nK6 · La salle des visiteurs — Des sièges confortables entourent une table basse. Ivlis y reçoit ceux qu’elle espère convertir. Les personnages peuvent l’utiliser pour demander une audience ou y découvrir des vêtements réservés aux nouveaux membres.\nK8 · Le faux trésor et la fuite — Un coffre de fer noir s’ouvre lorsque quelqu’un approche à 1,50 mètre et répand 300 fausses pièces d’or. Un examen sommaire suffit à constater leur nature. Ivlis compte sur la cupidité de ses poursuivants pour gagner du temps. Les portes secrètes se découvrent depuis l’extérieur par un test de Sagesse (Perception) DD 15 lors d’une recherche ; elles sont évidentes depuis la pièce cachée.",
+      "groups": [
+        {
+          "templateId": "cultiste-fanatique",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Femme au trophée",
+          "label": "Ivlis"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

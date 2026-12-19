@@ -1,0 +1,227 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [
+    {
+      "id": "cdc-charognard",
+      "name": "Charognard rampant",
+      "type": "Monstruosité",
+      "size": "G",
+      "cr": "2",
+      "ac": 13,
+      "hp": 51,
+      "hpFormula": "6d10+18",
+      "speed": "9 m, escalade 9 m",
+      "abilities": {
+        "str": 14,
+        "dex": 13,
+        "con": 16,
+        "int": 1,
+        "wis": 12,
+        "cha": 5
+      },
+      "senses": "Vision dans le noir 18 m",
+      "languages": "—",
+      "actions": [
+        {
+          "id": "multi",
+          "name": "Attaques multiples",
+          "category": "action",
+          "resolution": "multi",
+          "sequence": [
+            {
+              "ref": "tentacules",
+              "count": 1
+            },
+            {
+              "ref": "crocs",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "tentacules",
+          "name": "Tentacules",
+          "category": "action",
+          "resolution": "attack",
+          "attackBonus": 6,
+          "melee": true,
+          "damage": [
+            {
+              "dice": "1d4+2",
+              "type": "poison"
+            }
+          ],
+          "range": "3 m",
+          "onHit": {
+            "save": {
+              "ability": "con",
+              "dc": 13,
+              "onSuccess": "none"
+            },
+            "effects": [
+              {
+                "name": "Paralysé",
+                "on": "fail",
+                "duration": {
+                  "type": "save",
+                  "saveAbility": "con",
+                  "saveDc": 13
+                }
+              }
+            ]
+          },
+          "description": "Fin au bout de 1 minute au plus."
+        },
+        {
+          "id": "crocs",
+          "name": "Morsure",
+          "category": "action",
+          "resolution": "attack",
+          "attackBonus": 4,
+          "melee": true,
+          "damage": [
+            {
+              "dice": "2d4+2",
+              "type": "perforant"
+            }
+          ],
+          "range": "1,5 m"
+        },
+        {
+          "id": "plafond",
+          "name": "Adhérence",
+          "category": "trait",
+          "resolution": "none",
+          "description": "Se déplace sur les murs et au plafond sans test."
+        }
+      ],
+      "initBonus": 1,
+      "gmNotes": "Profil maison pour Gauros. Valeurs proposées, à ajuster selon la table."
+    },
+    {
+      "id": "cdc-nothic",
+      "name": "Nothic",
+      "type": "Aberration",
+      "size": "M",
+      "cr": "2",
+      "ac": 15,
+      "hp": 45,
+      "hpFormula": "6d8+18",
+      "speed": "9 m",
+      "abilities": {
+        "str": 14,
+        "dex": 16,
+        "con": 16,
+        "int": 13,
+        "wis": 10,
+        "cha": 8
+      },
+      "senses": "Vision lucide 36 m",
+      "languages": "commun des profondeurs, commun",
+      "actions": [
+        {
+          "id": "multi",
+          "name": "Attaques multiples",
+          "category": "action",
+          "resolution": "multi",
+          "sequence": [
+            {
+              "ref": "griffe",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "id": "griffe",
+          "name": "Griffe",
+          "category": "action",
+          "resolution": "attack",
+          "attackBonus": 5,
+          "melee": true,
+          "damage": [
+            {
+              "dice": "1d6+3",
+              "type": "tranchant"
+            }
+          ],
+          "range": "1,5 m"
+        },
+        {
+          "id": "regard",
+          "name": "Regard putréfiant",
+          "category": "action",
+          "resolution": "save",
+          "range": "9 m",
+          "save": {
+            "ability": "con",
+            "dc": 13,
+            "onSuccess": "half"
+          },
+          "damage": [
+            {
+              "dice": "3d8",
+              "type": "necrotique"
+            }
+          ],
+          "description": "Une créature visible."
+        },
+        {
+          "id": "secret",
+          "name": "Étrange intuition",
+          "category": "action",
+          "resolution": "none",
+          "description": "Une cible visible à 9 m. Sur un échec au JS de Sagesse DD 12, la nothic perçoit un de ses secrets."
+        }
+      ],
+      "initBonus": 3,
+      "gmNotes": "Profil maison pour Gauros. Valeurs proposées, à ajuster selon la table."
+    }
+  ],
+  "encounters": [
+    {
+      "id": "cdc-c4",
+      "name": "C4 · Le couloir du charognard",
+      "description": "Le charognard rampant se déplace au plafond et attaque les autres créatures à vue. Il cherche à se nourrir ; ses attaques et leurs effets sont ceux de son profil. Les personnages peuvent chercher à l’attirer hors du passage plutôt que de combattre dans la galerie.",
+      "tactics": "Obscurité. Surveiller le plafond. La bête attaque à vue.",
+      "objectives": "Dégager le couloir et rapporter la nouvelle à la nothic.",
+      "events": "",
+      "gmNotes": "Adaptation — Charognard rampant (profil maison).\nC1 · Les runes interrompues — Des motifs géométriques couvrent la pierre. Un test d’Intelligence (Arcanes) DD 13 permet d’y reconnaître des défenses inachevées contre l’observation magique. Elles n’ont aucun effet : elles ne bloquent pas les sorts des personnages.\nC2 · Le cercle calciné — Des bougies noires entourent une figure tracée à la craie. L’intérieur du cercle porte des marques de brûlure. Un test d’Intelligence (Arcanes) DD 13 indique qu’un rituel s’est terminé de manière désastreuse.\nC3 · La bibliothèque humide — Les livres traitent d’alchimie, de géométrie et de métallurgie. Sur une table, un volume à couverture renforcée de fer est ouvert sur une gravure de cloche. Le passage lisible décrit la cloche du Chaos : elle attire les monstres et peut réveiller les morts. Il indique qu’une source consacrée peut détruire son pouvoir.\nLe texte fournit cette information à quiconque prend le temps de le lire. Une annotation décrit un petit bassin sous des aulnes, en contrebas du chemin d’approche. Yelena et les habitants connaissent ce lieu comme la source des Aulnes, un ancien lieu de dévotion à Chauntéa. Ce renseignement donne une issue possible sans révéler d’emblée la position du sanctuaire.",
+      "groups": [
+        {
+          "templateId": "cdc-charognard",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Créature du plafond"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-c5",
+      "name": "C5 · Le laboratoire isolé",
+      "description": "La nothic tourne entre ses paillasses, suivie d’une épée volante animée. Les deux sont d’abord indifférentes. La créature demande aux visiteurs de tuer le charognard afin de pouvoir reprendre ses recherches.\nEn échange, elle offre les possessions du mort de sa cellule. Elle connaît les cultistes, qui lui ont proposé de les rejoindre ; elle les a chassés parce qu’ils voulaient emporter un livre. Si l’on évoque une cloche, elle désigne sa bibliothèque et prévient que les « chanteurs aux os » habitent derrière les galeries de l’ours-hibou. Elle ne connaît pas tous les corridors du sanctuaire.\nLa clé de la réserve est sur une table. La voler sans être remarquée nécessite un test de Dextérité (Escamotage) DD 14. Une tentative découverte déclenche la colère de la nothic et de sa garde. Si les personnages lui parlent de son ancienne forme, elle oscille entre avidité et peur ; elle ne retrouve pas miraculeusement ses souvenirs à la première conversation.",
+      "tactics": "Obscurité. Proposer d’abord le marché. L’épée défend sa maîtresse si on la menace.",
+      "objectives": "Obtenir l’accès à la cellule ou la piste de la cloche en C3.",
+      "events": "",
+      "gmNotes": "Adaptation — Nothic (profil maison).\nC6 · La cellule du malheureux explorateur — Le corps d’un nain repose derrière des barreaux non verrouillés. Il cherchait des richesses et a été tué par la nothic dix jours auparavant. Un test de Sagesse (Médecine) DD 10 révèle les traces de dégâts nécrotiques. Ses effets comprennent 60 po et un objet magique. La nothic ne cache pas son meurtre si on la questionne ; elle présente l’intrusion du nain comme une offense impardonnable.\nC7 · La réserve de recherche — La porte verrouillée s’ouvre avec la clé du laboratoire. Un test de Dextérité (Escamotage) DD 15 avec des outils de voleur permet de crocheter la serrure ; un test de Force (Athlétisme) DD 15 permet de forcer la porte. Un coffre ouvert renferme 100 po et un objet magique.",
+      "groups": [
+        {
+          "templateId": "cdc-nothic",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Silhouette voûtée"
+        },
+        {
+          "templateId": "epee-volante-animee",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Épée volante animée"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

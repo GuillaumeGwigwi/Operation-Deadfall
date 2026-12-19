@@ -1,0 +1,83 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [],
+  "encounters": [
+    {
+      "id": "cdc-g2",
+      "name": "G2 · Le bassin trouble",
+      "description": "Deux vases grises se cachent dans un bassin profond d’une soixantaine de centimètres, qui constitue un terrain difficile. Elles attaquent à moins de 1,50 mètre. L’eau contient une coupe sertie de pierres valant 100 po et un objet magique. Ce qui brille n’est pas un indice nécessaire au culte : les personnages peuvent refuser ce risque.",
+      "tactics": "Obscurité. Révéler les vases à 1,50 m, dans le terrain difficile.",
+      "objectives": "Récupérer la coupe ou renoncer à la plongée.",
+      "events": "",
+      "gmNotes": "Adaptation — Vase grise du bassin (base La Guilde — Vase grise).\nG1 · Les os de l’entrée — Des os rongés se mêlent aux restes d’animaux, de monstres et de voyageurs. Les traces de bec permettent de comprendre que le responsable n’est pas une bande de pillards.",
+      "groups": [
+        {
+          "templateId": "vase-grise",
+          "count": 2,
+          "hpMode": "template",
+          "playerName": "Masse grisâtre",
+          "label": "Vase grise du bassin"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-g5",
+      "name": "G5 · La tanière et le ressaut",
+      "description": "L’ours-hibou tourne entre des nids de feuilles et de branches. Hostile, il attaque les autres créatures à vue. À l’extrémité méridionale, un passage se trouve à 3 mètres au-dessus du sol. Gravir la paroi glissante exige un test de Force (Athlétisme) DD 15. La bête ne poursuit pas les intrus au-delà de ce ressaut.",
+      "tactics": "Obscurité. Poursuivre les intrus jusqu’à l’étroiture, puis abandonner la chasse.",
+      "objectives": "Gagner le ressaut ou se mettre à couvert en G3.",
+      "events": "",
+      "gmNotes": "G3 · L’étroiture — Une fissure ne laisse passer que les créatures de taille M ou inférieure. Un explorateur y est mort contre une stalagmite. L’ours-hibou ne peut pas entrer ; il finit par abandonner une proie qui s’y réfugie. L’étroiture est un refuge utile, non une nouvelle route vers une région absente du plan.\nG4 · Les reliefs de la tanière — Les restes de repas, les carcasses et de grosses pelotes de poils annoncent la proximité de la bête. Les personnages disposent ainsi d’un avertissement avant de déboucher dans son espace. Ils peuvent choisir un leurre ou une diversion ; rien ne garantit que quelques rations suffisent à l’apprivoiser.",
+      "groups": [
+        {
+          "templateId": "ours-hibou",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Ours-hibou"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-g6",
+      "name": "G6 · Les logements des fidèles",
+      "description": "Quatre cultistes se reposent sur des lits, sous des tentures montrant des créatures et des cérémonies sinistres. Ils portent les robes sombres et les broches du crâne fendu. Leur conversation suffit à comprendre qu’ils ne sont pas de simples voyageurs.\nIls sont hostiles aux étrangers, mais un test de Charisme (Tromperie ou Persuasion) DD 13 peut éviter le combat ; une tenue du culte donne l’Avantage. Un faux novice peut obtenir une invitation à rencontrer Narthus dans le sanctuaire, à condition de ne pas prétendre déjà le connaître. Les cultistes savent comment contourner l’ours-hibou et où mène l’escalier du fond. Leurs coffres de lit contiennent chacun 5 po et des effets personnels.",
+      "tactics": "Torches. Écouter la couverture des personnages avant de faire attaquer les fidèles.",
+      "objectives": "Se faire inviter auprès de Narthus.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "cultiste",
+          "count": 4,
+          "hpMode": "template",
+          "playerName": "Cultiste"
+        }
+      ],
+      "reinforcements": []
+    },
+    {
+      "id": "cdc-g7",
+      "name": "G7 · La crypte de l’ancien prêtre",
+      "description": "Un nécrophage buveur de vie (Wight Lifedrinker) repose dans un sarcophage. Cet ancien chef du culte s’est relevé après sa mort ; ouvrir sa sépulture le réveille et déclenche son attaque. Un objet magique a été enfermé avec lui.",
+      "tactics": "Obscurité. Attendre l’ouverture de la sépulture.",
+      "objectives": "Refermer la crypte ou vaincre son gardien.",
+      "events": "",
+      "gmNotes": "Adaptation — Nécrophage buveur de vie (base La Guilde — Nécrophage).",
+      "groups": [
+        {
+          "templateId": "necrophage",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Ancien prêtre",
+          "label": "Nécrophage buveur de vie"
+        }
+      ],
+      "reinforcements": []
+    }
+  ]
+}

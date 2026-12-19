@@ -1,0 +1,77 @@
+{
+  "format": "la-guilde-assistant-mj",
+  "version": 1,
+  "kind": "encounter",
+  "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
+  "creatures": [],
+  "encounters": [
+    {
+      "id": "cdc-e2",
+      "name": "E2 · Le mercenaire sur ses fourrures",
+      "description": "Un ogre est allongé sur des peaux d’ours et se cure les dents avec une épée rouillée. Son premier accueil est hostile : il exige un paiement ou ordonne aux intrus de partir. Un personnage peut l’amuser, le tromper ou l’apaiser par un test de Charisme approprié DD 10. En cas d’échec ou de tentative pour réduire son prix, il attaque. En cas de violence, Oggdug appelle Dent-de-Braise lorsqu’il perd la moitié de ses points de vie.\nEngager Oggdug. Il réclame 25 po aux nouveaux clients pour un combat, puis 50 po pour chaque engagement suivant. Le dragon reçoit la moitié de ses gains. L’ogre accepte de combattre dans le ravin, sauf près de l’ours-hibou et dans le sanctuaire. Il ne devient pas une recrue permanente du groupe.\nSon frère. Si on lui demande pourquoi, Oggdug cesse de fanfaronner. Zurf, son frère aîné, a été tué par l’ours-hibou. Les cultistes ont emporté les restes et les ont relevés. Oggdug a vu son frère garder leur couloir ; il ne veut plus le revoir ainsi. Il peut indiquer l’entrée du sanctuaire sans demander aux personnages de venger Zurf. S’ils proposent de mettre fin à cette servitude, cela lui donne une raison personnelle de leur parler, mais ne supprime pas sa peur.\nSous les peaux sont cachés 60 po, du fromage et de l’eau-de-vie. Oggdug défend ces modestes richesses si quelqu’un essaie de les prendre.",
+      "tactics": "Lumière faible le jour, obscurité la nuit. À mi-vie, appeler Dent-de-Braise si le dragonnet peut intervenir. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Recruter l’ogre, obtenir la piste de Zurf ou se dégager.",
+      "events": "",
+      "gmNotes": "E1 · Le collet à charogne — Une carcasse pourrissante masque un collet. Un test de Sagesse (Perception) DD 13 le repère. Le désarmer exige un test de Dextérité (Escamotage) DD 13 ; un échec le déclenche. Une créature qui touche ou déplace la carcasse doit réussir un jet de sauvegarde de Dextérité DD 12 ou se retrouver suspendue, entravée, à 1,50 mètre du sol. Couper la corde ou réussir un test de Dextérité (Acrobaties) DD 15 permet de se libérer. Le bruit attire l’ogre.",
+      "groups": [
+        {
+          "templateId": "ogre",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Oggdug",
+          "label": "Oggdug"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Dent-de-Braise",
+          "trigger": "Oggdug tombe à la moitié de ses PV et appelle.",
+          "groups": [
+            {
+              "templateId": "dragonnet-rouge",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Dent-de-Braise",
+              "label": "Dent-de-Braise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdc-e3",
+      "name": "E3 · Le perchoir du dragonnet",
+      "description": "Dent-de-Braise, dragonnet rouge, domine la pièce depuis une corniche haute de 3 mètres. Il réclame 10 po par personnage pour ne pas les brûler. Un test de Charisme (Persuasion) DD 13 peut éviter ce tribut ; flatter sa grandeur donne l’Avantage. Un paiement ou une réussite lui fait ordonner aux personnages de quitter la caverne tant qu’ils le peuvent : ils peuvent repartir sans combat, pas explorer librement son antre. En cas d’échec du test ou s’ils refusent de partir, il attaque.\nS’il est combattu, Oggdug vient voir ce qui se passe. Selon la relation nouée auparavant, l’ogre peut défendre son associé ou profiter du conflit pour se débarrasser d’un partenaire trop exigeant. Le trésor du dragon comprend 50 po et un objet magique parmi des armes et provisions abîmées. La porte secrète vers les gobelins est trop étroite pour l’ogre et donne sur le territoire de l’araignée.",
+      "tactics": "Lumière faible le jour, obscurité la nuit. Le dragon réclame son tribut depuis la corniche. Décider du camp d’Oggdug avant de l’ajouter. Ne faire entrer que les renforts encore disponibles.",
+      "objectives": "Obtenir le droit de repartir ou vaincre le dragonnet.",
+      "events": "",
+      "gmNotes": "",
+      "groups": [
+        {
+          "templateId": "dragonnet-rouge",
+          "count": 1,
+          "hpMode": "template",
+          "playerName": "Dent-de-Braise",
+          "label": "Dent-de-Braise"
+        }
+      ],
+      "reinforcements": [
+        {
+          "id": "rf-1",
+          "label": "Oggdug",
+          "trigger": "Seulement s’il défend Dent-de-Braise.",
+          "groups": [
+            {
+              "templateId": "ogre",
+              "count": 1,
+              "hpMode": "template",
+              "playerName": "Oggdug",
+              "label": "Oggdug"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
