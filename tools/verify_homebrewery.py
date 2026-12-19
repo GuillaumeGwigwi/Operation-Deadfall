@@ -28,6 +28,14 @@ CHECK = """async () => {
       r.top < b.top-1 || r.bottom > b.bottom+1);
     const walker = document.createTreeWalker(s, NodeFilter.SHOW_TEXT);
     const range = document.createRange();
+    // Une lettrine flottante peut passer dans la colonne suivante sans déborder.
+    for (const p of s.querySelectorAll('h1 + p')) {
+      if (getComputedStyle(p, '::first-letter').float === 'none') continue;
+      const fragments = [...p.getClientRects()].filter(r => r.width && r.height);
+      if (fragments.length > 1) {
+        issues.push('Paragraphe à lettrine fragmenté page ' + (i+1) + ' ' + p.textContent.slice(0,40));
+      }
+    }
     while (walker.nextNode()) {
       if (!walker.currentNode.textContent.trim()) continue;
       range.selectNodeContents(walker.currentNode);

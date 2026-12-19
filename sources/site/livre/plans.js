@@ -33,3 +33,16 @@ for (const sheet of document.querySelectorAll('.atlas')) {
     }
   };
 }
+
+// Les liens depuis la défense du hameau ouvrent directement les tracés du raid.
+function selectVillagePlan(hash) {
+  if (hash === '#plan-hameau' || hash === '#plan-hameau-raid') {
+    const choices = document.querySelectorAll('#plan-hameau .versions button');
+    choices[hash === '#plan-hameau-raid' ? 1 : 0]?.click();
+  }
+}
+selectVillagePlan(location.hash);
+window.addEventListener('hashchange', () => selectVillagePlan(location.hash));
+document.querySelectorAll('a[href^="#plan-hameau"]').forEach(link => {
+  link.addEventListener('click', () => selectVillagePlan(link.hash));
+});

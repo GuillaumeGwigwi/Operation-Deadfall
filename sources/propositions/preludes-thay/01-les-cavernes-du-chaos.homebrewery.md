@@ -7,129 +7,135 @@
 }}
 
 {{note
-##### À l’attention du maître du jeu
-Ce prélude transpose les Caves of Chaos à Thay. Il est destiné au MJ et contient les secrets de l’aventure. Son cadre local et son commanditaire sont proposés pour la campagne ; les situations et les monstres du ravin proviennent de l’aventure originale. Le groupe conserve le même niveau pendant cette mission.
+##### Livre du maître du jeu
+Lire séparément les deux ordres des Neuf Plumes avant la scène du lavoir. Pour montrer le ravin ou une salle, télécharger uniquement la variante **Joueurs** du plan. Garder le livre et les légendes du MJ hors de la vue du groupe.
 }}
 
 # Mener le prélude
 
-Cette aventure ouvre les années de formation du groupe dans un pays gouverné par les mages. Sa mission reste locale : retrouver une éclaireuse et protéger un hameau. Szass Tam appartient déjà à l’histoire de Thay ; les personnages ne sont pas encore engagés dans une opération contre lui. Les dates et les scènes de liaison de cette version sont des propositions de campagne ; elles n’établissent aucun événement vécu par les personnages avant la partie.
+À Pont-des-Aulnes, on a coutume de tirer deux coups de sifflet quand le dernier chariot franchit le pont. Depuis six jours, chaque soir, quelqu’un monte encore sur le parapet pour écouter. Le dernier convoi a perdu son conducteur, la sœur de celui-ci et une partie de son grain. L’éclaireuse envoyée sur leurs traces n’est pas revenue.
 
 ## Date et place dans la campagne
 
-L’aventure commence le **12 Mirtul 1483 CV**, dans les marches de Gauros. Le Conseil des zulkirs a été rétabli en **1478 CV**, après l’échec du rituel par lequel Szass Tam voulait atteindre la divinité. Cinq ans plus tard, la fin de sa régence n’a effacé ni sa puissance ni le souvenir de ses armées. Il demeure le zulkir de nécromancie, installé à Thaymount ; le Conseil gouverne, pas un souverain incontesté.
+Le **12 Mirtul 1483 CV**, les aventuriers arrivent dans les marches de Gauros. Les personnages sont de **niveau 3** pendant cette mission. Les deux préludes racontent des épisodes de leur vie avant les événements d’*Operation Deadfall*.
 
-| Épisode | Date retenue | Niveau de départ |
+| Épisode | Date retenue | Niveau |
 |:--|:--|:--|
 | Les Cavernes du Chaos | 12 Mirtul 1483 CV | 3 |
 | Le Dragon d’Alaor | 8 Eleasis 1491 CV | 7 |
 | Operation Deadfall | 1er Tarsakh 1501 CV | 11 |
 
-Les deux préludes sont des épisodes séparés du passé des héros, pas un voyage dans le temps ni une campagne continue imposant de jouer toutes les années intermédiaires. Chaque mission conserve son niveau. Avant une ellipse, demander aux joueurs ce que leurs personnages ont fait et quels liens ils souhaitent conserver ; ne pas décider pour eux d’un service auprès d’un zulkir ou d’une promotion. Pour un personnage très jeune en 1501, vérifier que sa participation en 1483 convient à son joueur avant de retenir ce passé.
+Entre ces dates, demander à chacun quelle promesse il a tenue, quelle dette il a laissée courir et de qui il a gardé des nouvelles. Noter les réponses à côté des noms rencontrés. Une lettre vieille de huit ans peut suffire à rouvrir une histoire.
 
-## Thay à faire sentir dès l’ouverture
+## Au bout de la route des mines
 
-Thay est une magocratie : son Conseil réunit huit zulkirs, chacun à la tête d’une école de magie. Ses provinces sont appelées **tharchs**, leurs gouverneurs **tharchions**. Les Mages Rouges dominent la société et recherchent le soutien de maîtres plus puissants ; appartenir à leur ordre ne signifie pas servir Szass Tam.
+Pont-des-Aulnes vit du passage des muletiers. Le grain monte aux mines, le minerai descend vers les fonderies. Les habitants entretiennent le pont et touchent une part du péage. Au grenier commun, chaque famille a marqué de son signe les sacs qu’elle met de côté pour les semailles.
 
-**Le pouvoir se voit.** Les Mages Rouges portent des robes rouges et des tatouages sur le crâne ; le rouge leur est réservé. Les gens du commun évitent de les contredire : les lois sont appliquées au bénéfice de ceux qui détiennent la magie. Une commanditaire raisonnable comme Yelena n’annule pas cette inégalité.
+**La robe rouge.** Depuis sa fenêtre, Yelena Voss voit le pont, le lavoir et la cour du grenier. Quand cette Mage Rouge ouvre ses volets, les discussions sur le prix du passage s’interrompent. Elle paie la garde du pont et décide quels chariots le traversent en premier.
 
-**Les provinces vivent aussi de leur travail.** Dans Gauros, les mines, les troupeaux et les villages riverains dépendent de routes dangereuses. Les montagnes du Levant abritent des monstres que les expéditions militaires n’ont pas éliminés. Montrer une charrette immobilisée et une famille sans nouvelles suffit à donner un enjeu aux raids ; il n’est pas nécessaire d’expliquer tous les tharchs.
+**Le pouvoir à Thay.** Depuis l’échec du rituel de Szass Tam en 1478 CV, le Conseil des huit zulkirs gouverne à nouveau. L’ancien régent reste zulkir de nécromancie. Le gouverneur de Gauros, le tharchion, concentre ses soldats sur les grandes voies. Les communautés isolées engagent leurs propres défenseurs.
 
-**La nécromancie n’est pas clandestine par nature.** Szass Tam siège parmi les zulkirs. Ce qui menace le hameau est un culte qui enlève des vivants et anime des cadavres pour les attaquer, pas la simple découverte d’une école de magie autorisée. Un personnage nécromancien peut s’opposer à Ivlis sans renier son école.
+**À qui appartiennent les morts ?** À Thay, un nécromancien peut exercer ouvertement. Ici, une mère voudrait savoir où repose son fils. Un ogre a vu son frère mort monter la garde. Laisser les personnages décider ce qu’ils doivent aux uns et aux autres.
 
-## Préparer et conduire la partie
+## Deux ordres sous le sceau du secret
 
-**Avant la séance.** Lire la commande de Yelena, les relations entre habitants et la conclusion. Préparer les plans et les profils signalés dans les annexes, notamment Vinx, Narthus et Ivlis, dont les blocs complets manquent aux extraits. Choisir les récompenses non identifiées. Demander à chaque joueur une raison d’accepter un travail rémunéré dans Gauros, sans lui attribuer une fidélité politique.
+**À jouer en tête-à-tête.** Azkar Vyr et le goliath du *Bout de craie* se connaissent de loin. Tous deux appartiennent aux Neuf Plumes. Chacun ignore l’affiliation et la mission de l’autre. Ils savent qu’un artefact provoque le tumulte du ravin. Ils en ignorent la forme, le nom et l’emplacement précis.
 
-**À l’ouverture.** Annoncer la date et lire l’introduction ci-dessous, puis passer à l’entretien chez Yelena. Donner sa demande, son offre et ses limites avant d’amorcer une conversation sur Szass Tam. Le sauvetage doit rester plus urgent que l’histoire du Conseil.
+**Le goliath, au fort de Thazar.** La lettre de son supérieur l’a conduit au fort avant le 12 Mirtul. À l’écart, un intermédiaire lui donne la suite de la commission. « On dit que les bêtes descendent toutes vers le même ravin. Un artefact provoque tout ce remue-ménage. Trouve-le, rapporte-le entier au fort. Si tu as besoin d’un chariot, viens me chercher. » Il lui indique la route de Pont-des-Aulnes.
 
-**Dans le ravin.** Laisser le groupe choisir son entrée. La captivité de Vinx, le raid des gobelours et les agissements du culte sont des problèmes liés, mais distincts. La bibliothèque (C3), Oggdug et la nothic donnent des voies différentes vers la compréhension du danger. Un indice de campagne n’est ni un objectif obligatoire ni un motif pour déplacer les ennemis afin qu’ils barrent la route.
+**Azkar, le 12 au matin.** Sur le pont, le contact annoncé par Sira lui tend un reçu à vérifier. « Les plaintes des convoyeurs remontent toutes au même endroit. Un artefact provoque ce tumulte. Identifie-le, récupère-le intact. Je prendrai livraison à l’ancien pesage, sur cette rive. » Le contact se retire avant l’entretien chez Yelena.
 
-**Au retour.** Régler d’abord le paiement et le sort des personnes secourues. Jouer ensuite la réaction de Yelena aux découvertes réellement rapportées. Noter un visage, une phrase ou une preuve que les joueurs ont retenus ; ces souvenirs, et non une liste d’indices supposés acquis, alimenteront les rappels de 1501.
+**Le troisième personnage.** L’offre de Yelena est publique. Laisser sa raison personnelle de venir à Gauros en suspens. Lui donner le même accès aux témoins et aux décisions du groupe.
 
-## Annoncer Szass Tam sans dévoiler la suite
+## Garder les confidences
 
-Trois moments font passer son nom de l’histoire du pays à une menace possible. Le premier est accessible dès la commande ; les deux autres dépendent de l’exploration et du retour. Aucun test ne conditionne les paroles que les personnages entendent ou la lecture d’un texte intelligible.
+Jouer les deux entretiens séparément ou transmettre les seules paroles de chaque contact par écrit. À la table, reprendre au lavoir. Si les personnages se reconnaissent, leur demander où ils se sont déjà croisés.
 
-| Moment | Ce que les joueurs peuvent apprendre | Ce que le MJ en fera plus tard |
+| Ce qui se voit | Ce que chacun peut en déduire | Ce qui reste privé |
 |:--|:--|:--|
-| Chez Yelena | L’ancien régent possède encore une puissance que la fin de sa régence n’a pas supprimée. | En 1501, son exigence de reprendre la régence aura un sens concret. |
-| Dans la chambre d’Ivlis (K7) | Une meneuse locale espère vendre une relique à son entourage. | Montrer que son influence attire des ambitions indépendantes ; ce n’est pas une chaîne de commandement. |
-| Au retour chez Yelena | Refuser d’abandonner les disparus est un choix que les puissants ne font pas tous. | Donner des habitants et un lieu précis à défendre quand Thay sera menacé. |
+| Un compagnon interroge les témoins. | Il cherche la cause des attaques, comme Yelena le demande. | La teneur de son ordre. |
+| Il insiste pour garder un objet intact. | Il tient à le préserver. On peut lui demander pourquoi. | Son destinataire et son appartenance. |
+| Il quitte le groupe avec le chargement. | Quiconque le voit partir peut le suivre. | Le résultat de son entretien, sauf témoin. |
 
-Ne pas introduire ici de maléfites à l’énergie verte, de formule du Malefice Mortum ni d’ordre signé par Szass Tam. Ces révélations appartiennent à Operation Deadfall. La tête de démon d’Ivlis reste son trophée, pas un foyer rituel de la future campagne. Si les personnages quittent le ravin après avoir sauvé Vinx, l’allusion de Yelena suffit ; ne pas déposer le brouillon d’Ivlis sur leur chemin pour forcer sa découverte.
+Aucun des deux contacts ne donne de signe de reconnaissance en public. Les Neuf Plumes attendent une seule pièce. Traiter chaque compte rendu à part, y compris si l’objet disparaît. Voir « Une seule relique » pour la remise. Si un joueur choisit de se confier, lui demander exactement ce qu’il dit et à qui.
 
-## Introduction à lire aux joueurs
+## Au lavoir
 
 {{descriptive
-Le 12 Mirtul 1483 CV, dans les marches de Gauros.
+Le 12 Mirtul 1483 CV, à Pont-des-Aulnes.
 
-Les montagnes du Levant dominent les pâturages et les toits bas du hameau. Une charrette attend près d’un enclos, sa roue brisée attachée sur le chargement. Au lavoir, une femme demande encore si quelqu’un a vu revenir les voyageurs de la route du nord.
+Une charrette penche sur un essieu nu. Sa roue fendue dépasse des sacs de grain. Au lavoir, une femme enroule un ruban mouillé autour de son poing. Elle guette la route.
 
-Cinq ans ont passé depuis le rétablissement du Conseil des zulkirs. Szass Tam n’est plus régent de Thay, mais son nom interrompt encore les conversations. Ici, les robes rouges restent celles des maîtres : lorsqu’une silhouette écarlate apparaît à une fenêtre, les voix baissent dans la rue.
+« Vous venez des montagnes ? Vous avez croisé un garçon qui conduit ses mules au sifflet ? »
 
-Deux gardes se tiennent devant la demeure de Yelena Voss. La Mage Rouge cherche des aventuriers. Son éclaireuse a disparu dans les montagnes, et les pillards se rapprochent des maisons.
+Des volets s’ouvrent au-dessus du pont. Une manche écarlate paraît à la fenêtre. Les battoirs se taisent.
 }}
 
-## Aux portes des montagnes
+## Les enfants de Rada
 
-Des bandes de pillards attaquent les convois qui ravitaillent les villages de Gauros. Les premières attaques n’ont surpris personne : les montagnes du Levant abritent depuis longtemps des prédateurs, des gnolls et des brigands. Mais les voyageurs parlent maintenant d’un même ravin, où des créatures qui se disputeraient normalement un territoire se rassemblent en nombre. Des habitants manquent à l’appel. Des feux apparaissent la nuit sous les falaises.
+**Rada**, la lavandière, cherche ses deux enfants adultes. Tovan menait le dernier chariot du convoi. Il s’est cassé une dent en tombant du pont, d’où le sifflet de cuivre qu’elle lui a offert. « Deux coups brefs. Même ses bêtes reconnaissent le signal. » Trois entailles sur le bec permettent d’identifier le sifflet.
 
-Fort Gar protège les voies principales. Les hameaux les plus éloignés doivent compter sur leurs chasseurs et sur les aventuriers qu’ils peuvent payer. La Mage Rouge **Yelena Voss** possède une demeure dans l’un de ces hameaux. Elle a envoyé une éclaireuse, **Vinx**, reconnaître les repaires des assaillants. Vinx n’est pas revenue.
+**Nela**, sa fille, tenait les comptes du chargement. Elle a recousu le livre de route avec le même ruban bleu que celui que Rada serre encore. Le charretier rescapé l’a vue courir après les pillards qui emmenaient son frère. Elle avait son registre sous le bras.
 
-Yelena engage les personnages pour la retrouver et découvrir ce qui attire tant de monstres dans le ravin. Si les pillards préparent une attaque, elle veut pouvoir les arrêter avant qu’ils ne descendent sur les habitations. Elle demande un résultat, non la mort de chaque créature rencontrée.
+Rada demande qu’on lui rapporte les mots exacts de sa fille si on la retrouve. « Elle m’a déjà fait dire qu’elle allait bien, une fois, avec la jambe cassée. » Elle indique la maison de Yelena. On y offre **300 po** pour retrouver Vinx, l’éclaireuse partie à leur recherche.
 
-## Ce que sait le MJ
+## Les six derniers jours
 
-Au fond du ravin, un culte vénérant les puissances de la destruction a investi un ancien sanctuaire souterrain. **Ivlis**, sa dirigeante, était autrefois officiant dans une chapelle des marches. Elle en a été chassée après avoir tenté de convertir plusieurs malades à son culte. Son assistant **Narthus** dirige les cérémonies pendant qu’elle recrute de nouveaux fidèles et traite avec les habitants des cavernes.
+**6 Mirtul.** Les gobelours attaquent le convoi pour son grain. Ils tuent Tovan dans leur repaire et gardent son sifflet parmi leurs trophées (H4). À la nuit tombée, Nela perd leur piste. Des fidèles en robes sombres lui offrent un repas et l’emmènent auprès d’Ivlis.
 
-Le culte possède une relique de fer noir : la **cloche du Chaos**. Son influence attire progressivement des monstres vers le ravin. À proximité de l’autel où elle est suspendue, sa sonnerie peut faire se relever des ossements. Ivlis compte sur les pillards pour terroriser les campagnes, puis offrir un refuge et une puissance nouvelle à ceux que la peur lui aura livrés. Elle ne commande pourtant ni aux gnolls, ni au minotaure, ni aux dragons. Les rivalités qui divisent les cavernes sont réelles et peuvent se retourner contre elle.
+**7 Mirtul.** Ivlis officiait autrefois dans une chapelle des marches. Chassée pour avoir recruté des malades à leur chevet, elle rêve d’y revenir sous la protection d’un puissant. Elle promet à Nela qu’elle pourra interroger son frère, même mort. Nela accepte la broche des fidèles. Elle partage leur dortoir (G6) et attend toujours qu’on lui apporte un corps.
 
-Les gobelours préparent une attaque contre le hameau qui abrite Yelena. Ils espèrent obtenir le concours d’un ogre mercenaire. Cet ogre, **Oggdug**, refuse d’approcher le sanctuaire : les cultistes ont relevé le cadavre de son frère **Zurf**, tué par un ours-hibou. Les hobgobelins ont perdu leur capitaine et la plupart de leurs compagnons ; ils cherchent à conserver leur dernier repaire plutôt qu’à se faire tuer pour Ivlis. Les gobelins, moins préoccupés par la guerre, célèbrent l’anniversaire de leur cheffe et négligent leur prisonnière.
+**8 et 9 Mirtul.** Yelena envoie Vinx reconnaître le ravin. En chemin, elle aperçoit Nela qui revient d’une recherche infructueuse avec deux fidèles. À l’entrée des galeries gobelines, la naine reconnaît une tenture volée à sa famille bien avant l’attaque. Elle suit les porteurs jusqu’au trône. On la surprend au retour. Ligotée en D2, elle entend les préparatifs du prochain raid. Elle devait rentrer le 9 au soir.
 
-Vinx est précisément cette prisonnière. Elle a reconnu une tenture familiale parmi des biens volés et s’est aventurée dans le repaire des gobelins pour la reprendre. Capturée avant d’avoir pu repartir, elle ignore encore la véritable nature du sanctuaire.
+**10 et 11 Mirtul.** Un berger rapporte le sac laissé par Vinx au bord de la piste. Les gobelours achètent des lances et repèrent le grenier. Leur chef réserve le prix d’un mercenaire. Dans le sanctuaire, Narthus rassemble les os de quatre morts pour sa prochaine cérémonie.
 
-## Aperçu de l’aventure
+## Trois menaces distinctes
 
-La mission commence chez Yelena. Les personnages suivent la piste de Vinx jusqu’au ravin, puis choisissent leurs moyens d’approche. Les cris d’un dragonnet, les chants des gobelins et les fortifications des hobgobelins rendent les différents repaires reconnaissables avant même d’y entrer.
+**La faim des pillards.** Les gobelours veulent les réserves du hameau. Leur plan (H2) et les confidences de Vinx permettent de les devancer. Ils négocient pour leur propre compte. Même privés de la cloche, ils ont toujours faim.
 
-Retrouver Vinx permet d’obtenir un premier témoin et de découvrir le projet des gobelours. D’autres rencontres peuvent fournir un allié, un passage ou une explication : Oggdug connaît le sort des victimes du culte ; une ancienne magicienne devenue nothic possède un livre sur la cloche ; les cultistes logés près de la tanière de l’ours-hibou fréquentent le sanctuaire. Ces informations se recoupent sans imposer une route unique.
+**L’appel du ravin.** Ivlis est venue chercher la cloche de l’ancien prêtre enterré en G7. Elle l’a raccrochée dans le sanctuaire abandonné (K5) avant l’attaque du convoi. Depuis, elle attire les monstres jusque dans les galeries. Narthus, son officiant, entretient le culte par des démonstrations de son pouvoir sur les morts. Les pillards sèment la peur et Ivlis offre un refuge aux survivants.
 
-L’aventure s’achève lorsque le groupe a réglé la menace qu’il a choisie d’affronter et revient rendre compte à Yelena. Les personnages peuvent sauver Vinx, empêcher une attaque, déjouer le culte ou retirer sa relique. Ils n’ont pas besoin d’explorer chaque galerie pour accomplir une mission significative.
+**Le prix de la protection.** Ivlis veut troquer la cloche contre le droit de rouvrir sa chapelle. Narthus croit qu’elle restera toujours au sanctuaire. Seul un brouillon dans la chambre d’Ivlis (K7) trahit son projet. Le groupe peut achever sa mission sans jamais le découvrir.
 
 # Une commande de la Mage Rouge
 
-La demeure de Yelena domine une rue de maisons basses et d’enclos. Deux gardes filtrent les visiteurs. Des villageois attendent des nouvelles de disparus ; un charretier montre une flèche arrachée à la porte de son chariot.
+Un garde laisse entrer les visiteurs pendant que son camarade retourne au grenier. Sur la porte, un billet réclame des volontaires pour la garde de nuit. Il reste six lignes vierges.
 
 {{descriptive
-Une femme au crâne rasé attend près d’une fenêtre ouverte. Des tatouages sombres couvrent son crâne, ses tempes et le dos de ses mains. Sa robe rouge tranche sur les murs blanchis à la chaux. Sur la table sont posés une flèche brisée, un sac de voyage et un morceau de tissu taché de boue.
+Des tatouages descendent du crâne rasé de la femme en rouge jusqu’à ses tempes. Les mêmes motifs couvrent le dos de ses mains. Elle défait les sangles d’un sac de voyage et le retourne. Une flèche brisée roule jusqu’au bord de la table.
 
-Elle écarte le sac pour faire place aux visiteurs. « L’éclaireuse qui portait cela s’appelle Vinx. Elle devait revenir il y a trois jours. Asseyez-vous. »
+« Vinx devait rentrer il y a trois jours. Voilà tout ce qu’on m’a rapporté. Asseyez-vous. »
 }}
 
 {{block
 <img src="illustrations/incrustees/yelena.webp" alt="Yelena Voss" width="768" height="1152" style="width:100%;height:auto;">
 }}
 
-Yelena est méthodique et peu démonstrative. Elle considère la protection des villages comme son devoir, mais aussi comme la condition de sa propre influence. Elle n’exige pas de flatteries et préfère une question précise à une promesse grandiose. Les personnages ne sont pas ses serviteurs à vie parce qu’ils acceptent son offre.
+Yelena laisse le sac à portée de main. Elle répond d’abord aux questions sur Vinx. Si on lui demande de promettre des renforts, elle ouvre les volets et fait compter les hommes de garde.
 
-**Sa demande.** Retrouver Vinx, vivante si possible ; reconnaître les repaires qui menacent le hameau ; empêcher une attaque imminente si le groupe découvre qu’elle se prépare. Yelena ne demande pas de rapport administratif : un témoignage crédible, un prisonnier consentant à parler ou des traces matérielles peuvent lui suffire.
+**Sa demande.** « Ramenez-moi mon éclaireuse. Si vous trouvez ceux qui ont attaqué les chariots, apprenez où ils frapperont ensuite. Et dites-moi ce qui rassemble tant de bêtes au même endroit. » Elle veut un témoignage, une piste ou un plan exploitable. En cas d’attaque imminente, elle demande à être prévenue au plus vite.
 
-**Pourquoi elle n’y va pas.** Les familles comptent sur sa présence pour éviter que la peur ne vide le hameau. Elle refuse de quitter sa demeure avec ses gardes et d’offrir une cible sans défense aux pillards. Son influence ne lui donne pas le contrôle des soldats de Fort Gar, déjà occupés à protéger d’autres routes.
+**Pourquoi elle reste.** Yelena détient les clés du grenier. Depuis le raid, chaque famille réclame sa part avant les autres. « Si je pars, à qui confieriez-vous les clés ? » Elle écoute la réponse avec intérêt. Le péage et sa propre autorité dépendent de la survie du hameau.
 
-**Son offre.** Une récompense collective de 300 po, le gîte et les repas au retour. Si Vinx est retrouvée, Yelena paie le travail même si les personnages jugent le sanctuaire trop dangereux. Si le groupe arrête les attaques, elle lui accordera volontiers son appui pour une recommandation ou une rencontre dans Gauros ; elle ne promet pas l’oreille du Conseil des zulkirs.
+**Son offre.** Yelena promet au groupe **300 po** pour ramener Vinx vivante, le gîte et les repas. Si la naine choisit de rester, un message de sa main confirmant sa liberté suffit. Si elle est morte, Yelena offre **150 po** pour sa dépouille ou une preuve de son sort. Prévenir le raid vaut séparément une recommandation auprès d’un marchand ou d’un officier de Gauros.
 
-**Ce qu’elle fournit.** Le sac de Vinx a été retrouvé à l’endroit où l’éclaireuse a quitté la piste. Yelena indique ce chemin et décrit la naine : manteau de laine brun, cheveux nattés, coutelas court, tempérament impatient. Elle sait que des gobelins et des gobelours utilisent le ravin. Elle ignore la présence de la cloche, l’identité d’Ivlis et le sort de Zurf.
+## Avant le départ
 
-Si un personnage s’intéresse à la raison personnelle de Vinx, Yelena explique que l’éclaireuse cherchait également une tenture volée à sa famille. Elle ne dissimule pas cette affaire, mais pense qu’elle ne justifiait pas une absence aussi longue.
+**Le sac.** Une cordelette de laine brune en ferme la poche intérieure. On y trouve le dessin d’une grue brodée de fil d’argent. « La tenture des siens. Vinx la cherche depuis deux hivers. » Yelena décrit une naine aux cheveux nattés, vêtue de brun, qui porte un coutelas court. Elle marque le lieu de la découverte du sac sur une carte.
 
-**Le nom de l’ancien régent.** Après avoir expliqué l’offre, Yelena replie une carte du pays : « À Thaymount, Szass Tam a sa légion. Nous, nous avons des familles qui attendent le retour d’une éclaireuse. Je vous paie pour la retrouver, pas pour m’apporter un coupable commode. » Elle ne soupçonne pas le zulkir d’avoir organisé les raids. Si on la questionne, elle rappelle que le Conseil est revenu au pouvoir en 1478, sans désarmer Szass Tam. Elle coupe court aux conjectures : « Un nom puissant n’explique pas des traces de bottes. Commencez par celles-ci. »
+**Les assaillants.** Yelena reconnaît l’empennage des flèches gobelines. Le charretier a vu des gobelours emmener Tovan. Elle ignore où ils le retiennent. Elle n’a jamais entendu parler d’Ivlis.
 
-## Une raison de travailler ensemble
+**Si on réclame l’armée.** « Fort Gar escorte les convois de minerai. Les sacs de grain font le voyage tout seuls. » Si l’on insiste sur les légions de Thaymount, elle replie sa carte. « Szass Tam a gardé ses soldats quand il a perdu la régence. Vous croyez qu’il va m’en prêter deux pour la moisson ? »
 
-La commande convient à un Mage Rouge, à son protecteur ou à un disciple, sans réserver la réussite à l’un d’entre eux. Yelena s’adresse à tous les membres du groupe et entend leurs objections. Un mage peut chercher une première occasion de faire ses preuves ; un chevalier protéger des gens exposés ; un disciple découvrir le prix d’un ordre mal compris. Ces raisons ne sont retenues que si leurs joueurs les choisissent.
+**Le charretier** propose d’accompagner le groupe jusqu’à la source. Il montre comment fermer la barrière des enclos avec une cheville de fer. Il manque déjà celle du haut. Si quelqu’un la remplace ou demande qu’on s’en charge, les pillards devront faire du bruit pour ouvrir cette barrière. Noter cette précaution pour le raid.
 
-Si les personnages ont déjà un employeur, Yelena peut passer par lui pour les rencontrer. Elle ne leur attribue pas une ancienne amitié ni un engagement antérieur qu’ils n’ont pas accepté.
+| Repères du MJ | Où chercher | Ce que le groupe peut apprendre |
+|:--|:--|:--|
+| [Vinx](#plan-D) | D2 | L’heure du départ des gobelours. |
+| [Tovan](#plan-H) | H2 et H4 | Les cibles des pillards et le sort du conducteur. |
+| [Nela](#plan-G) | G6 | La promesse faite aux recrues. |
+| [Zurf](#plan-E) | E2 | Le chemin et les gardiens du sanctuaire. |
+| [La relique](#plan-K) | C3 et K5 | Comment interrompre l’appel du ravin. |
 
 # Le ravin
 
@@ -137,39 +143,37 @@ Si les personnages ont déjà un employeur, Yelena peut passer par lui pour les 
 <img src="illustrations/incrustees/ravin.webp" alt="L’approche du ravin" width="1600" height="800" style="width:100%;height:auto;">
 }}
 
-La piste suit un cours d’eau, puis s’enfonce entre des arbres noueux. Les empreintes de Vinx se mêlent à celles de petites créatures chaussées et de lourdes bottes. Les dernières traces lisibles conduisent au ravin ; les découvrir à l’endroit indiqué ne nécessite pas un jet dont l’échec empêcherait de commencer l’aventure.
+Du pont au ravin, compter **deux heures à pied**, dont une jusqu’à la **source des Aulnes**. Les muletiers y ont gravé un épi et ces mots dans la margelle de pierre. « Chauntéa, que les morts confiés à ton eau demeurent en paix. » La coutume locale veut qu’on y plonge les liens qui ont servi à entraver un mort. Le charretier peut en expliquer le sens avant de rentrer.
 
 {{descriptive
-Les arbres s’écartent devant une entaille profonde dans la montagne. Des ouvertures sombres percent les falaises à différentes hauteurs. Au pied de la roche, des os blanchis se mêlent aux branches mortes.
-
-Une plainte aiguë monte d’une galerie basse. Plus loin, une chanson criarde s’achève dans des éclats de rire. Au-dessus d’une porte renforcée, des crânes ont été rangés dans les anfractuosités de la pierre.
+Au bout du sentier, la montagne se fend. Des ouvertures sombres s’étagent sur les deux versants. Une plainte aiguë monte d’une galerie basse. Plus loin, plusieurs voix écorchent la même chanson. Un claquement sec les interrompt. Les chanteurs repartent de plus belle.
 }}
 
-Le ravin est situé dans les contreforts de Gauros, à l’écart des grandes voies. Son emplacement précis n’est pas fixé sur la carte régionale. Les cavernes mêlent galeries naturelles et vestiges d’occupations anciennes : chambres taillées, salles de garde, chapelles et cryptes. Elles n’ont pas été construites par un propriétaire unique.
+Au-delà de la source, les empreintes des bottes de Vinx se mêlent à celles de pieds plus petits. Un brin de laine brune accroché à une épine indique la direction des chants (D). Tout personnage qui suit les traces le découvre. Derrière les buissons (H), deux voix se disputent. Une odeur de suif et de chair gâtée monte de la galerie aux crânes (K).
 
-Les repères entre parenthèses renvoient aux plans de l’aventure. Ils servent au MJ ; les personnages découvrent des lieux, pas des secteurs nommés par une lettre. Les connexions souterraines permettent de contourner certaines entrées : le repaire des gobelins communique avec celui d’Oggdug et avec le poste hobgobelin ; les logements du culte rejoignent son sanctuaire ; une porte secrète relie les gobelours aux galeries du minotaure.
+Montrer le plan du ravin dans sa version joueurs. Pour le MJ, les passages intérieurs relient **D5 à E3**, **D4 à F2**, **G6 à K5** et **H5 à I3**. Dans le livre, le code d’une salle ramène à son plan. Les voix et les traces changent avec les déplacements des occupants.
 
-## Ce qui circule dans les cavernes
+## Le raid de Pont-des-Aulnes
 
-Les gobelins échangent des vivres et des objets volés contre la protection occasionnelle d’Oggdug. Le dragonnet rouge de l’ogre réclame sa part de ces paiements. Les gobelours veulent acheter leurs services pour le prochain raid, mais se disputent encore la manière d’attaquer.
+**12 Mirtul, au crépuscule.** Un lieutenant de H2 porte les 25 po de H6 à Oggdug. Depuis le ravin, on voit un gobelours agiter une bourse devant l’entrée E. Si l’offre aboutit, il rentre les mains vides et l’ogre promet de le rejoindre le lendemain soir. Sinon, le lieutenant rapporte l’argent et se résigne à passer par les enclos.
 
-Les hobgobelins surveillent les autres pillards avec méfiance. Leurs anciennes pertes expliquent leur bluff sur leurs effectifs ; ils n’attendent pas des renforts cachés à la disposition du MJ. La nothic s’est isolée dans son laboratoire et redoute le charognard qui bloque son couloir. Les kobolds hésitent sur le sort d’un dragonnet qu’ils ne savent pas élever. Les gnolls fouillent un sanctuaire abandonné. Aucun de ces groupes n’a besoin de connaître les plans d’Ivlis pour contribuer au danger du ravin.
+**13 Mirtul, à midi.** Le chef envoie les deux gardes de H3 couper les liens des enclos. Les bêtes s’égaillent jusque sur le pont. Si la cheville a été remplacée, les gardes du pont entendent le fer cogner et donnent l’alerte. Les gobelins repartent à la première opposition. On peut les suivre jusque chez eux.
 
-Les cultistes se distinguent par des robes sombres et une broche grossière montrant un crâne fendu. Ils évitent le rouge réservé aux Mages Rouges. Ce signe sert à leurs gardiens morts-vivants pour reconnaître les visiteurs autorisés ; la robe rouge d’un personnage n’est pas un laissez-passer du culte.
+**13 Mirtul, au crépuscule.** Les assaillants quittent H. Ils atteignent le hameau deux heures plus tard. Vinx a entendu l’heure du départ. Des torches se rassemblent à la sortie du ravin avant la marche. Voir « Défendre le hameau » pour les effectifs et les conséquences.
 
-## Éclairage des repaires
+## Lumières et passages
 
-Les galeries des kobolds, le poste inondé, le laboratoire de la nothic, le poste hobgobelin, le repaire des gobelours, le labyrinthe du minotaure et le sanctuaire des gnolls sont plongés dans l’obscurité. Les descriptions supposent que les personnages disposent d’une lumière ou d’un moyen de voir dans le noir. Les scarabées de feu du labyrinthe éclairent leur entourage selon leur profil.
+Les galeries A, B, C, F, H, I et J sont obscures. Dans le labyrinthe, les scarabées de feu éclairent les lieux qu’ils traversent. Les torches des gobelins éclairent vivement D. Dans E, un jour faible filtre par la falaise jusqu’à la tombée de la nuit.
 
-Des torches éclairent vivement les cavernes des gobelins. Chez Oggdug et Dent-de-Braise, la lumière naturelle donne une lumière faible le jour ; la nuit, les lieux sont obscurs. Les galeries de l’ours-hibou sont obscures, à l’exception des logements des cultistes, éclairés par des torches. Le sanctuaire du culte est vivement éclairé par des appliques à flammes rouges, sauf son vestibule sombre.
+Dans G, seuls les logements des cultistes sont éclairés. Des appliques à flammes rouges brûlent dans K au-delà du vestibule. Les initiés portent une robe sombre et une broche au crâne fendu. Il faut les deux pour passer devant les gardiens morts-vivants sans les provoquer.
 
 ## Repos, alertes et retraites
 
-Les personnages peuvent quitter le ravin et revenir. Un repos dans une caverne occupée dépend de l’accord ou de l’élimination de ses habitants ; un repos long exige un refuge réellement sûr. Il n’est pas interdit par une règle universelle propre aux souterrains. Le hameau constitue le refuge le plus simple.
+**Sur la piste.** Compter aussi deux heures pour rentrer, sauf moyen de transport plus rapide. Envoyer un témoin ou transmettre un message permet de prévenir Yelena en poursuivant l’exploration. Un repos fait avancer l’heure. Les kobolds reconnaissants offrent un abri. Pour une nuit tranquille, le pont est plus sûr.
 
-Le bruit d’une bataille ne réveille pas tout le ravin. Appliquer les renforts indiqués dans chaque repaire. Les occupants n’ont pas de moyen de communication instantané entre des cavernes séparées. Un ennemi qui s’échappe peut avertir ceux qu’il rejoint ; il ne transmet pas automatiquement le plan des personnages à Ivlis.
+**Dans le ravin.** Les renforts se déplacent par les voies praticables. Une fuite peut donner l’alerte dans le repaire voisin. Si un garde est en mission, barrer son nom dans sa salle jusqu’à son retour. Si les deux lieutenants ont disparu ou si la bourse manque, personne ne va engager l’ogre.
 
-Une retraite réussie n’efface pas les choix précédents : un captif libéré ne réapparaît pas dans ses liens, un accord n’est pas annulé sans cause et les monstres tués ne sont pas remplacés pour remplir de nouveau le donjon. Si le groupe tarde, les gobelours peuvent avancer leurs préparatifs, mais leur attaque n’a lieu qu’après des signes permettant de la prévoir.
+**À la reprise.** Demander qui veille sur les prisonniers, où sont les alliés et qui porte les messages. Si l’heure de l’assaut est passée, résoudre le raid avec ce que les habitants savaient alors. Les traces dans la boue et les récits au pont permettront de reconstituer la nuit.
 
 # Les habitants des premières galeries
 
@@ -185,23 +189,23 @@ Des voix aiguës se coupent la parole derrière l’entrée. Une plainte plus fo
 
 Un tunnel de terre battue conduit aux logements. Une toile sale dissimule une fosse profonde de 3 mètres. Un personnage qui examine le passage remarque son camouflage grossier ; il est alors possible de longer la fosse. Une chute inflige 1d6 dégâts contondants. Les prises des parois permettent d’en sortir sans difficulté particulière.
 
-Le bruit d’une chute attire la sentinelle. Elle s’approche, triomphante, et demande aux intrus ce qu’ils veulent avant de comprendre qu’ils peuvent encore se défendre.
+Au bruit de la chute, la sentinelle d’A2 se penche au-dessus de la fosse. « Vous savez nourrir un dragon ? » Elle recule d’un bond si une main saisit le bord.
 
 ### La sentinelle kobold (A2)
 
 Un **guerrier kobold** monte une garde distraite. Son attitude initiale est indifférente. Il veut surtout éviter de porter seul la responsabilité du dragonnet. Une explication pacifique, une plaisanterie ou une chanson peuvent le disposer favorablement : un test de Charisme (Persuasion, Tromperie ou Représentation) DD 10 convient selon l’approche.
 
-En cas de réussite, il prévient les personnages que les « nombreuses-pattes » occupent la galerie voisine. En cas d’échec menaçant, il fuit vers ses compagnons en criant. Il n’attaque pas d’emblée un groupe qui lui parle sans le menacer.
+En cas de réussite, la sentinelle les laisse entrer et les avertit des « nombreuses-pattes » de la galerie voisine. En cas d’échec, elle file en criant vers A4.
 
 ### Le dépotoir aux mille-pattes (A3)
 
 Deux **mille-pattes géants** fouillent les déchets. Ils attaquent les créatures qui entrent dans leur réduit. Les kobolds les redoutent. Si les personnages les débarrassent de cette menace, ils obtiennent un accueil favorable auprès des occupants du repaire, même si les premières paroles ont été maladroites.
 
-### Les couchages en désordre (A4)
+### Les paillasses (A4)
 
 Cinq **guerriers kobolds** discutent devant leurs lits de paille. Ils sont indifférents, sauf si le groupe a tué leur sentinelle. L’un veut rapporter le petit dragon ; un autre soutient qu’un dragon adulte fera d’eux les maîtres du ravin. Aucun ne sait combien de temps il faudrait attendre.
 
-La discussion peut renseigner les personnages : les kobolds ont vu une naine traînée vers les cavernes où l’on entend chanter. Ils ignorent son nom. Dans le bric-à-brac des couchages se trouvent 25 po et le petit trésor magique indiqué dans l’annexe des récompenses.
+Si on leur parle d’une naine, un kobold mime les tresses avec deux poignées de paille. « Les chanteurs l’ont traînée dans leur trou. » Il montre D. Parmi les paillasses traînent 25 po et un objet magique.
 
 ### Le dragonnet dans le garde-manger (A5)
 
@@ -209,19 +213,19 @@ La discussion peut renseigner les personnages : les kobolds ont vu une naine tra
 <img src="illustrations/incrustees/dragonnet-cuivre.webp" alt="Le dragonnet de cuivre et les kobolds" width="1600" height="800" style="width:100%;height:auto;">
 }}
 
-Un **dragonnet de cuivre** est assis entre des sacs de grains et des viandes salées. Deux **guerriers kobolds** lui présentent des débris brillants. Le dragonnet connaît assez son état pour savoir qu’il n’est pas chez lui, mais ne sait pas retrouver son nid. Il n’a pas encore de nom.
+Entre deux sacs éventrés, un **dragonnet de cuivre** couve une poignée de pièces. Deux **guerriers kobolds** lui offrent une boucle de ceinture. « Ma mère faisait un bruit comme ça. » Il frotte le métal avec une griffe, écoute, puis recommence à pleurer. Il ignore le chemin de son nid et n’a encore reçu aucun nom.
 
-Un personnage peut l’apaiser par un test de Charisme (Persuasion, Tromperie ou Représentation) DD 10. Offrir au moins 10 po donne l’Avantage au test. S’il est calmé, le dragonnet demande de l’aide pour décider s’il doit rester ou repartir. Les kobolds acceptent sa décision. Les personnages n’ont pas à lui promettre une adoption pour obtenir un renseignement.
+Pour l’apaiser, un personnage peut tenter un test de Charisme (Persuasion, Tromperie ou Représentation) DD 10. Offrir au moins 10 po donne l’Avantage. Une fois calmé, le petit demande où il dormira cette nuit. Il hésite entre rester avec les kobolds et repartir chercher son nid. Les kobolds se plient à sa décision. Si les aventuriers proposent de partir ensemble, leur demander comment ils comptent le nourrir et le protéger.
 
-En cas d’échec du test d’apaisement, ou si les personnages tentent de voler son maigre trésor, le dragonnet attaque. Il se défend également si on l’attaque ; les kobolds se tiennent à l’écart du combat. Si le dragonnet vainc tous les personnages, ceux-ci se réveillent une heure plus tard à l’extérieur de la caverne, avec 1 point de vie chacun. Son tas contient 25 po et un objet magique. Une solution pacifique peut faire du repaire un endroit où reprendre souffle, sans transformer le dragonnet en compagnon de combat automatique.
+Si le test échoue, si on le frappe ou si on tente de le voler, le dragonnet attaque. Les kobolds se mettent à couvert. S’il terrasse tout le groupe, les aventuriers se réveillent une heure plus tard devant la caverne avec 1 point de vie chacun. Le tas du petit contient 25 po et un objet magique. Des kobolds rassurés proposent de monter la garde pendant un repos.
 
 ## Le poste inondé
 
-Des murs maçonnés et des chambres abandonnées bordent une source souterraine. Trois **méphites de vapeur** s’y divertissent aux dépens des visiteurs. Deux **maraudeurs kuo-toa** ont investi l’ancien dortoir. Ils ne sont pas des agents d’Ivlis : les eaux du ravin leur ont simplement offert une cache.
+De la buée perle sur les pierres d’un ancien poste de garde. Trois **méphites de vapeur** y attirent les curieux. Leurs victimes préférées sont les deux **maraudeurs kuo-toa** qui viennent de s’installer dans le dortoir.
 
 ### La meurtrière (B1)
 
-Une fente verticale surveille l’entrée. Si les personnages avancent bruyamment ou avec une lumière vive, un filet de vapeur en sort : le méphite du poste voisin vient regarder. La fente lui procure un abri aux trois quarts.
+Une fente verticale donne sur l’entrée. Au moindre bruit ou à la vue d’une lumière vive, un filet de vapeur s’en échappe. Le méphite de B2 observe les arrivants avec un abri aux trois quarts.
 
 ### Le guetteur de vapeur (B2)
 
@@ -229,11 +233,11 @@ Le méphite est indifférent et s’ennuie. Il siffle pour attirer un visage pr�
 
 ### Les cellules ouvertes (B3)
 
-Quatre cellules vides occupent le mur. Deux contiennent des restes sous des vêtements en lambeaux. Les portes ne sont pas verrouillées. Les kuo-toa comptent y enfermer leurs prises ; aucune trace ne permet de croire que Vinx est passée ici.
+Les quatre cellules sont ouvertes. Dans deux d’entre elles, des os dépassent de vêtements en lambeaux. Des liens fraîchement tressés attendent les prochaines prises des kuo-toa.
 
 ### L’armurerie rouillée (B4)
 
-Des armes et des armures inutilisables gisent parmi les toiles. Les râteliers anciens montrent que le poste accueillait autrefois des défenseurs.
+Des lames rouillées pendent à des râteliers déformés. Un casque retourné sous une fuite déborde à intervalles réguliers. De l’autre côté du mur, quelque chose imite le bruit de l’eau.
 
 ### Le bassin chaud (B5)
 
@@ -241,7 +245,7 @@ Un méphite poursuit une grenouille au-dessus d’une nappe d’eau tiède profo
 
 ### L’ancien dortoir (B6)
 
-Deux maraudeurs kuo-toa gravent des signes sur les murs. Hostiles, ils cherchent à maîtriser les intrus pour les enfermer, puis se disputent déjà ce qu’ils en feront. Les méphites leur apportent parfois des visiteurs sans que les deux groupes soient de véritables alliés.
+Deux maraudeurs kuo-toa gravent des signes dans les murs. Ils attaquent à vue et cherchent à enfermer leurs prises en B3. Une fois les portes fermées, ils se disputent le droit de les interroger.
 
 ### La fontaine rompue (B7)
 
@@ -249,7 +253,7 @@ Deux maraudeurs kuo-toa gravent des signes sur les murs. Hostiles, ils cherchent
 <img src="illustrations/incrustees/fontaine.webp" alt="La fontaine et le méphite de vapeur" width="1600" height="800" style="width:100%;height:auto;">
 }}
 
-La source jaillit d’une fontaine brisée et coule vers le bassin. Le troisième méphite écoute le bruit de l’eau. Il attaque s’il est rudement dérangé et appelle alors les autres. Les personnages peuvent aussi l’observer, passer discrètement ou profiter d’une diversion.
+L’eau tiède jaillit d’une fontaine brisée. Le troisième méphite écoute son écho dans la vasque. Si on le dérange brutalement, il attaque et appelle ses semblables. Au fond du bassin s’accumule un dépôt de rouille.
 
 ### Les coffres de la réserve (B8)
 
@@ -261,7 +265,7 @@ Une magicienne a mené ici des recherches interdites. Un rituel l’a changée e
 
 ### Les runes interrompues (C1)
 
-Des motifs géométriques couvrent la pierre. Un test d’Intelligence (Arcanes) DD 13 permet d’y reconnaître des défenses inachevées contre l’observation magique. Elles n’ont aucun effet : elles ne bloquent pas les sorts des personnages.
+Un test d’Intelligence (Arcanes) DD 13 révèle que les motifs au sol devaient protéger le lieu contre l’observation magique. Il manque le dernier trait à chaque figure. Les défenses sont inertes.
 
 ### Le cercle calciné (C2)
 
@@ -269,13 +273,13 @@ Des bougies noires entourent une figure tracée à la craie. L’intérieur du c
 
 ### La bibliothèque humide (C3)
 
-Les livres traitent d’alchimie, de géométrie et de métallurgie. Sur une table, un volume à couverture renforcée de fer est ouvert sur une gravure de cloche. Le passage lisible décrit la cloche du Chaos : elle attire les monstres et peut réveiller les morts. Il indique qu’une source consacrée peut détruire son pouvoir.
+Parmi des traités de métallurgie, une gravure représente une cloche noire sur un support à trois crochets. Le même signe marque les deux pièces. Sous la gravure, on lit « Suspendue à son fer, elle appelle les bêtes. Séparée de lui, elle garde le pouvoir de lever les os. »
 
-Le texte fournit cette information à quiconque prend le temps de le lire. Une annotation décrit un petit bassin sous des aulnes, en contrebas du chemin d’approche. Yelena et les habitants connaissent ce lieu comme la **source des Aulnes**, un ancien lieu de dévotion à Chauntéa. Ce renseignement donne une issue possible sans révéler d’emblée la position du sanctuaire.
+Dans la marge, une autre main a écrit « Pour détruire la cloche du Chaos, la plonger tout entière dans une source consacrée. » Un croquis montre les aulnes et l’épi de Chauntéa sur le chemin du retour. La lecture suffit pour comprendre les deux procédés.
 
 ### Le couloir du charognard (C4)
 
-Le charognard rampant se déplace au plafond et attaque les autres créatures à vue. Il cherche à se nourrir ; ses attaques et leurs effets sont ceux de son profil. Les personnages peuvent chercher à l’attirer hors du passage plutôt que de combattre dans la galerie.
+Un **charognard rampant** se glisse au plafond et attaque à vue. Des traînées de bave s’arrêtent au-dessus des restes d’un rat. L’odeur d’une carcasse fraîche peut l’attirer hors du couloir.
 
 ### Le laboratoire isolé (C5)
 
@@ -283,11 +287,11 @@ Le charognard rampant se déplace au plafond et attaque les autres créatures à
 <img src="illustrations/incrustees/nothic.webp" alt="La nothic dans son laboratoire" width="768" height="1152" style="width:100%;height:auto;">
 }}
 
-La nothic tourne entre ses paillasses, suivie d’une **épée volante animée**. Les deux sont d’abord indifférentes. La créature demande aux visiteurs de tuer le charognard afin de pouvoir reprendre ses recherches.
+Une **nothic** et une **épée volante animée** suivent les visiteurs d’une paillasse à l’autre. D’abord indifférente, la nothic désigne le plafond. « Mes livres sont là-bas. Ma mémoire est dedans. Tuez la chose et prenez tout ce qu’avait le nain. »
 
-En échange, elle offre les possessions du mort de sa cellule. Elle connaît les cultistes, qui lui ont proposé de les rejoindre ; elle les a chassés parce qu’ils voulaient emporter un livre. Si l’on évoque une cloche, elle désigne sa bibliothèque et prévient que les « chanteurs aux os » habitent derrière les galeries de l’ours-hibou. Elle ne connaît pas tous les corridors du sanctuaire.
+Des cultistes ont voulu l’enrôler et repartir avec le traité de C3. Elle les a chassés. Si on l’interroge sur l’afflux des bêtes, elle dessine trois crochets. « Décrochez ce qui pend. C’est écrit de ma main. Enfin… je reconnais l’écriture. » Elle indique la bibliothèque et le passage vers les « chanteurs aux os » derrière l’ours-hibou.
 
-La clé de la réserve est sur une table. La voler sans être remarquée nécessite un test de Dextérité (Escamotage) DD 14. Une tentative découverte déclenche la colère de la nothic et de sa garde. Si les personnages lui parlent de son ancienne forme, elle oscille entre avidité et peur ; elle ne retrouve pas miraculeusement ses souvenirs à la première conversation.
+La clé de C7 repose sur la table. Un test de Dextérité (Escamotage) DD 14 permet de la subtiliser. Une tentative découverte provoque l’attaque de la nothic et de sa garde.
 
 ### La cellule du malheureux explorateur (C6)
 
@@ -309,7 +313,7 @@ Des torches éclairent une caverne jonchée de chiffons et de restes de repas. A
 
 ### L’entrée décorée (D1)
 
-Des gobelins coiffés de bonnets pointus ont été peints sur la paroi. Une inscription mal orthographiée souhaite un bon anniversaire à la cheffe. Les traces d’une petite troupe chaussée conduisent à l’intérieur ; les gardes se sont joints à la fête.
+Des gobelins à bonnets pointus sont peints sous l’inscription « BON ANIVERSÈRE CHEFFE ». Une touffe de laine brune s’est prise dans la peinture fraîche. Une traînée de talons mène vers D2.
 
 ### Vinx dans l’impasse (D2)
 
@@ -317,11 +321,11 @@ Des gobelins coiffés de bonnets pointus ont été peints sur la paroi. Une insc
 <img src="illustrations/incrustees/vinx.webp" alt="Vinx" width="768" height="1152" style="width:100%;height:auto;">
 }}
 
-La naine est ligotée près de vieux tonneaux. La libérer demande une action et aucun test. Elle est soulagée de reconnaître que Yelena a envoyé du secours, mais sa colère revient dès qu’on évoque la tenture volée. Vinx sait que la tenture se trouve dans la chambre de la cheffe.
+Près des tonneaux, une naine ligotée lève ses poignets. « Coupez. Tant qu’elle souffle dans son machin, elle danse. Et tant qu’elle danse, elle n’est pas assise sur ma tenture. » Une action suffit à la libérer. Vinx a vu la cheffe glisser le tissu sous le coussin de son trône.
 
-Vinx peut raconter ce qu’elle a vu : des gobelours ont demandé des lances et parlé d’une attaque prochaine ; l’un voulait engager l’ogre ; des silhouettes en robes sombres traversent parfois le ravin sans être inquiétées par les pillards. Elle ne sait pas ce qu’elles font dans le sanctuaire. Si le groupe souhaite poursuivre, elle peut l’accompagner et montrer les entrées qu’elle a reconnues ; si les joueurs préfèrent la ramener, elle peut accepter de récupérer plus tard son bien familial.
+**Ce qu’elle a entendu.** Des gobelours ont commandé des lances. Départ le 13 au crépuscule, avec l’ogre s’ils arrivent à le payer. Vinx sait montrer H et E. Elle a aussi vu Nela, son registre au ruban bleu sous le bras, suivre de son plein gré des gens en robes sombres vers G. Vinx accepte de porter l’alerte au pont et de laisser la tenture pour plus tard.
 
-Avant sa capture, elle a caché un objet magique dans un tonneau. Si les personnages l’aident à retrouver la tenture, elle leur remet ce bien en remerciement.
+**Son prix.** Elle repêche discrètement un objet magique caché dans un tonneau. Elle le donnera à qui lui rendra la tenture. Elle peut guider le groupe ou le laisser repartir avec un billet signé si elle choisit de rester.
 
 ### La salle des présents (D3)
 
@@ -333,21 +337,21 @@ Des cadeaux maladroitement emballés s’accumulent près d’un gâteau écras�
 <img src="illustrations/incrustees/fete-gobeline.webp" alt="L’anniversaire de la cheffe gobeline" width="1600" height="800" style="width:100%;height:auto;">
 }}
 
-Une **cheffe gobeline** et quatre **guerriers gobelins** dansent autour d’un siège bancal. La cheffe porte un chapeau de fête et souffle dans un mirliton. En voyant des intrus, elle exige de savoir qui les a invités.
+Une **cheffe gobeline** et quatre **guerriers gobelins** dansent autour d’un trône bancal. La cheffe brandit son mirliton. « Qui vous a invités ? Et où est mon cadeau ? »
 
-Les gobelins sont hostiles, mais un test de Charisme (Persuasion) DD 13 peut désamorcer la rencontre. Un présent impressionnant, un objet magique ou un cadeau préparé dans la salle voisine obtient le même résultat sans test ; une offrande d’au moins 10 po convient également. La cheffe admet alors les nouveaux venus à sa fête, ce qui permet de négocier la libération de Vinx et la restitution de sa tenture. Elle n’est pas obligée de rendre les deux gratuitement. En cas d’échec du test, les gobelins attaquent les intrus.
+Les gobelins hostiles attaquent si un test de Charisme (Persuasion) DD 13 échoue. Une réussite ou un cadeau les gagne à la fête. Un présent de D3, un objet impressionnant ou magique, ou 10 po suffisent sans test. La cheffe négocie alors la liberté de Vinx et le tissu. Si Vinx est déjà libre, elle exige que la naine chante pour reprendre son bien. Vinx réclame le mirliton en guise d’accompagnement.
 
-La tenture, d’une valeur de 90 po, et un objet magique sont cachés sous le coussin du trône. Si Vinx apprend que les personnages veulent conserver la tenture, elle exige qu’ils lui rendent son héritage et les combat s’ils refusent. Un passage à l’ouest rejoint le poste des hobgobelins ; la fête n’en fait pas des alliés sûrs des visiteurs.
+Sous le coussin reposent un objet magique et la tenture aux grues d’argent (90 po). Si les personnages veulent la garder, Vinx exige son héritage et les combat en cas de refus. À l’ouest, le couloir rejoint F2.
 
 ### Le passage entoilé (D5)
 
 Une **araignée géante** se cache dans le tunnel méridional. Elle attaque les créatures non gobelines qui entrent dans son territoire. Les toiles gênent le déplacement sans immobiliser : ce sont des terrains difficiles. Une masse de toile de 3 mètres de côté a une CA de 10 et 5 points de vie ; elle est vulnérable au feu et insensible aux dégâts contondants, perforants, de poison et psychiques.
 
-Une porte secrète, repérable par un test de Sagesse (Perception) DD 15 lors d’une recherche, rejoint la réserve d’Oggdug. Les gobelins connaissent ce chemin et l’évitent lorsqu’ils entendent le dragonnet rouge de l’autre côté.
+Une porte secrète (Sagesse [Perception] DD 15 en cherchant) rejoint E3. Les gobelins attendent que le dragonnet rouge cesse de gratter la pierre avant de l’emprunter.
 
 ## Oggdug et Dent-de-Braise
 
-Oggdug loue sa force aux autres habitants du ravin. Il partage sa caverne avec **Dent-de-Braise**, un dragonnet rouge qui tolère sa compagnie tant qu’il reçoit de l’or et des objets volés. L’ogre l’appelle son « petit » ; le dragon considère déjà l’ogre comme un serviteur dont il saura se passer un jour.
+Oggdug appelle Dent-de-Braise son « petit ». Le **dragonnet rouge** l’appelle « mon ogre ». Chacun croit que l’autre lui doit sa fortune. Une ligne de pièces sur le sol sépare leurs parts.
 
 ### Le collet à charogne (E1)
 
@@ -359,13 +363,13 @@ Une carcasse pourrissante masque un collet. Un test de Sagesse (Perception) DD 1
 <img src="illustrations/incrustees/oggdug.webp" alt="Oggdug" width="768" height="1152" style="width:100%;height:auto;">
 }}
 
-Un **ogre** est allongé sur des peaux d’ours et se cure les dents avec une épée rouillée. Son premier accueil est hostile : il exige un paiement ou ordonne aux intrus de partir. Un personnage peut l’amuser, le tromper ou l’apaiser par un test de Charisme approprié DD 10. En cas d’échec ou de tentative pour réduire son prix, il attaque. En cas de violence, Oggdug appelle Dent-de-Braise lorsqu’il perd la moitié de ses points de vie.
+Un **ogre** se cure les dents avec une épée rouillée. « Tu paies ou tu sors. Si c’est pour le pont, donne d’abord le nom du payeur. » Un test de Charisme approprié DD 10 permet de l’amuser, de le tromper ou de l’apaiser. En cas d’échec ou si on marchande son tarif, il attaque. À la moitié de ses points de vie, il appelle Dent-de-Braise.
 
-**Engager Oggdug.** Il réclame 25 po aux nouveaux clients pour un combat, puis 50 po pour chaque engagement suivant. Le dragon reçoit la moitié de ses gains. L’ogre accepte de combattre dans le ravin, sauf près de l’ours-hibou et dans le sanctuaire. Il ne devient pas une recrue permanente du groupe.
+**Son tarif.** 25 po le premier combat pour un client, puis 50 po par combat. Il en verse la moitié au dragon. Il retourne chez lui après chaque engagement. « Deux trous où je vais jamais. Celui de l’oiseau et celui des gens qui chantent sans respirer. »
 
-**Son frère.** Si on lui demande pourquoi, Oggdug cesse de fanfaronner. Zurf, son frère aîné, a été tué par l’ours-hibou. Les cultistes ont emporté les restes et les ont relevés. Oggdug a vu son frère garder leur couloir ; il ne veut plus le revoir ainsi. Il peut indiquer l’entrée du sanctuaire sans demander aux personnages de venger Zurf. S’ils proposent de mettre fin à cette servitude, cela lui donne une raison personnelle de leur parler, mais ne supprime pas sa peur.
+**Son frère.** Si on lui demande pourquoi, il pose l’épée. « Zurf avait deux dents en bas. Une en haut. C’est moi qui lui ai cassé l’autre. » L’ours-hibou a tué son frère en G. Des cultistes ont relevé le cadavre. Oggdug l’a reconnu dans le couloir du sanctuaire. Il indique l’entrée et refuse d’entrer en G ou K, quel que soit le prix.
 
-Sous les peaux sont cachés 60 po, du fromage et de l’eau-de-vie. Oggdug défend ces modestes richesses si quelqu’un essaie de les prendre.
+Sous les peaux, Oggdug défend 60 po, du fromage et de l’eau-de-vie. Ses contrats pour le pont sont décrits en E3.
 
 ### Le perchoir du dragonnet (E3)
 
@@ -373,17 +377,21 @@ Sous les peaux sont cachés 60 po, du fromage et de l’eau-de-vie. Oggdug défe
 <img src="illustrations/incrustees/dent-de-braise.webp" alt="Dent-de-Braise sur son perchoir" width="768" height="1152" style="width:100%;height:auto;">
 }}
 
-Dent-de-Braise, **dragonnet rouge**, domine la pièce depuis une corniche haute de 3 mètres. Il réclame 10 po par personnage pour ne pas les brûler. Un test de Charisme (Persuasion) DD 13 peut éviter ce tribut ; flatter sa grandeur donne l’Avantage. Un paiement ou une réussite lui fait ordonner aux personnages de quitter la caverne tant qu’ils le peuvent : ils peuvent repartir sans combat, pas explorer librement son antre. En cas d’échec du test ou s’ils refusent de partir, il attaque.
+Depuis sa corniche à 3 mètres du sol, Dent-de-Braise réclame 10 po par personne. « L’ogre fait crédit aux morts. Moi, j’encaisse avant. » Flatter sa grandeur donne l’Avantage au test de Charisme (Persuasion) DD 13 pour éviter le tribut. En cas de paiement ou de réussite, il accorde le temps de repartir. Sur un échec ou si le groupe s’attarde après cet avertissement sans proposer de marché, il attaque.
 
-S’il est combattu, Oggdug vient voir ce qui se passe. Selon la relation nouée auparavant, l’ogre peut défendre son associé ou profiter du conflit pour se débarrasser d’un partenaire trop exigeant. Le trésor du dragon comprend 50 po et un objet magique parmi des armes et provisions abîmées. La porte secrète vers les gobelins est trop étroite pour l’ogre et donne sur le territoire de l’araignée.
+Oggdug accourt si son associé est attaqué. Bien traité, il peut laisser le groupe le débarrasser du tyran qui prend la moitié de sa paie. Le trésor compte 50 po et un objet magique. La porte vers D5 est trop étroite pour l’ogre.
+
+**Le contrat du pont.** Oggdug tient parole au premier qui paie. Si les personnages l’engagent pour défendre le pont, il refuse l’or des pillards. Un combat livré ailleurs le rend disponible dès son retour. Si les gobelours ont payé en premier, il montre la moitié qui lui reste. « Les pièces de l’autre moitié, va donc les demander à mon petit. »
+
+Pour annuler le contrat avant le départ, Dent-de-Braise exige 25 po. Oggdug rapporte cette somme aux gobelours. Si le dragonnet est mort, l’ogre rembourse les pillards sur son trésor en échange de la paix. Une promesse annulée laisse les pillards libres de tenter leur chance aux enclos.
 
 ## Les derniers hobgobelins
 
-Quatre **guerriers hobgobelins** ont survécu à la perte de leur compagnie. Ils ont fermé leur caverne et installé un cube gélatineux dans un circuit de galeries. Ils prétendent être encore trente pour tenir les pillards à distance. Leur existence rappelle les dangers des marches, sans les transformer en soldats placés sous les ordres directs des autorités thayennes.
+Quatre **guerriers hobgobelins** ont survécu à la perte de leur compagnie. Ils font sonner les relèves de trente soldats et laissent un cube gélatineux patrouiller entre les barricades.
 
 ### La barricade et le bluff (F1)
 
-Une sentinelle se tient derrière deux barricades de lances. Elle somme les visiteurs de décliner leur intention et invoque les trente guerriers de sa garnison. Un test de Sagesse (Intuition) DD 13 révèle son bluff. Un test de Charisme (Persuasion) DD 14 peut la rendre indifférente ; avoir décelé son mensonge donne l’Avantage. Elle prévient alors le groupe de l’arrivée du cube, sans lui ouvrir librement le poste.
+Une sentinelle se tient derrière deux barricades de lances. Elle somme les visiteurs de décliner leur intention et invoque les trente guerriers de sa garnison. Un test de Sagesse (Intuition) DD 13 révèle son bluff. Un test de Charisme (Persuasion) DD 14 peut la rendre indifférente ; avoir décelé son mensonge donne l’Avantage. Elle prévient alors le groupe de l’arrivée du cube, puis lui conseille de serrer le mur.
 
 Une barricade constitue un terrain difficile et inflige 1d6 dégâts perforants à une créature qui la traverse. Elle procure un abri partiel. Elle possède une CA de 15, 4 points de vie et l’immunité aux dégâts de poison et psychiques. Si la sentinelle est débordée, elle sonne du cor et se replie vers le dortoir.
 
@@ -391,17 +399,17 @@ Une barricade constitue un terrain difficile et inflige 1d6 dégâts perforants 
 
 Un **cube gélatineux** parcourt les galeries dans le sens inverse des aiguilles d’une montre. Il accomplit un tour en une minute environ et s’écarte parfois vers le passage des gobelins. Les barricades le maintiennent hors des pièces habitées. Une troupe attentive peut l’attirer vers l’entrée et refermer la porte derrière lui.
 
-Le cube n’est pas dressé au point de reconnaître des alliés. Il menace toute créature qu’il peut engloutir, y compris les hobgobelins imprudents.
+Une botte disparaît lentement dans le cube. Une heure plus tôt, elle appartenait encore à la sentinelle. Toute créature sur son trajet risque d’être engloutie, même un hobgobelin.
 
 ### Le réfectoire protégé (F3)
 
-Les barricades tiennent le cube à l’écart des tables. Des couverts trop nombreux pour quatre soldats rendent la faiblesse du groupe perceptible. Les occupants ne tiennent pas de réunion secrète avec le culte ; leurs préoccupations sont la nourriture, leurs armes et la sécurité du poste.
+Les barricades protègent le réfectoire. Trente écuelles s’alignent sur les tables. Quatre portent des traces de graisse. Sur les autres, la poussière a gardé l’empreinte des doigts qui les ont mises en place.
 
 ### Le dernier coffre (F4)
 
-Un hobgobelin défend un coffre près de douze couchettes, dont quatre seulement ont servi récemment. Si le cor a retenti, les deux archers le rejoignent. Il refuse de livrer les derniers biens de sa compagnie et combat les intrus qui tentent de les prendre.
+Un hobgobelin défend un coffre près de douze couchettes, dont quatre seulement ont servi récemment. Si le cor a retenti, la sentinelle se replie ici et les deux archers la rejoignent. Il refuse de livrer les derniers biens de sa compagnie et combat les intrus qui tentent de les prendre.
 
-Le coffre contient des fourrures valant 75 po, 20 po et un objet magique. Un accord conclu avec la sentinelle peut éviter d’arriver ici comme des assaillants ; il ne transforme pas le gardien en hôte généreux.
+Le coffre contient des fourrures valant 75 po, 20 po et un objet magique. Si la sentinelle a conclu une trêve, elle peut présenter les arrivants. Le gardien les écoute, une main sur le couvercle.
 
 ### La salle d’exercice (F5)
 
@@ -411,23 +419,23 @@ Deux hobgobelins tirent sur des cibles de paille. S’ils n’ont pas été aver
 
 ## Les galeries de l’ours-hibou
 
-La moitié naturelle de cette caverne abrite un **ours-hibou** territorial. Au-delà d’un ressaut, des chambres anciennes servent aux cultistes. Les deux occupants ne cohabitent pas volontairement : les humains profitent d’un accès que la bête ne peut pas emprunter.
+Un ours-hibou chasse dans les galeries naturelles. Au-delà d’une paroi que la bête ne peut gravir, les adeptes du sanctuaire regagnent leur dortoir par un escalier. Ce soir, une nouvelle recrue leur demande pour la troisième fois quand elle pourra revoir son frère.
 
 ### Les os de l’entrée (G1)
 
-Des os rongés se mêlent aux restes d’animaux, de monstres et de voyageurs. Les traces de bec permettent de comprendre que le responsable n’est pas une bande de pillards.
+Parmi les os de bêtes et de voyageurs, un fémur grand comme un homme porte deux entailles profondes laissées par un bec.
 
 ### Le bassin trouble (G2)
 
-Deux **vases grises** se cachent dans un bassin profond d’une soixantaine de centimètres, qui constitue un terrain difficile. Elles attaquent à moins de 1,50 mètre. L’eau contient une coupe sertie de pierres valant 100 po et un objet magique. Ce qui brille n’est pas un indice nécessaire au culte : les personnages peuvent refuser ce risque.
+Deux **vases grises** se dissimulent dans 60 centimètres d’eau trouble (terrain difficile). Elles attaquent à 1,50 mètre. Une coupe sertie de pierres (100 po) et un objet magique reposent au fond.
 
 ### L’étroiture (G3)
 
-Une fissure ne laisse passer que les créatures de taille M ou inférieure. Un explorateur y est mort contre une stalagmite. L’ours-hibou ne peut pas entrer ; il finit par abandonner une proie qui s’y réfugie. L’étroiture est un refuge utile, non une nouvelle route vers une région absente du plan.
+Une fissure abrite le corps d’un explorateur contre une stalagmite. Les créatures de taille M ou inférieure y passent. L’ours-hibou s’acharne un moment à l’entrée, puis renonce.
 
 ### Les reliefs de la tanière (G4)
 
-Les restes de repas, les carcasses et de grosses pelotes de poils annoncent la proximité de la bête. Les personnages disposent ainsi d’un avertissement avant de déboucher dans son espace. Ils peuvent choisir un leurre ou une diversion ; rien ne garantit que quelques rations suffisent à l’apprivoiser.
+Des plumes collées aux carcasses frémissent à chaque souffle de la bête. Faire rouler une carcasse à l’écart du passage peut l’occuper le temps de gagner la paroi.
 
 ### La tanière et le ressaut (G5)
 
@@ -439,37 +447,37 @@ L’ours-hibou tourne entre des nids de feuilles et de branches. Hostile, il att
 
 ### Les logements des fidèles (G6)
 
-Quatre **cultistes** se reposent sur des lits, sous des tentures montrant des créatures et des cérémonies sinistres. Ils portent les robes sombres et les broches du crâne fendu. Leur conversation suffit à comprendre qu’ils ne sont pas de simples voyageurs.
+Quatre **cultistes** en robe sombre portent une broche au crâne fendu. L’une serre un registre au ruban bleu. **Nela** a rejoint le culte pour revoir Tovan. « Ils m’ont promis que je pourrais lui poser une question. » Montrer le sifflet ou lui raconter le sort de Zurf la décide à partir. Elle peut aussi rester de son gré.
 
-Ils sont hostiles aux étrangers, mais un test de Charisme (Tromperie ou Persuasion) DD 13 peut éviter le combat ; une tenue du culte donne l’Avantage. Un faux novice peut obtenir une invitation à rencontrer Narthus dans le sanctuaire, à condition de ne pas prétendre déjà le connaître. Les cultistes savent comment contourner l’ours-hibou et où mène l’escalier du fond. Leurs coffres de lit contiennent chacun 5 po et des effets personnels.
+Un test de Charisme (Tromperie ou Persuasion) DD 13 apaise les autres, hostiles. La tenue du culte donne l’Avantage. Ils invitent de faux novices à descendre vers Narthus en K5. Chaque coffre de lit contient 5 po. Même en cas de combat, Nela cherche à protéger son livre et à fuir. Dans la couverture, une consigne interdit de plonger la cloche dans une source consacrée sous peine de la détruire.
 
 ### La crypte de l’ancien prêtre (G7)
 
-Un **nécrophage buveur de vie (Wight Lifedrinker)** repose dans un sarcophage. Cet ancien chef du culte s’est relevé après sa mort ; ouvrir sa sépulture le réveille et déclenche son attaque. Un objet magique a été enfermé avec lui.
+Un **nécrophage buveur de vie** repose dans un sarcophage. Cet ancien chef du culte s’est relevé après sa mort. Ouvrir sa sépulture le réveille et déclenche son attaque. Un objet magique a été enfermé avec lui.
 
 ## Les gobelours préparent leur raid
 
-Trois **guerriers gobelours** ont soumis des gobelins et s’imaginent déjà piller le hameau de Yelena. Leur chef promet la richesse, mais ses lieutenants se disputent l’approche. Cette querelle offre aux personnages des informations et une occasion de diviser les assaillants.
+Trois **guerriers gobelours** et leurs subalternes gobelins préparent le vol des semences. À partir du 12 au soir, vérifier les départs et les retours indiqués dans « Le raid de Pont-des-Aulnes ».
 
 ### Le tunnel masqué (H1)
 
-L’entrée est dissimulée par des buissons. Deux grosses voix discutent à l’intérieur. Un personnage qui s’arrête pour écouter n’apprend pas encore le plan entier, mais sait que des habitants sont éveillés avant de se montrer.
+Des buissons masquent le tunnel. Si les lieutenants sont présents, on entend « Toi, tu lui expliques pourquoi il aura pas son or. Moi, j’ouvre l’enclos. »
 
 ### La table de guerre (H2)
 
-Deux gobelours se penchent sur un plan grossier du hameau. L’un veut se glisser dans les enclos et ouvrir les portes ; l’autre veut une attaque de face avec Oggdug. Des marques entourent le grenier et les logements des gardes. Ce dessin permet d’avertir Yelena de cibles concrètes.
+Deux lieutenants étudient un plan grossier du hameau. L’un veut ouvrir les enclos pour attirer les gardes. L’autre veut lancer Oggdug contre la porte du grenier. Le tracé part de la barrière haute. Un charbon marque le logement des gardes. Le chef de H5 tranche selon la réponse d’Oggdug.
 
-Les deux combattants sont hostiles et répondent à une intrusion découverte par la violence. Ils ne connaissent ni le pouvoir exact de la cloche ni un projet de conquête de Thay. Si l’un s’échappe, il cherche ses compagnons dans ce repaire.
+Les lieutenants attaquent les intrus découverts. Si Oggdug se présente aux côtés des aventuriers, le partisan de l’assaut, s’il est là, file prévenir le chef. Son rival propose le plan en échange de sa liberté. Un fuyard avertit les occupants de H5.
 
 ### L’escalier au rondin (H3)
 
 Deux **guerriers gobelins** gardent un escalier. Un rondin de 3 mètres de long est retenu au sommet. À la détection d’un intrus au sud, lancez l’initiative. À leur tour, les gobelins tentent de gagner le sommet. Une créature à 1,50 mètre ou moins du rondin immobile peut le pousser dans l’escalier au prix d’une action. Toutes les créatures sur sa trajectoire effectuent un jet de sauvegarde de Dextérité DD 13. Un échec inflige 2d6 dégâts contondants et renverse la créature ; une réussite réduit les dégâts de moitié sans la renverser.
 
-Le dispositif est visible avant son déclenchement. Les personnages peuvent arrêter les gardes, éviter l’axe ou employer leurs propres moyens pour immobiliser le bois.
+Les gardes doivent quitter le bas de l’escalier pour atteindre le rondin. Le groupe peut les intercepter. En leur absence, le rondin reste en place.
 
 ### La salle des trophées (H4)
 
-Des têtes de bêtes et de victimes sont exposées sur les murs. Plusieurs supports sont encore vides. Les restes confirment la brutalité des pillards ; le MJ adapte la précision de leur description aux limites de la table. Une bourse de 10 po est dissimulée dans les crânes.
+Entre deux trophées pend un sifflet de cuivre marqué de trois entailles. Sous lui, Rada reconnaîtrait le manteau rapiécé de Tovan. Les restes du conducteur sont ici. Une bourse de 10 po est cachée parmi les crânes.
 
 ### Le chef et ses deux souffre-douleur (H5)
 
@@ -481,11 +489,11 @@ La porte se découvre également par un test de Sagesse (Perception) DD 15 lors 
 
 ### La chambre du chef (H6)
 
-Une autre couche de fourrures cache 25 po et un objet magique. Les possessions du chef montrent qu’il compte surtout s’enrichir. Si les personnages se retirent en emportant le plan du raid, ils ont déjà de quoi protéger le hameau, même si des pillards restent en vie.
+Sous les fourrures, un objet magique et la bourse de 25 po destinée à l’ogre, si elle est encore là. Une ficelle mesure la largeur de la porte du grenier.
 
 ## Le minotaure du labyrinthe
 
-Un **minotaure de Baphomet** occupe ces galeries. Il chasse tout ce qui y entre, sans distinguer pillards et aventuriers. Son culte du seigneur démon explique sa cruauté ; il n’est pas un animal de garde docile d’Ivlis. Les autres habitants évitent son domaine.
+Un **minotaure de Baphomet** chasse dans ces galeries. Les pillards ont pris l’habitude de marcher pieds nus lorsqu’ils s’approchent du mur mitoyen. Les coups du monstre font tomber la poussière jusque dans le repaire des gobelours.
 
 ### L’entrée piétinée (I1)
 
@@ -497,7 +505,7 @@ Trois **striges** pendent au plafond parmi les dépouilles desséchées de petit
 
 ### Les scarabées lumineux (I3)
 
-Deux **scarabées de feu géants** cherchent des larves au pied de vieux murs. Ils sont indifférents et se défendent si on les attaque. Un test de Sagesse (Dressage) DD 12 permet de gagner la confiance de l’un d’eux ; agiter une lumière donne l’Avantage. Un scarabée favorable suit le personnage dans ces galeries et éclaire les lieux. Sa lumière lui donne l’Avantage pour remarquer les portes secrètes, comme dans l’aventure d’origine. Il ne quitte pas ce domaine.
+Deux **scarabées de feu géants** cherchent des larves. Ils se défendent si on les attaque. Un test de Sagesse (Dressage) DD 12 permet d’en apprivoiser un pour la traversée. Agiter une lumière donne l’Avantage. Le scarabée suit son nouvel ami jusqu’à la sortie. À sa lueur, le personnage a l’Avantage aux tests pour repérer les portes secrètes.
 
 La porte vers le repaire des gobelours et celle qui donne sur la cache du labyrinthe se découvrent par une recherche et un test de Sagesse (Perception) DD 15, si aucune autre approche ne les a déjà révélées.
 
@@ -507,7 +515,7 @@ La porte vers le repaire des gobelours et celle qui donne sur la cache du labyri
 <img src="illustrations/incrustees/minotaure.webp" alt="Le minotaure entre les piliers" width="1600" height="800" style="width:100%;height:auto;">
 }}
 
-Le minotaure rôde entre des piliers épais. Les marques de cornes et les traces de sabots permettent de suivre ses déplacements. Il attaque à vue et ne répond pas aux supplications. Une diversion, une fuite ou un contournement peuvent néanmoins réussir ; la victoire n’exige pas forcément de le tuer.
+Une corne racle la brique, s’arrête, reprend deux piliers plus loin. Le minotaure attaque à vue. Il suit les bruits de course. Des traces de sabots et des éclats de terre fraîche indiquent le dernier tournant qu’il a pris.
 
 ### La cache des bandits (I5)
 
@@ -523,9 +531,9 @@ Des armes rouillées et des débris d’armure sont empilés au-dessus d’une d
 
 ### Le tas de débris (J2)
 
-Les gnolls ont rassemblé des chandeliers cassés, des vêtements pourris et des instruments cérémoniels pour les examiner plus tard. La pièce peut offrir une cache ou des objets à lancer pour détourner l’attention, mais ne contient pas d’ennemi ajouté par défaut.
+Des chandeliers cassés, des vêtements pourris et des instruments de cérémonie s’entassent au bord du passage. Une créature accroupie peut s’y dissimuler. Un chandelier lancé sur les dalles attire les fouilleurs de J3.
 
-### La chapelle vide (J3)
+### La chapelle dépouillée (J3)
 
 Deux gnolls examinent les murs. Ils attaquent les intrus et attirent les deux autres. Si les personnages ne laissent qu’un survivant, celui-ci peut se rendre. Un test de Charisme (Intimidation) DD 13 lui fait révéler ce qu’il cherchait : « un trésor dans la bouche du rieur ». S’il prend la fuite sans parler, les lieux permettent toujours de découvrir l’illusion.
 
@@ -537,39 +545,45 @@ Une mosaïque noire et rouge montre un diable au-dessus d’une estrade. Deux gn
 
 Quatre sarcophages entourent un coffre. Chacun contient un **zombie**, ancien explorateur animé par le magicien qui protégeait ce trésor. Toucher le coffre ou un sarcophage réveille les gardiens. Les restes d’un voleur portent 15 po et une pierre valant 100 po ; le coffre contient un objet magique.
 
-Les fresques démoniaques et les morts-vivants témoignent de la longue histoire du lieu.
+| Zone | Action | Test | DD |
+|:--|:--|:--|--:|
+| J1 | Repérer l’alarme | Sagesse (Perception) | 13 |
+| J1 | Démonter l’alarme | Dextérité (Escamotage) | 13 |
+| J1 | Se glisser entre les portes | Dextérité (Acrobaties) | 13 |
+| J3 | Faire parler le dernier gnoll | Charisme (Intimidation) | 13 |
+| J4 | Reconnaître l’illusion à distance | Intelligence (Investigation) | 15 |
 
 # Le sanctuaire du culte
 
-Le culte occupe les chambres les plus profondes. Les fidèles entrent par la grande galerie ou par les logements situés au-delà de la tanière de l’ours-hibou. Ils y amènent leurs recrues et les dépouilles dont Narthus a besoin. Leur sécurité repose sur la peur, les déguisements qu’ils reconnaissent et des gardiens morts-vivants, non sur une défense magique universelle.
+Les fidèles gagnent le sanctuaire par le vestibule ou l’escalier de G6. Narthus prépare la démonstration qui doit convaincre les recrues de renoncer à leur vie mortelle. Ivlis reçoit les visiteurs en privé. Elle a besoin d’un témoin assez bien placé pour porter sa demande de protection à Thaymount.
 
 {{descriptive
-Des flammes rouges éclairent les murs. Sous la pierre taillée courent des veines noires, épaisses comme des racines. Une odeur de chair pourrie descend d’un couloir ; plus loin, une voix récite une litanie sur un rythme lent.
+Une voix récite des noms. Chaque fois, elle marque une pause, comme si elle attendait une réponse. Une odeur de chair gâtée flotte dans le couloir. Plus loin, la lumière rouge des appliques tremble sur la pierre.
 }}
 
 ## Approcher le cœur du culte
 
-Les personnages peuvent entrer en force, se faire passer pour des recrues, suivre un cultiste ou employer les passages connus d’un habitant. Une broche et une robe peuvent tromper certains gardiens. Narthus connaît toutefois les membres du culte : un déguisement ne dispense pas de répondre à ses questions.
+Une robe sombre et la broche au crâne fendu permettent de passer devant les morts de K2 et K4. Les recrues en attente trouvent des tenues en K6. Un cultiste de G6 peut présenter les visiteurs à Narthus. En venant par l’escalier, ils le trouvent directement à l’autel.
 
-Oggdug peut prévenir de la présence de son frère dans le couloir. Le volume de la nothic indique le danger de la cloche et son moyen de destruction. Les conversations des cultistes montrent où se tient leur maître de cérémonie. Ces découvertes facilitent l’approche, mais les personnages peuvent aussi comprendre la situation en atteignant le sanctuaire directement.
+**Nela.** Si elle accompagne le groupe, elle demande à entendre le nom de Tovan. Narthus doit admettre qu’il n’a jamais reçu son corps. Nela arrache sa broche et demande à rentrer. Si elle reste en G6, elle peut apprendre la vérité par les personnages à leur retour.
 
 ### Le vestibule sombre (K1)
 
-La première chambre est laissée dans la pénombre. Le chant de Narthus et l’odeur de Zurf fournissent deux avertissements différents. Les personnages peuvent s’arrêter pour observer sans déclencher automatiquement tout le sanctuaire.
+Dans la pénombre, un trait de craie indique jusqu’où les recrues doivent avancer. Au-delà, deux empreintes massives s’enfoncent dans la poussière du couloir.
 
 ### Zurf le gardien (K2)
 
-Un **zombie ogre** se tient dans le couloir. Il s’agit de Zurf, reconnaissable par Oggdug ou par une description donnée par son frère. Il laisse passer ceux qui portent les vêtements du culte et attaque les autres.
+Un **zombie ogre** garde le passage. Deux dents en bas, une seule en haut. C’est Zurf, le frère d’Oggdug. Il attaque quiconque avance sans la tenue complète. Un bruit assez fort derrière lui peut le détourner de son poste.
 
-Les personnages peuvent tromper le gardien, le contourner ou le détruire. Si Oggdug les a accompagnés jusque-là, il reconnaît Zurf, mais n’ose pas s’en approcher.
+Si les aventuriers reviennent parler de Zurf à Oggdug, l’ogre les laisse finir. « Il a pu se coucher ? » S’ils lui annoncent que son frère repose enfin, il leur offre le fromage qu’il gardait sous ses peaux.
 
 ### La chapelle des novices (K3)
 
-Quatre piliers soutiennent une voûte au-dessus d’une salle vide. Des marques au sol indiquent les places où les fidèles s’agenouillent. Cette pièce donne de l’espace pour une discussion, une diversion ou une retraite.
+Quatre piliers encadrent des marques de genoux dans la poussière. Sur le dernier, un novice a copié la leçon du jour. « Le fer appelle les bêtes tant que les trois crochets le portent. Gardez-le des eaux consacrées. Qu’elles le couvrent tout entier et il se brisera. » Un épi dessiné dans la marge rappelle la source du sentier.
 
 ### Les morts dans l’attente (K4)
 
-Quatre **zombies** errent dans une pièce nue. Ils attaquent les vivants qui ne portent pas la tenue du culte. Lorsque la cloche sonne, ils rejoignent l’autel s’ils peuvent encore s’y rendre. Une porte bloquée ou une diversion réellement mise en place peut les retarder ; leurs renforts ne traversent pas la pierre.
+Quatre **zombies** attaquent les vivants qui ne portent pas la tenue. À la sonnerie, ils gagnent K5 par la porte du couloir. Les faire se déplacer depuis leur position réelle. Une porte bloquée les retient.
 
 ### L’autel et la cloche (K5)
 
@@ -577,19 +591,19 @@ Quatre **zombies** errent dans une pièce nue. Ils attaquent les vivants qui ne 
 <img src="illustrations/incrustees/sanctuaire.webp" alt="Narthus et la cloche du sanctuaire" width="1600" height="800" style="width:100%;height:auto;">
 }}
 
-Trois autels font face à une estrade garnie de cinq sièges. Des tentures violettes pendent aux murs. Au centre de la salle, une cloche de fer noir est suspendue à un support. Narthus projette du sang sur des amas d’ossements en récitant ses litanies.
+Trois autels font face à une estrade. Un anneau de fer noir sur trois crochets porte une lourde cloche. Narthus asperge de sang quatre amas d’os. « Écoutez bien. Même ceux dont j’ai perdu le nom m’obéissent encore. »
 
-Narthus est hostile aux personnages, même s’ils portent une tenue volée. Il peut les prendre pour des candidats venus se soumettre, mais les questionne avant de les laisser approcher. S’il est interrompu ou démasque une menace, il appelle les intrus des blasphémateurs et tente de sonner la cloche.
+**Interrompre le rite.** Narthus connaît les initiés. Il demande aux nouveaux venus qui les présente et quel mort ils veulent revoir. Il croit pouvoir les convertir en leur montrant les os se lever. Si on le menace ou si on interrompt sa litanie, lancer l’initiative. À son tour, il tente de sonner la cloche.
 
-**La sonnerie.** Une créature à 1,50 mètre ou moins peut sonner la cloche au prix d’une action Bonus. Les quatre amas d’os de cette salle se relèvent alors en **squelettes** hostiles ; les zombies de la pièce voisine accourent. Les morts-vivants suivent les ordres de Narthus. Les quatre amas ne fournissent pas une réserve infinie de nouveaux squelettes à chaque sonnerie.
+**La sonnerie.** Toute créature à 1,50 mètre ou moins peut sonner par une action Bonus. Les quatre amas se relèvent en **squelettes** hostiles. Les zombies de K4 accourent. Les morts obéissent à Narthus. En son absence, ils attaquent les vivants les plus proches. Chaque amas ne sert qu’une fois. Au premier coup, Ivlis quitte K7 pour écouter à la porte de K6. Si elle entend combattre, elle retourne en K7 préparer sa fuite.
 
-Les personnages peuvent empêcher le geste, éloigner le battant avec leurs moyens, isoler les renforts ou viser l’officiant. Narthus n’obtient pas une action gratuite entre deux tours parce que le récit veut qu’il termine sa cérémonie. Son profil particulier doit être disponible au MJ avant le combat.
+**Le secret de Narthus.** Montrer l’offre d’Ivlis ou la lui faire confirmer lui fait suspendre le combat pour exiger des comptes. Il ordonne aux morts de tenir leur position. Il défend toujours la relique.
 
-**Retirer la relique.** La cloche est presque indestructible. La détacher et l’emporter met la relique hors de portée de Narthus, mais ne la détruit pas. Prévoir les moyens de décrocher et de transporter cette pièce de fer. Immergée dans la source consacrée décrite plus loin, elle perd définitivement sa puissance.
+**Déposer la cloche.** Deux personnes peuvent la soulever ensemble et dégager les crochets. Le fer cesse de bourdonner. Les rats qui se pressaient tous vers l’estrade se dispersent. Voir « La source des Aulnes » pour le transport.
 
 ### La salle des visiteurs (K6)
 
-Des sièges confortables entourent une table basse. Ivlis y reçoit ceux qu’elle espère convertir. Les personnages peuvent l’utiliser pour demander une audience ou y découvrir des vêtements réservés aux nouveaux membres.
+Des robes et des broches sont pliées sous une table basse. À une demande d’audience, Ivlis fait asseoir les visiteurs ici. Si on la cherche directement, elle est en K7.
 
 ### Ivlis devant son trophée (K7)
 
@@ -597,21 +611,21 @@ Des sièges confortables entourent une table basse. Ivlis y reçoit ceux qu’el
 <img src="illustrations/incrustees/ivlis.webp" alt="Ivlis" width="768" height="1152" style="width:100%;height:auto;">
 }}
 
-Dans une chambre richement meublée, Ivlis s’agenouille devant une tête de démon fixée au mur. Elle s’adresse à son trophée lorsqu’elle se croit seule. La tête ne répond pas par un pouvoir nouveau.
+Ivlis murmure devant une tête de démon fixée au mur. « Encore un peu de patience. Bientôt ils me rouvriront les portes. » Elle se tait à la vue des visiteurs.
 
-Ivlis tente d’abord de séduire les personnages par des promesses de puissance, de richesses et d’immortalité. Elle leur demande de se soumettre au culte et d’accepter de devenir des morts-vivants. À un Mage Rouge, elle présente son culte comme une voie qu’aucun zulkir ne lui a offerte. À un guerrier, elle promet de ne plus craindre la mort. Elle n’a aucune raison de raconter tout son passé avant qu’on puisse l’interrompre.
+**Son marché.** Elle offre richesses, puissance et l’immortalité des morts-vivants à qui se soumet au culte. À un Mage Rouge, elle demande qui recevra le mérite de cette expédition.
 
-« Vos maîtres vous féliciteront tant que vous leur serez utiles. Ici, vous pourriez cesser de demander leur permission. »
+« Combien de fois faudra-t-il encore sauver leur grain avant qu’ils vous laissent décider qui le mange ? »
 
-Ces paroles ouvrent une décision, pas une soumission automatique. Si les personnages refusent ou attaquent, Ivlis combat. Lorsque ses points de vie tombent à 15 ou moins, elle tente de fuir par la porte secrète pour reconstituer son culte ailleurs. Si elle s’échappe, elle emporte ce qu’elle peut réellement atteindre ; elle ne récupère pas la cloche à distance.
+Si on accepte ou feint d’accepter, elle conduit les recrues en K6 et leur demande de porter son offre à un protecteur. Elle veut retrouver sa chapelle et ses fidèles sous sa propre autorité. En cas de refus ou d’attaque, elle combat. À 15 PV ou moins, elle tente de fuir par K8 pour refonder son culte ailleurs.
 
-La tête de démon pivote et révèle 100 po, un grenat de 100 po et deux objets magiques. Parmi les effets d’Ivlis se trouve aussi un brouillon non envoyé, raturé et sans adresse de remise. Il n’est pas nécessaire de découvrir la cache du trophée pour le trouver si les personnages examinent ses effets.
+Derrière le trophée pivotant se trouvent 100 po, un grenat de 100 po et deux objets magiques. Sur sa table, un brouillon raturé attend un destinataire.
 
 {{descriptive
-« À qui peut porter une offre au seigneur Szass Tam, zulkir de nécromancie. Je possède une cloche qui relève les os sans attendre le talent d’un mage. Je demande protection et audience en échange de sa remise. Je peux en montrer l’effet. »
+« Au seigneur Szass Tam, zulkir de nécromancie. Accordez-moi de rouvrir ma chapelle sous votre sceau. En retour, je vous livrerai le fer qui lève les morts. Je peux en faire la démonstration. »
 }}
 
-Le papier n’a ni réponse jointe, ni marque de réception, ni nom d’intermédiaire identifiable. Ivlis cherche un protecteur ; elle n’a pas établi de contact. Si elle est interrogée, elle admet vouloir obtenir une audience, mais peut exagérer son importance pour négocier sa vie. La cloche conserve ses seuls pouvoirs décrits en K5. Elle n’est ni un prototype du Malefice Mortum ni une création de Szass Tam.
+Ivlis cherche encore un intermédiaire. Elle n’a envoyé aucune lettre. Si on lui demande ce que Narthus pense du marché, elle ferme la porte avant de répondre.
 
 ### Le faux trésor et la fuite (K8)
 
@@ -625,68 +639,68 @@ Un coffre de fer noir s’ouvre lorsque quelqu’un approche à 1,50 mètre et r
 <img src="illustrations/incrustees/source-aulnes.webp" alt="La source des Aulnes" width="1600" height="800" style="width:100%;height:auto;">
 }}
 
-Le petit bassin se trouve en contrebas de la piste, hors des cavernes. Des pierres lisses entourent une eau claire sous les racines de vieux arbres. Des paysans y ont laissé des épis et de simples figurines de terre en offrande à Chauntéa.
+Le bassin est à une heure du ravin, sur le chemin du pont. Des épis flottent sous les racines. Un fil de lin tendu d’une branche à l’autre porte les liens lavés ici au nom des morts.
 
-Le livre du laboratoire indique comment utiliser cette eau. Yelena peut également reconnaître la description du lieu si les personnages reviennent demander de l’aide. Il n’est pas nécessaire de réussir un second test après avoir trouvé la bonne information.
+**Emporter.** La cloche pèse 40 kg. Une perche passée dans son anneau permet à deux porteurs de garder l’allure normale. Immobiliser le battant évite de la faire tinter. L’appel des bêtes dépend du support de K5. Détachée, la cloche conserve sa puissance sur les os préparés en K5. La rapporter au hameau n’y attire aucune horde. Remise sur ses crochets, elle recommence à appeler.
 
-Immerger complètement la cloche dans cette eau la détruit et met fin à sa magie. La présence des monstres ne s’efface pas avec l’objet : certains quittent le ravin à terme, d’autres ont trouvé un repaire qu’ils veulent conserver. Les pillards encore organisés peuvent toujours être dangereux.
+**Détruire.** Le traité de C3, les notes de G6 et la leçon de K3 indiquent le pouvoir d’une source consacrée. Yelena connaît la consécration du bassin. Si on lui décrit le rite et le pouvoir de la cloche, elle propose d’y retourner pour appliquer l’ancien usage. Une immersion complète fend le fer de haut en bas. La magie s’éteint. Les morts déjà debout continuent d’agir.
 
-Si les personnages préfèrent remettre la relique à Yelena, elle l’examine sans annoncer qu’elle est inoffensive. Elle peut expliquer les risques et proposer de les accompagner à la source. Elle ne la confisque pas secrètement pour lancer une nouvelle conspiration sans décision du MJ.
+**Confier.** Si le groupe hésite, Yelena propose de garder la relique sous clé dans sa demeure jusqu’à ce qu’on décide de son sort. Elle donne un reçu au déposant et ne restitue l’objet que sur présentation du reçu. Son aide et son paiement restent acquis même si le groupe choisit de conserver la pièce.
 
-## Revenir chez Yelena
+## Revenir au pont
 
-Le retour permet de donner un sens aux choix du groupe. Vinx peut témoigner, les possessions d’un disparu peuvent être rendues et le plan du raid peut aider à défendre les maisons.
+Demander qui passe le premier, qui porte la charge et qui parle à Rada. Si l’assaut a commencé, jouer d’abord la défense du hameau.
 
-**Vinx sauvée, menace encore présente.** Yelena paie la mission et demande ce que les personnages ont découvert. Elle peut organiser des guetteurs et prévenir les autorités de Fort Gar. Elle ne les traite pas de lâches parce qu’ils n’ont pas nettoyé chaque caverne.
+**Vinx.** Yelena accepte son retour, son billet ou un message dont elle peut reconnaître l’auteur. Elle verse les 300 po convenues. Une mort prouvée vaut 150 po. Sans nouvelles certaines, elle maintient l’offre et demande où envoyer les recherches.
 
-**Gobelours arrêtés ou désunis.** Le hameau évite une attaque. Les survivants cherchent une autre proie ou un accord ; ils ne se reforment pas automatiquement dès le départ du groupe.
+**Tovan.** Rada reconnaît les trois encoches. Elle prend le sifflet, mais ne souffle pas dedans. « Les bêtes viendraient. » Si les personnages ont seulement retrouvé son manteau, elle demande à voir l’endroit.
 
-**Culte vaincu, cloche emportée.** Le groupe possède un objet dangereux et une décision à prendre. Si Ivlis a fui, son retour demeure une possibilité, pas une conséquence obligatoire.
+**Nela.** Si elle rentre, elle reprend les comptes au pont. Si elle croit encore à la promesse du culte, elle laisse un message. « Dis à maman que je reste jusqu’à ce que j’aie parlé à Tovan. » Si elle est morte, son registre permet à Rada de reconnaître sa dernière tournée.
 
-**Cloche détruite.** Le culte perd sa relique et sa capacité à attirer de nouvelles menaces par ce moyen. Le ravin reste un lieu à surveiller, mais les habitants du hameau retrouvent une marge de sécurité.
+**Les pillards.** Si le grenier est sauvé grâce aux aventuriers, Yelena signe leur recommandation même si Vinx manque encore. Les familles sèment le lendemain. Sinon, le pont voit repartir les premières familles en quête de travail.
 
-**Accord ou retrait.** Les personnages peuvent sauver des gens sans vaincre tous les adversaires. Yelena évalue ce qui a été accompli et ce qu’elle doit encore faire ; les conséquences découlent de faits précis, pas d’un verdict moral sur les joueurs.
+**Le ravin.** L’appel interrompu, les bêtes de passage se dispersent peu à peu. Celles qui ont un gîte le défendent encore. Si Ivlis s’échappe, noter avec qui, quels biens elle emporte et ce qu’elle a vu de la remise de la relique.
 
-## Une ombre venue de Thaymount
+## Une seule relique
 
-Le brouillon d’Ivlis peut être ignoré sans rendre la conclusion incomplète. Si le groupe le remet à Yelena, elle lit le nom de Szass Tam sans surprise, puis cherche une réponse ou une adresse. N’en trouvant aucune, elle distingue l’intention d’Ivlis d’une implication du zulkir.
+**Entretiens privés.** Demander séparément à chaque agent ce qu’il fait pour honorer son ordre. À l’ancien pesage, le contact d’Azkar peut organiser le transport. Au fort, le correspondant du goliath peut envoyer un chariot. Si le groupe met la charge sous scellés pour l’expédier, fixer avec lui le porteur, la destination et le moment du départ. Jusqu’à la remise, suivre le trajet de l’objet et les témoins.
 
-« Il a beaucoup de gens qui cherchent à attirer son attention. Cela ne veut pas dire qu’il les écoute. Mais regardez ce qu’elle voulait lui offrir : pas de l’or, des morts prêts à servir. »
+**Deux rapports.** Le premier contact qui prend livraison en accuse réception à son mandataire. Les Plumes peuvent créditer les deux agents d’une récupération commune d’après leurs récits, sans les nommer l’un à l’autre. Si un autre détient le fer, le second contact demande où il se trouve. Si la cloche est brisée, chacun peut produire un éclat et expliquer sa décision. L’ordre demeure inaccompli. Noter la réponse de chaque agent pour la suite.
 
-Si des personnes ont été secourues, Yelena les fait accueillir avant de poursuivre : « Ceux-là rentreront chez eux. C’est pour cela que je vous ai engagés. » Sans brouillon, jouer seulement cet accueil ; ne pas lui faire deviner une offre qu’elle n’a jamais lue. Les aventuriers peuvent conserver le papier ou en confier une copie, selon leur choix. Yelena ne promet ni audience auprès d’un zulkir ni enquête de tout le Conseil.
+**Le brouillon.** Si on le lui remet, Yelena retourne le papier, passe le pouce sur le pli et demande « Vous avez trouvé la réponse ? » Laisser parler les joueurs. Elle attend ensuite le dernier chariot avec Rada.
 
-**Rappel en 1501.** Lorsque Szass Tam réclamera de nouveau la régence, rappeler sa puissance survivante uniquement si le groupe en a parlé avec Yelena. Lors de l’attaque du bazar d’Eltabbar, si les personnages ont vu la cloche animer des os, décrire le contraste : cette fois, les morts sont traversés d’énergie verte. Le souvenir donne une comparaison, pas la connaissance automatique du rituel. Demander aux joueurs ce que leurs personnages rapprochent de leur ancienne mission.
+**En 1491 et 1501.** Conserver une phrase réellement entendue au pont. Lors de la traversée d’Alaor, Orso a son propre souvenir de la régence. À Eltabbar, quand Szass Tam réclame de nouveau le pouvoir, rappeler sa légion si Yelena en a parlé. Au bazar, les yeux des squelettes brillent en vert. Si quelqu’un a vu les os se lever en K5, demander quelle différence il remarque. La cloche et le Malefice Mortum ont des origines distinctes.
 
-# Annexes du maître du jeu
+# Aides de jeu
 
-## Rythme et périmètre
+## Rythme de la partie
 
-Le livre décrit le ravin entier pour que les personnages puissent choisir leur chemin. Il ne demande pas d’explorer les soixante-quatre lieux ni de vaincre tous leurs habitants. Pour viser deux ou trois séances, recentrer les informations de départ sur Vinx et les attaques, puis laisser les indices déjà présents conduire vers les responsables que le groupe décide d’affronter. Ne pas ajouter des combats aléatoires pour remplir le trajet.
+Pour deux ou trois séances, terminer la première sur une décision du groupe. Vinx a-t-elle le temps d’avertir le pont ? À qui se fier pour payer l’ogre ? Reprendre ensuite à l’heure exacte du départ de chaque messager.
 
-Une première séance peut couvrir la commande, l’approche et la recherche de Vinx. Une deuxième peut traiter les alliances, la découverte du culte et une première approche du sanctuaire. La conclusion peut survenir dans cette séance ou dans une troisième. Ces repères dépendent de la durée réelle des séances, non renseignée, et ne sont pas un ordre de scènes obligatoire. L’exploration exhaustive du ravin est un autre format, plus long.
+Une expédition directement au sanctuaire peut laisser les gobelours libres d’agir. Inversement, des personnages qui rentrent après le sauvetage pourront revenir chercher l’artefact. Demander ce qu’ils laissent sur place et ce que font leurs alliés pendant leur absence.
 
-Le niveau 3 est un choix proposé pour ce prélude. Aucun gain automatique de niveau ne dépend du nombre de repaires visités. Conserver les caractéristiques et les types des monstres ; contrôler séparément la difficulté selon le nombre de personnages et leurs ressources. Un combat qui réunit plusieurs repaires n’est pas réputé équilibré.
+Le niveau reste fixé à 3. Les niveaux imprimés sur les plans sont ceux de l’aventure d’origine. Vérifier les rencontres cumulées selon le nombre de personnages, leurs ressources et les alliés déjà gagnés.
 
-## Récompenses magiques
+## Objets magiques
 
-Le texte original renvoie à une table d’objets de son annexe A, absente des fichiers fournis. Les occurrences d’un « objet magique » sont conservées dans ce livre afin de ne pas effacer les trésors, mais leur identité n’est pas prétendue connue. Préparer ces tirages avec le livre avant la partie.
+Avant la séance, attribuer un objet à chaque cache que le groupe risque d’ouvrir. Utiliser la table de l’annexe A de l’aventure d’origine si elle est disponible. À défaut, choisir parmi les récompenses de la campagne.
 
-Pour jouer sans cette annexe, le MJ peut choisir à la place quelques récompenses connues de ses règles et réparties entre les caches réellement visitées : potions de soins, parchemins de sorts utilitaires ou un objet permanent adapté au groupe. Cette sélection est une adaptation de récompense, pas une restitution de la table originale. Les valeurs en pièces indiquées dans les salles restent celles de l’aventure ; il n’est pas nécessaire de faire toutes les caches pour recevoir la récompense de Yelena.
+Par exemple, Vinx garde une potion de soins pour son sauveteur. Le nain de C6 peut porter un parchemin de sort et la crypte J5 un objet permanent. Inscrire les choix sur le plan MJ pour éviter un second tirage en revenant dans la salle.
 
-## Profils et règles nécessaires
+## Défendre le hameau
 
-Les noms entre parenthèses ci-dessous permettent de retrouver la VO sans affirmer une traduction officielle indisponible : guerrier kobold (*Kobold Warrior*), mille-pattes géant (*Giant Centipede*), dragonnet de cuivre (*Copper Dragon Wyrmling*), méphite de vapeur (*Steam Mephit*), maraudeur kuo-toa (*Kuo-Toa Marauder*), mimique (*Mimic*), nothic (*Nothic*), charognard rampant (*Carrion Crawler*), épée volante animée (*Animated Flying Sword*), guerrier et chef gobelins (*Goblin Warrior*, *Goblin Boss*), araignée géante (*Giant Spider*), ogre (*Ogre*), dragonnet rouge (*Red Dragon Wyrmling*), guerrier hobgobelin (*Hobgoblin Warrior*), cube gélatineux (*Gelatinous Cube*), ours-hibou (*Owlbear*), vase grise (*Gray Ooze Glob*), cultiste (*Cultist*), *Wight Lifedrinker*, guerrier gobelours (*Bugbear Warrior*), minotaure de Baphomet (*Minotaur of Baphomet*), strige (*Stirge*), scarabée de feu géant (*Giant Fire Beetle*), guerrier gnoll (*Gnoll Warrior*), zombie (*Zombie*), zombie ogre (*Ogre Zombie*) et squelette (*Skeleton*).
+**Qui arrive ?** Le chef de H5 donne le départ au crépuscule du 13. Il emmène les lieutenants de H2 et les gobelins de H3 et H5 encore présents et loyaux. Retrancher les morts, les captifs et les déserteurs. Si le chef est hors de combat ou si les deux lieutenants ont quitté sa bande, la querelle disperse les survivants. Un ogre payé reste chez lui si personne ne vient le chercher.
 
-Les profils propres à **Vinx, Narthus et Ivlis** ne figurent pas intégralement dans l’HTML des cavernes. Leur présence dans ce récit ne vaut pas fourniture d’un bloc chiffré. Préparer ces profils autorisés avant la partie ; aucune capacité de leur combat n’a été inventée ici pour combler la lacune. Les autres profils sont référencés par le texte importé et doivent également être disponibles au MJ. Les plans et illustrations liés dans l’HTML sont encore absents localement.
+**Avec Oggdug.** À la demande du chef, l’ogre marche droit au grenier. Les gobelours suivent à l’abri de son dos. Les gobelins guettent la sortie des gardes. Si la porte tient et que l’ogre tombe ou se retire, les pillards s’enfuient avec les provisions qu’ils ont déjà saisies.
 
-Les montants, tests et mécanismes de pièges décrits sont issus de la source, avec conversion descriptive des distances en français. La limitation des squelettes aux quatre amas présents clarifie l’interprétation choisie de la cloche ; elle n’accorde pas une production infinie de morts-vivants. Les repos sont arbitrés selon les règles et la sécurité du lieu, plutôt que présentés comme une interdiction générale des repos longs en souterrain.
+**Sans Oggdug.** Une moitié de la troupe chasse les mules vers le pont. Le chef et les autres se glissent derrière le grenier pour vider les sacs dans une charrette. Si les enclos sont vides ou que les voleurs sont repérés avant le chargement, le chef ordonne le repli.
 
-## Provenance et modifications de cadre
+## Donner l’alerte
 
-Source : `sources/chapters/heroes-of-the-borderlands-caves-of-chaos/chapter.txt`. Cadre : `sources/chapters/chapter-01-thay/entities/tharchs/Gauros.md` ; société et patronage : entrées `014-ThayanKnights.md`, `045-Laws.md`, `050-Religion.md` et `054-RedWizardPatronage.md`.
+**Avant la nuit.** Une alerte générale, même transmise par Vinx seule, suffit à mettre les familles à l’abri. Si le groupe fournit aussi les cibles de H2 ou une description équivalente, Yelena vide les enclos, déplace les semences dans sa cour et poste ses deux gardes au grenier. Les pillards trouvent des sacs de balle et se retirent. Une information arrivée en pleine attaque permet encore de rediriger les gardes.
 
-Yelena Voss, le hameau, son mandat et l’implantation de la source des Aulnes sont des ajouts locaux. Le rôle de Vinx comme éclaireuse lie sa captivité originale à la mission. Le passé local d’Ivlis remplace son lien avec le fort des Borderlands. Les robes sombres évitent de distribuer aux cultistes une couleur réservée aux Mages Rouges. Le brouillon destiné à un intermédiaire de Szass Tam est un raccord de campagne proposé, sans fondement revendiqué dans l’original. Aucun autre habitant du ravin n’est déclaré son agent.
+**Si les aventuriers sont là.** Décrire les torches qui descendent de la montagne. Demander où chacun se poste et qui donne le signal. Une équipe peut détacher les mules de la charrette, bloquer le pont ou tendre une embuscade. En cas de combat, placer les adversaires selon leurs tâches. Les guetteurs restent à leur poste tant qu’ils ignorent que le chef est en difficulté.
 
-Les passages des plans restent inchangés : D5–E3, D4–F2, G6–K5 et H5–I3. Les titres des salles ont été rédigés pour la lecture ; leurs repères d’origine restent indiqués entre parenthèses pour retrouver les cartes.
+**Si personne ne les arrête.** Les pillards emportent les semences et s’enfuient à la première résistance sérieuse. Les gardes restent auprès des familles. Si elles n’ont pas été prévenues, des habitants sont blessés près des enclos. Les traces de la charrette remontent jusqu’à H. Le grain reste récupérable jusqu’au lendemain midi, quand le chef partage le butin.
 
-**Chronologie et présages.** La chronologie de *Operation Deadfall*, chapitre 1, « Red Wizard Hallmarks / Thay Timeline », fixe le rétablissement du Conseil en 1478 CV et le présent en 1501 CV. Le chapitre 3, « Terror at the Bazaar », ouvre le 1er Tarsakh ; « Campaign Background » place les proclamations récentes de Szass Tam au début de la campagne, pas en 1483. Les dates précises des préludes, les propos de Yelena et le texte du brouillon sont des ajouts de cette version. Le chapitre 1, « Magical Military / Thayan Forces », atteste la légion de Szass Tam ; sa mention dès 1483 est une continuité proposée. Les débuts de mandat des dirigeants provinciaux et la date de construction de Fort Gar ne sont pas établis dans les extraits : leur présence à cette époque prolonge le cadre déjà adapté, sans prétendre constituer une datation officielle. Ne pas avancer à 1483 les complots, nominations et rumeurs décrits au présent de 1501.
+**Profils à préparer.** Dans le bestiaire *Heroes of the Borderlands*, repérer notamment Vinx, Narthus et Ivlis. Pour l’assaut, préparer les guerriers gobelours, les guerriers gobelins et l’ogre. Pour le rite, prévoir aussi les quatre squelettes, les quatre zombies et le zombie ogre si le passage de K2 reste ouvert. Utiliser les plans de Marc Moureau pour les positions initiales. Les déplacements et accords conclus depuis l’arrivée du groupe priment sur les pions imprimés.

@@ -31,6 +31,8 @@ uv run --with beautifulsoup4 --with playwright==1.58.0 python -B tools/build_liv
 
 Omettre le moteur reprend l’ancien lecteur sans cartes. Le mode classique reprend le flux historique. Le livre d’Alaor a son propre parcours via `--prelude alaor`.
 
+Pour actualiser Pont-des-Aulnes après modification de `sources/site/pont-des-aulnes/plan.html` ou de son illustration, exécuter `uv run --with playwright==1.58.0 python -B tools/build_pont_des_aulnes.py --export` avant la composition du livre. Ce script régénère le site du plan, les exports PNG et les deux variantes WebP annotées. Le livre utilise directement le PNG vierge pour les joueurs. Contrôler les indices des lieux dans `village()` et les destinations des pieds de page.
+
 Après ajout, suppression ou déplacement de blocs, vérifier les bornes de `PAGES`, les indices de `SCENES`, `PORTRAITS` et `STARTS` dans `tools/cavernes_official.py`. Vérifier les sélecteurs `data-start` de `sources/site/livre/cavernes-2024.css`. Le nombre de blocs et la place des illustrations ne suffisent pas à prouver que les bonnes salles suivent les bons plans.
 
 ## Vérification commune

@@ -19,16 +19,16 @@ NAMES = dict(zip('RABCDEFGHIJK', [
     'Les galeries de l’ours-hibou', 'Les gobelours', 'Le labyrinthe',
     'Les gnolls', 'Le sanctuaire du culte']))
 # Début de page dans le flux Markdown, hauteur de la peinture en tête.
-PAGES = [(4,0),(15,0),(24,315),(30,0),(39,0),(46,0),(53,400),(59,0),(70,0),
+PAGES = [(4,0),(15,0),(24,315),(30,0),(39,0),(47,0),(53,400),(59,0),(70,0),
          (85,490),(90,225),(109,0),(129,0),(142,490),(150,0),(160,0),
-         (164,0),(179,293),(198,0),(216,335),(230,0),(243,0),
-         (258,420),(267,0),(278,300),(291,0),(305,0)]
-PORTRAITS = {39:42,109:121,129:136,150:155,160:161,267:268}
-SCENES = {24:2,53:54,85:86,90:105,142:143,179:191,216:226,258:259,278:280}
+         (166,0),(181,293),(200,0),(218,335),(232,0),(245,0),
+         (260,420),(269,0),(280,300),(293,0),(307,0)]
+PORTRAITS = {39:42,109:121,129:136,150:155,160:161,269:270}
+SCENES = {24:2,53:54,85:86,90:105,142:143,181:193,218:228,260:261,280:282}
 # Choix du bord par illustration, indépendant des déplacements de pages.
 EDGES = {24:3, 39:5, 53:7, 85:2, 90:3, 109:4, 129:5, 142:6,
-         150:7, 160:8, 179:2, 216:4, 258:7, 267:8, 278:1}
-STARTS = dict(zip('RABCDEFGHIJK',[53,71,90,109,130,150,164,180,198,216,230,243]))
+         150:7, 160:8, 181:2, 218:4, 260:7, 269:8, 280:1}
+STARTS = dict(zip('RABCDEFGHIJK',[53,71,90,109,130,150,166,182,200,218,232,245]))
 
 
 def data(content):
@@ -67,12 +67,44 @@ def atlas(rooms, numbers, introductions):
           <p>Cartographie de Marc Moureau</p><a class="save" download>Télécharger le plan</a></div>
           <table><thead><tr><th>Zone</th><th>{"Repaire" if key=="R" else "Salle"}</th><th>Page</th></tr></thead><tbody>{rows}</tbody></table>
 {introductions.get(key, '')}
-          {footer(numbers[key], 'Plans du ravin')}</section>'''
+          {footer(numbers[key], 'Plan du hameau', 'plan-hameau') if key=='R' else footer(numbers[key], 'Plans du ravin')}</section>'''
     return result
 
 
-def footer(n, title):
-    return f'<div class="pageNumber">{n}</div><div class="footnote"><a href="#sommaire">Sommaire</a> · <a href="#plan-R">{title}</a></div>'
+def footer(n, title, destination='plan-R'):
+    return f'<div class="pageNumber">{n}</div><div class="footnote"><a href="#sommaire">Sommaire</a> · <a href="#{destination}">{title}</a></div>'
+
+
+def village(number, headings):
+    source = SOURCE.parent / 'pont-des-aulnes'
+    places = [
+        ('Pont et péage', 15), ('Lavoir de Rada', 24), ('Demeure de Yelena Voss', 39),
+        ('Grenier commun', 307), ('Enclos des mules', 47), ('Logement des gardes', 311),
+        ('Ancien pesage', 294), ('Route des mines', 53),
+    ]
+    rows = []
+    for i, (name, block) in enumerate(places, 1):
+        anchor, page = headings[block]
+        rows.append(f'<tr><td><a href="#{anchor}">{i}</a></td><td><a href="#{anchor}">{name}</a></td><td>{page}</td></tr>')
+    images, controls = [], []
+    for label, file in [('MJ', 'pont-des-aulnes-mj.webp'), ('Raid', 'pont-des-aulnes-raid.webp'),
+                        ('Joueurs', 'hameau.png')]:
+        raw = (source / file).read_bytes()
+        player = label == 'Joueurs'
+        uri = 'data:image/png;base64,' + base64.b64encode(raw).decode() if player else data(raw)
+        download = 'pont-des-aulnes.png' if player else file
+        images.append(f'<img src="{uri}" alt="Pont-des-Aulnes · {label}" data-file="{download}" {"" if label=="MJ" else "hidden"}>')
+        controls.append(f'<button aria-pressed="{str(label=="MJ").lower()}">{label}</button>')
+    return f'''<section class="page atlas" id="plan-hameau">
+      <span id="plan-hameau-raid"></span>
+      <div class="map" role="button" tabindex="0" aria-label="Agrandir le plan de Pont-des-Aulnes">{''.join(images)}</div>
+      <div class="legend"><h5>Marches de Gauros</h5><h2><a href="#{headings[24][0]}">Pont-des-Aulnes</a></h2>
+      <div class="versions">{''.join(controls)}</div>
+      <p>Du pont, comptez une heure à pied jusqu’à la source et deux jusqu’au ravin.</p>
+      <p><a href="#{headings[59][0]}"><strong>Raid du 13 Mirtul.</strong></a> Le trait plein indique l’assaut avec Oggdug. Les pointillés montrent la diversion et le vol sans lui.</p>
+      <a class="save" download>Télécharger le plan</a></div>
+      <table><thead><tr><th>Nº</th><th>Lieu</th><th>Page</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
+      {footer(number,'Plans du ravin','plan-R')}</section>'''
 
 
 def build(target):
@@ -81,7 +113,7 @@ def build(target):
     spec = next(s for s in result['specs'] if s['id']=='cavernes')
     images = BeautifulSoup(spec['html'],'html.parser').select('img')
     blocks = [BeautifulSoup(b,'html.parser').find() for b in documents(spec)[0]['blocks']]
-    if len(blocks)!=314 or [i for i,b in enumerate(blocks) if b.img]!=sorted([*PORTRAITS.values(),*SCENES.values()]):
+    if len(blocks)!=316 or [i for i,b in enumerate(blocks) if b.img]!=sorted([*PORTRAITS.values(),*SCENES.values()]):
         raise ValueError('Revoir les sauts de page du manuscrit')
     art = dict(zip(sorted([*PORTRAITS.values(),*SCENES.values()]),images,strict=True))
     def picture(i):
@@ -94,9 +126,13 @@ def build(target):
     # Ouvrir les deux repaires les plus denses avec leur contexte sur le plan.
     introductions = {key: str(blocks[STARTS[key]+1]) for key in ('C','G')}
     moved = {STARTS[key]+1 for key in introductions}
-    numbers = {}
+    numbers, headings = {}, {}
     for j,(start,height) in enumerate(PAGES):
         end = PAGES[j+1][0] if j+1<len(PAGES) else len(blocks)
+        if start == 24:
+            numbers['V'] = len(pages)+3
+            pages.append('V')
+            links.append(f'<a class="level-1" href="#plan-hameau"><span>Plan de Pont-des-Aulnes</span><b>{numbers["V"]}</b></a>')
         for key,opening in STARTS.items():
             if start <= opening < end:
                 numbers[key] = len(pages)+3
@@ -112,6 +148,7 @@ def build(target):
             if b.img or i in moved:
                 continue
             if b.name in ('h1','h2'):
+                headings[i] = (b['id'], n)
                 title = b.find(string=True,recursive=False).strip()
                 links.append(f'<a class="level-{b.name[1]}" href="#{b["id"]}"><span>{title}</span><b>{n}</b></a>')
             if b.name=='h3':
@@ -119,30 +156,19 @@ def build(target):
                 rooms[code[0]].append((code,title,b['id'],n))
                 b.clear()
                 b.append(BeautifulSoup(f'<a href="#plan-{code[0]}">{code}</a> {title}','html.parser'))
-            if i==22:
-                b['class']='wide'
+            if b.name == 'table' and i != 8:
+                b['class'] = 'wide'
             content.append(str(b))
-        if start == 46:
-            content.append("""<div class="wide briefing"><h5>Les pistes de Yelena · Repères du MJ</h5>
-              <table><thead><tr><th>Objectif</th><th>Où chercher</th><th>Indice décisif</th></tr></thead>
-              <tbody><tr><td>Retrouver Vinx</td><td><a href="#plan-D">D2 · Gobelins</a></td><td>L’éclaireuse est prisonnière dans l’impasse.</td></tr>
-              <tr><td>Prévenir le raid</td><td><a href="#plan-H">H2 · Gobelours</a></td><td>Le plan du hameau révèle les préparatifs.</td></tr>
-              <tr><td>Identifier le culte</td><td><a href="#plan-E">E2 · Oggdug</a></td><td>L’ogre connaît l’entrée du sanctuaire.</td></tr>
-              <tr><td>Trouver la cloche</td><td><a href="#plan-K">K5 · Sanctuaire</a></td><td>Narthus officie devant les ossements.</td></tr>
-              </tbody></table></div>""")
-        if start == 230:
-            content.append("""<div class="wide"><h5>Les épreuves du sanctuaire oublié</h5>
-                <table><thead><tr><th>Zone</th><th>Action</th><th>Test</th><th>DD</th></tr></thead>
-                <tbody><tr><td>J1</td><td>Repérer l’alarme</td><td>Sagesse (Perception)</td><td>13</td></tr>
-                <tr><td>J1</td><td>Démonter l’alarme</td><td>Dextérité (Escamotage)</td><td>13</td></tr>
-                <tr><td>J1</td><td>Se glisser entre les portes</td><td>Dextérité (Acrobaties)</td><td>13</td></tr>
-                <tr><td>J3</td><td>Faire parler le dernier gnoll</td><td>Charisme (Intimidation)</td><td>13</td></tr>
-                <tr><td>J4</td><td>Reconnaître l’illusion sans la toucher</td><td>Intelligence (Investigation)</td><td>15</td></tr>
-                </tbody></table></div>""")
-        body = ''.join(content).replace('Les plans et illustrations liés dans l’HTML sont encore absents localement.',
-            'Les plans originaux de Marc Moureau ouvrent chaque repaire. Leurs indications de niveau sont celles de l’aventure d’origine.')
-        pages.append(f'<section class="page story" id="p{n}" data-start="{start}">{body}{footer(n,"Plans")}</section>')
+        body = ''.join(content)
+        if start in (59, 307):
+            bottom = footer(n, 'Plan du raid', 'plan-hameau-raid')
+        elif start in (4, 15, 24, 30, 39, 47, 280, 293):
+            bottom = footer(n, 'Plan du hameau', 'plan-hameau')
+        else:
+            bottom = footer(n, 'Plans')
+        pages.append(f'<section class="page story" id="p{n}" data-start="{start}">{body}{bottom}</section>')
     maps = atlas(rooms, numbers, introductions)
+    maps['V'] = village(numbers['V'], headings)
     pages = [maps.get(item, item) if len(item)==1 else item for item in pages]
     first = numbers['R']
     links.append(f'<a class="level-1" href="#plan-R"><span>Index des plans</span><b>{first}</b></a>')

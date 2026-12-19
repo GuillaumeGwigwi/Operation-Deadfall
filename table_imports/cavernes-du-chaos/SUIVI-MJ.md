@@ -34,10 +34,10 @@ Dans La Guilde côté MJ, choisir **Partager à la table → Importer des images
 
 La galerie accepte 30 images au total, y compris celles déjà présentes. Choisir les lots selon la séance pour éviter les doublons.
 
-- [Les 15 illustrations du livre](images/01-illustrations-du-livre.zip) couvrent l’aventure du village à la source. Ce sont les PNG de la version joueurs.
-- [Personnages](images/par-theme/personnages.zip) regroupe Yelena, Vinx, Oggdug, la nothic, Dent-de-Braise et Ivlis. [Extérieurs](images/par-theme/exterieurs.zip) regroupe le village, le ravin et la source.
+- [Les 16 images du livre](images/01-illustrations-du-livre.zip) couvrent l’aventure du village à la source. Le nº 16 est le plan vierge de Pont-des-Aulnes. Les repères MJ et les tracés du raid restent dans le livre.
+- [Personnages](images/par-theme/personnages.zip) regroupe Yelena, Vinx, Oggdug, la nothic, Dent-de-Braise et Ivlis. [Extérieurs](images/par-theme/exterieurs.zip) regroupe le village, le ravin, la source et le plan vierge de Pont-des-Aulnes (nº 04).
 - [Bestiaire](images/par-theme/bestiaire.zip) contient 24 portraits issus de La Guilde. Les profils de substitution de Vinx, de Narthus et d’Ivlis ont été écartés. Narthus apparaît dans la scène du sanctuaire.
-- [Par repaire](images/par-repaire/) mélange scènes du livre et portraits. F, H et J disposent uniquement de portraits. Les archives ne contiennent pas de plans.
+- [Par repaire](images/par-repaire/) mélange scènes du livre et portraits. F, H et J disposent uniquement de portraits. Les archives par repaire ne contiennent pas de plans.
 
 | Repaire | Images | Repères de projection |
 |---|---:|---|

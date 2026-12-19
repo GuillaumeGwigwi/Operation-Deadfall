@@ -46,10 +46,10 @@ Deux rappels suffisent. Le premier donne un visage humain à la peur de Szass Ta
 
 | Passage | Élément à jouer | Résonance dans Operation Deadfall |
 |:--|:--|:--|
-| La traversée avec Orso | Le souvenir de la régence et la crainte d’un pouvoir qui traite les vivants comme des ressources. | Les proclamations de Szass Tam en 1501 cessent d’être une simple querelle de dirigeants. |
+| La traversée avec Orso | La capitaine connaît les noms de ses dix-neuf marins par cœur depuis une disparition sous la régence. | La demande de Szass Tam en 1501 peut rappeler aux personnages le prix de son autorité. |
 | Le retour auprès de Mirel | Wynston Wrynn, tailleur d’Eltabbar, montre de l’attention aux personnes secourues. | Son arrivée après l’attaque du bazar peut devenir une reconnaissance, pas une nouvelle présentation. |
 
-**Personnages écartés.** Ne pas faire passer Xelnene Thrul en personne pour annoncer une opération qui n’a pas encore commencé. Ne pas établir dix ans à l’avance que Sharlei dirige déjà les pirates de Blackrock Cove : le livre n’en donne pas la date. Le retour ultérieur dans l’Alaor fournit à lui seul un lien géographique avec cette mission. Iskan Iskari, les foyers rituels et les secrets de Thaymount n’apportent rien au sauvetage et restent hors de ce prélude.
+**Au retour.** Wrynn laisse une adresse à Eltabbar. Noter à qui il la confie et quel service il a proposé. Si les personnages ne lui ont pas parlé, jouer leur première rencontre après l’attaque du bazar en 1501.
 
 ## Introduction à lire aux joueurs
 
@@ -109,9 +109,9 @@ Son voilier, le *Monte-Vague*, est prêt. La capitaine Kranine Orso, tieffeline 
 
 La traversée suit les chenaux entre les deux îles jusqu’à la côte du refuge. Demander où se placent les personnages et ce qu’ils préparent avant l’approche des récifs.
 
-**Une conversation avant les récifs.** Pendant qu’un marin prépare les barques, Orso vérifie leur amarrage : « À Thay, un armateur perd un bateau, et ce sont les familles des marins qui attendent. Du temps de Szass Tam, personne n’osait demander à qui profitaient les pertes. » Elle serre un nœud, puis ajoute : « S’il reprend un jour la régence, j’espère ne pas être au port pour le voir. »
+**Avant les récifs.** Orso fait l’appel des dix-neuf marins. Elle recompte les réponses. « Sous la régence de Szass Tam, on m’a fait signer pour douze hommes au départ et onze au retour. J’ai demandé où était passé le mousse. Le commis a gratté le douzième nom devant moi. » Elle replie son rôle d’équipage. « Depuis, je les apprends par cœur. »
 
-Orso exprime une crainte, pas une information sur un complot. Elle n’a vu ni maléfite ni expérience secrète. Si un personnage demande pourquoi elle prend le risque d’approcher un dragon, elle répond : « Parce qu’on sait où ils sont et qu’ils sont encore vivants. » Si le groupe parle de Yelena ou du brouillon d’Ivlis, elle écoute mais ne leur fournit aucune confirmation : elle ne connaît pas cette affaire. Terminer sur les préparatifs décidés par les personnages, puis reprendre l’approche.
+Si on lui demande ce qu’est devenu le marin, elle répond après un silence. « Je sais encore son nom. C’est tout. » Elle confie le rôle au personnage qui l’a interrogée. « Si je tombe à l’eau, vous les comptez. Moi comprise. » Elle ignore tout des affaires de Gauros. En cas de retour sur les événements du pont, laisser aux personnages le choix des souvenirs qu’ils partagent.
 
 ## Skalanthas attaque
 
@@ -515,7 +515,7 @@ Il s’intéresse aux moyens employés pour éviter d’autres morts, sans inter
 
 Au terme du prélude, noter les seules attaches réellement créées : Mirel reconnaissante, un équipage aidé, un refuge encore accueillant ou un dragon avec lequel un accord demeure. Elles donnent un visage à Thay et une raison possible de s’opposer à sa destruction ; elles ne dictent pas l’engagement des personnages.
 
-Avant de commencer le 1er Tarsakh 1501 CV, convenir du passage au niveau 11 et demander pourquoi les personnages se retrouvent ensemble au bazar d’Eltabbar. Donner les nouvelles publiques du début du chapitre 3 : Szass Tam a réclamé le rétablissement de sa régence, les autres zulkirs n’ont pas acquiescé, puis il a cessé de se manifester. Ne pas transformer cette ellipse en recrutement secret rétroactif. Si le groupe a rencontré Orso, sa crainte ancienne peut revenir dans une courte question : « Votre capitaine redoutait ce retour. Qu’est-ce que cela change pour vous aujourd’hui ? »
+Avant de commencer le 1er Tarsakh 1501 CV, convenir du passage au niveau 11 et demander pourquoi les personnages se retrouvent ensemble au bazar d’Eltabbar. Donner les nouvelles publiques du début du chapitre 3 : Szass Tam a réclamé le rétablissement de sa régence, les autres zulkirs n’ont pas acquiescé, puis il a cessé de se manifester. Si un personnage a tenu le rôle d’équipage d’Orso, lui demander quel nom il se rappelle. Après les premiers cris au bazar, qui songe à compter les absents ?
 
 ## Annexe MJ — correspondances, provenance et limites
 

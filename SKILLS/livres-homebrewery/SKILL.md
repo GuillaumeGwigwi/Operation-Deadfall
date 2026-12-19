@@ -1,6 +1,6 @@
 ---
 name: livres-homebrewery
-description: Crée, modifie et vérifie les livres Homebrewery V3 d’Operation Deadfall, notamment les aventures D&D 2024, leur pagination, leurs illustrations et leurs plans. S’applique aussi aux révisions du générateur de livres. Exclut les notes, fiches isolées et outils de jeu.
+description: Crée, modifie et vérifie les livres Homebrewery V3 d’Operation Deadfall, notamment les aventures D&D 2024, leur cohérence narrative, leur pagination, leurs illustrations et leurs plans. S’applique aussi aux révisions du générateur de livres. Exclut les notes, fiches isolées et outils de jeu.
 ---
 
 # Livres Homebrewery
@@ -16,6 +16,8 @@ Lire les conventions de `AGENTS.md` à la racine du dépôt. Les Cavernes du Cha
 Suivre [les commandes du dépôt](references/commandes.md) pour le parcours retenu. Travailler sur les sources, générer une épreuve à part et conserver le livrable précédent jusqu’au contrôle.
 
 ## Composer et relire
+
+Pour écrire ou réviser une aventure, suivre [la relecture narrative](references/narration.md) avant de paginer. Vérifier les conséquences à travers les chapitres et les livres liés.
 
 Lire [la direction artistique](references/composition.md) pour travailler les cartes, le papier, les illustrations ou les tableaux. Placer chaque plan au moment de la décision de jeu. Préserver les repères des salles et les connexions. Garder la texture Homebrewery et choisir la découpe selon la fonction de l’image.
 

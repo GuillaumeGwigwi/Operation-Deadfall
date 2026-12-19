@@ -102,15 +102,19 @@ body:has(dialog[open]) { overflow:hidden }
 .scene img { transform:scale(1.22) }
 .portrait img { transform:scale(1.2); transform-origin:50% 30% }
 @media print, screen and (min-width:836px) {
-  .pages :is([data-start="30"],[data-start="164"],[data-start="230"],[data-start="243"]) p { line-height:1.36 }
-  .pages [data-start="230"] h3 { margin-top:26px }
+  .pages :is([data-start="30"],[data-start="166"],[data-start="232"],[data-start="245"]) p { line-height:1.36 }
+  .pages [data-start="232"] h3 { margin-top:26px }
 }
 .pages .page.frontCover { overflow:clip }
 [data-start="85"] .scene img { object-position:50% 32% }
-[data-start="230"] .wide { margin-top:26px }
+[data-start="232"] .wide { margin-top:26px }
 @media print, screen and (min-width:836px) {
   .pages [data-start="53"] p { line-height:1.19 }
-  .pages [data-start="39"] .portrait { height:560px }
+  .page.story h1 + p { break-inside:avoid-column; display:flow-root }
+  .pages [data-start="39"] .portrait { height:560px; margin-bottom:22px }
+  .page.story[data-start="39"] .descriptive { break-before:column; margin-top:0 }
+  .page.story[data-start="39"] > p + p { margin-top:10px; text-indent:0 }
+  .page.story[data-start="47"] > p { break-inside:avoid-column; margin-bottom:12px; text-indent:0 }
   .pages [data-start="150"] .portrait,.pages [data-start="160"] .portrait { height:535px }
 }
 @media screen and (max-width:835px) {
@@ -118,8 +122,8 @@ body:has(dialog[open]) { overflow:hidden }
   .pages .page .pageNumber { bottom:30px }
 }
 @media print, screen and (min-width:836px) {
-  [data-start="179"] .scene img, [data-start="216"] .scene img { object-position:50% 12%; transform:scale(1.16); transform-origin:50% 28% }
-  [data-start="267"] .portrait img { object-position:50% 0 }
+  [data-start="181"] .scene img, [data-start="218"] .scene img { object-position:50% 12%; transform:scale(1.16); transform-origin:50% 28% }
+  [data-start="269"] .portrait img { object-position:50% 0 }
   [data-start="70"] p { line-height:1.215 }
   .page.atlas.vertical { grid-template-columns: 67% 1fr }
   .page.atlas.vertical table { font-size:14px }
@@ -140,24 +144,27 @@ body:has(dialog[open]) { overflow:hidden }
 .page.story .portrait[class*="imageMaskEdge"] { width:calc(100% + var(--side)); margin-bottom:4px }
 .page.story :is(.portrait,.scene) img { scale:1 -1; transform-origin:center }
 .page.story .portrait img { object-position:50% 20%; transform:scale(1.16) }
-.page.story[data-start="267"] .portrait img { object-position:50% 0 }
+.page.story[data-start="269"] .portrait img { object-position:50% 0 }
 .page.story[data-start="85"] .scene img { transform:scale(1.28) }
 @media print, screen and (min-width:836px) {
   .pages .page[data-start="109"] .portrait { height:319px }
-  .pages .page:is([data-start="90"],[data-start="109"],[data-start="179"]) h3 { margin-top:10px }
+  .pages .page:is([data-start="90"],[data-start="109"],[data-start="181"]) h3 { margin-top:10px }
 }
 @media screen and (max-width:835px) {
   .page.story :is(.scene,.portrait)[class*="imageMaskEdge"] { width:100vw }
 }
 @media print, screen and (min-width:836px) {
-  .pages .page.story:is([data-start="109"],[data-start="179"]) { font-size:13.8px }
-  .pages .page.story:is([data-start="109"],[data-start="179"]) p { line-height:1.2 }
-  .pages .page.story:is([data-start="109"],[data-start="179"]) h3 { font-size:20px; margin:9px 0 5px }
+  .pages .page.story:is([data-start="109"],[data-start="181"]) { font-size:13.8px }
+  .pages .page.story:is([data-start="109"],[data-start="181"]) p { line-height:1.2 }
+  .pages .page.story:is([data-start="109"],[data-start="181"]) h3 { font-size:20px; margin:9px 0 5px }
   .pages .page.story[data-start="160"] .portrait { height:695px }
   .pages .page.story[data-start="160"] p { line-height:1.38 }
-  .pages .page.story[data-start="46"] p { line-height:1.36 }
+  .page.story[data-start="47"] h2 { column-span:all; margin-bottom:18px }
+  .pages .page.story[data-start="47"] p { line-height:1.4; font-size:15.6px; text-wrap:pretty }
+  .page.story[data-start="47"] table.wide { font-size:17px }
+  .page.story[data-start="47"] table.wide :is(td,th) { padding:12px 10px }
 }
-.page.story .briefing { margin-top:35px }
+.page.story[data-start="47"] table.wide { margin-top:26px }
 .atlas > p { grid-column:1/-1; margin:0; line-height:1.28 }
 .page.atlas:has(> p) { grid-template-rows:auto auto 1fr; row-gap:14px }
 .page.atlas:has(> p) table :is(td,th) { padding-block:4px }
@@ -167,5 +174,14 @@ body:has(dialog[open]) { overflow:hidden }
     mask-image:var(--wc),linear-gradient(to right,black 86%,transparent);
     mask-size:100% 340%,100% 100%; mask-composite:intersect;
   }
-  .page.story[data-start="179"] .scene img { object-position:50% 10%; transform-origin:center }
+  .page.story[data-start="181"] .scene img { object-position:50% 10%; transform-origin:center }
+}
+#plan-hameau-raid { position:absolute; top:0; left:0 }
+#plan-hameau .legend p { font-style:normal; line-height:1.28; margin:14px 0 }
+#plan-hameau .legend p strong { color:var(--wine) }
+#plan-hameau td:first-child { font-weight:bold; text-align:center; color:var(--wine) }
+#plan-hameau td a { display:block }
+@media print, screen and (min-width:836px) {
+  #plan-hameau { gap:32px; grid-template-columns:38% 1fr }
+  #plan-hameau :is(th,td) { padding:8px }
 }

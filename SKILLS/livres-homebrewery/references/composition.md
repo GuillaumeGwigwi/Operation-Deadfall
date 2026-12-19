@@ -1,6 +1,6 @@
 # Composition des aventures D&D 2024
 
-La référence de travail est le livre MJ des Cavernes. Ses 41 pages et ses réglages de cadrage dépendent de ce manuscrit. Évaluer chaque évolution sur une page de texte, une rencontre illustrée et une carte. Revoir aussi la page suivante dès qu’un bloc change de place.
+La référence de travail est le livre MJ des Cavernes. Ses 42 pages et ses réglages de cadrage dépendent de ce manuscrit. Évaluer chaque évolution sur une page de texte, une rencontre illustrée et une carte. Revoir aussi la page suivante dès qu’un bloc change de place.
 
 ## 1. Le plan au moment de la décision
 
@@ -8,13 +8,13 @@ Un MJ a besoin du plan avant de décrire les issues, de placer les protagonistes
 
 Dans les Cavernes, la vue du ravin sert aussi d’index. Chaque plan A à K ouvre la description du repaire. Le tableau sous la carte relie codes, noms et pages. Chaque titre de salle renvoie au plan. Vérifier les passages D5–E3, D4–F2, G6–K5 et H5–I3 dans les deux sens. La nothic et l’ours-hibou ont leur introduction sur la page du plan pour libérer les colonnes de jeu.
 
-Préserver le rapport largeur/hauteur, la grille, l’échelle et les légendes. Une carte verticale appelle une légende latérale. Garder la résolution originale au zoom. Dans les Cavernes, contrôler 12 plans MJ, 12 plans joueurs et 11 plans sans pions. Le ravin ne possède que deux variantes. Tester l’image téléchargée séparément avant partage.
+Préserver le rapport largeur/hauteur, la grille, l’échelle et les légendes. Une carte verticale appelle une légende latérale. Garder la résolution originale au zoom. Dans les Cavernes, contrôler 12 plans MJ, 12 plans joueurs et 11 plans sans pions. Ajouter les trois variantes de Pont-des-Aulnes en page 5 avant le lavoir. Vérifier les huit renvois et l’ouverture de la vue Raid depuis les pages 12 et 42. Le ravin ne possède que deux variantes. Tester l’image téléchargée séparément avant partage.
 
 ## 2. Le support sous le texte
 
 Le thème V3 5ePHB embarque un papier en image et une couleur de secours `#EEE5CE`. Viser un blanc cassé légèrement chaud, avec un grain visible dans les marges. Éviter la dominante jaune, les fonds orange proches du papier et les lignes de tableau transparentes qui laissent traverser les taches de texture.
 
-Palette validée pour les Cavernes dans `sources/site/livre/cavernes-2024.css` — fusion `luminosity` sur `#f7f5f0` et blanc à 48 % derrière le contenu. Garder les couleurs des illustrations, de la couverture et des plans intactes. Comparer les tableaux (p. 3), le passage à lire (p. 5) et l’index du ravin (p. 9) sur ordinateur et mobile. Les fonds gris bleuté et les titres bordeaux servent de référence pour les prochaines épreuves.
+Palette validée pour les Cavernes dans `sources/site/livre/cavernes-2024.css` — fusion `luminosity` sur `#f7f5f0` et blanc à 48 % derrière le contenu. Garder les couleurs des illustrations, de la couverture et des plans intactes. Comparer les tableaux (p. 3), le passage à lire (p. 6) et l’index du ravin (p. 10) sur ordinateur et mobile. Les fonds gris bleuté et les titres bordeaux servent de référence pour les prochaines épreuves.
 
 Le papier Homebrewery est une préférence du projet. Les photos du livre imprimé sous éclairage coloré ne permettent pas d’en déduire une couleur de papier exacte.
 
@@ -35,3 +35,9 @@ Dans les Cavernes, les originaux PNG portent déjà des bords peints. Les WebP h
 ## 4. Rythme des pages
 
 Examiner les doubles pages puis chaque colonne à taille réelle. Garder un titre avec son premier paragraphe, un tableau avec son en-tête et une consigne de jeu avec son déclencheur. Réserver la pleine largeur aux tableaux dont les cellules deviennent difficiles à parcourir sur une seule colonne. Sur petit écran, contrôler la lecture sans défilement latéral et l’ordre image, titre, texte. Si le texte déborde, déplacer d’abord une unité de sens avant de réduire le corps typographique.
+
+### Lettrines en deux colonnes
+
+Contrôler le premier mot entier sous chaque titre de chapitre. Le thème V3 peut déplacer une lettrine flottante dans la colonne suivante tout en laissant le reste du mot sous le titre. Le vérificateur signale les paragraphes à lettrine fragmentés après un `h1`. Une page sans débordement peut encore présenter ce défaut.
+
+Garder l’introduction courte et solidaire avec `break-inside: avoid-column` et contenir le flottant avec `display: flow-root`. Pour une composition avec portrait, tester un départ de l’encadré dans la seconde colonne. Limiter les sauts de colonne à l’impression et aux écrans à deux colonnes. Vérifier la page suivante, les guillemets isolés, l’ordre sur mobile et la position des lettrines sur les captures.

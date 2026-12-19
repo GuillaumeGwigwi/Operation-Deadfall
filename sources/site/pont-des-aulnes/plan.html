@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pont-des-Aulnes · Plan du MJ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#302d24;background:#172a2c;font:17px/1.26 Georgia,'Liberation Serif',serif}
+nav{display:flex;justify-content:center;gap:8px;align-items:center;padding:13px 8px;flex-wrap:wrap}
+nav button,nav a{font:600 14px system-ui;color:#faf3df;background:none;border:1px solid #889489;padding:9px 14px;border-radius:4px;text-decoration:none}
+button,a{cursor:pointer;touch-action:manipulation}
+nav [aria-pressed=true],nav button:hover,nav a:hover{background:#f7ecd1;color:#172a2c}
+main{width:min(100%,1920px);margin:auto;display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,24vw,460px);align-items:center;background:#f8efd9}
+figure{margin:0;position:relative;overflow:auto;align-self:stretch;display:flex;align-items:center;background:#102123}
+.map{position:relative;min-width:100%;container-type:inline-size}
+img{display:block;width:100%;height:auto}
+svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pin,b{border-radius:50%;background:#143d40;color:#fff4d8;border:1px solid #f6d78e;box-shadow:0 0 0 2px #172923,0 2px 6px #24170db3;font:bold 17px/1 Georgia,serif;width:28px;height:28px;display:grid;place-items:center}
+.pin{position:absolute;transform:translate(-50%,-50%);width:clamp(28px,3.55cqw,60px);height:auto;aspect-ratio:1;font-size:clamp(16px,2.1cqw,32px);border-width:2px;padding:0}
+.pin.active,.pin:hover,.active b{background:#8c3020;color:white;outline:3px solid #fff3cb;outline-offset:2px;z-index:1}
+aside{background:radial-gradient(ellipse at center,#fffbef,#f4e7c9);padding:clamp(18px,1.5vw,32px);box-shadow:inset 0 0 0 5px #f4e7c9,inset 0 0 0 6px #b69a61;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+header{text-align:center;border-bottom:1px solid #b59964;padding:6px 0 13px;margin-bottom:8px}
+small{font:700 .68em system-ui;letter-spacing:.18em;text-transform:uppercase;color:#305553}
+h1{font-size:clamp(31px,2.4vw,47px);letter-spacing:-.04em;color:#772b20;margin:4px 0 2px;font-weight:normal}
+i{font-size:.92em}
+.entry{background:none;border:none;color:inherit;text-align:left;font:inherit;display:grid;grid-template-columns:30px 1fr;gap:12px;padding:clamp(5px,.53vw,11px) 2px;width:100%;align-items:center}
+.entry.active,.entry:hover{background:#d9bd7d4d}
+strong{display:block;color:#702618;font-size:1.08em}
+footer{padding-top:12px;border-top:1px solid #b59964;margin-top:8px;text-align:center;font-style:italic;color:#304c48}
+.raid{display:none}
+.attack .raid{display:block}
+.attack .calm,.plain aside,.plain .pin,.plain svg{display:none}
+.plain main{display:block}
+.zoom .map{min-width:max(165%,1200px)}
+.zoom figure{max-height:85vh;align-items:flex-start}
+@media screen and (min-width:1101px) and (max-width:1450px){body{font-size:15px;line-height:1.16}aside{padding:14px 18px}.entry{padding-block:5px;gap:8px}header{padding:3px 0 8px}footer{padding-top:8px}}
+@media(min-width:1650px){body{font-size:19px}}
+@media screen and (max-width:1100px){main{display:block}aside{padding:22px}.entry{padding-block:10px}nav button,nav a{font-size:13px;padding:7px 9px}}
+@media screen and (max-width:650px){.map{min-width:100%}nav{gap:5px}.pin{width:24px;font-size:14px}.zoom .map{min-width:960px}aside{font-size:16px}}
+@page{size:A3 landscape;margin:8mm}
+@media print{nav{display:none}body{print-color-adjust:exact;font-size:16px;background:white}main{grid-template-columns:1fr 360px}.zoom .map{min-width:100%}.zoom figure{max-height:none;align-items:center}.entry{padding:7px 0}}
+</style>
+<nav aria-label="Affichage">
+<button data-mode="calm" aria-pressed="true">Repères</button>
+<button data-mode="attack" aria-pressed="false">Raid</button>
+<button data-mode="plain" aria-pressed="false">Sans légende</button>
+<button id="zoom" aria-pressed="false">Zoom +</button>
+<a download="pont-des-aulnes.png" id="save">Image joueurs ↓</a>
+</nav>
+<main>
+<figure aria-label="Vue aérienne de Pont-des-Aulnes"><div class="map">
+<img alt="Hameau de montagne traversé par un torrent et son pont de bois" src="data:image/png;base64,@@IMAGE@@">
+<svg class="raid" viewBox="0 0 1536 1024" aria-hidden="true">
+<defs>
+<marker id="arrow" markerWidth="4" markerHeight="4" refX="3.3" refY="2" orient="auto"><path d="M0 0L4 2 0 4 1 2Z" fill="#922e1c"/></marker>
+<path id="direct" d="M1506 2 Q1360 95 1384 198 Q1310 308 1100 399 Q995 460 1080 521"/>
+<path id="rear" d="M1320 285 Q1560 385 1490 541 Q1475 582 1406 579"/>
+<path id="mules" d="M377 372 Q435 370 443 460 Q446 503 514 497"/>
+</defs>
+<g fill="none" stroke="#fff4cc" stroke-width="16" stroke-linecap="round"><use href="#direct"/><use href="#rear"/><use href="#mules"/></g>
+<g fill="none" stroke="#922e1c" stroke-width="9" marker-end="url(#arrow)"><use href="#direct"/><g stroke-dasharray="15 9"><use href="#rear"/><use href="#mules"/></g></g>
+</svg>
+</div></figure>
+<aside>
+<header><small>Marches de Gauros · 1483 CV</small><h1>Pont-des-Aulnes</h1>
+<i class="calm">Les Cavernes du Chaos · Plan du MJ</i>
+<i class="raid">13 Mirtul · Défense du hameau</i></header>
+<div id="key"></div>
+<footer class="calm">Depuis le pont, une heure à pied jusqu’à la source et deux jusqu’au ravin.</footer>
+<footer class="raid">Trait plein avec Oggdug · Pointillés sans lui<br>Départ au crépuscule. Arrivée deux heures après.</footer>
+</aside>
+</main>
+<script>
+const places=[
+[565,494,"Pont et péage","Azkar reçoit son ordre en privé. Deux coups de sifflet annoncent le dernier chariot.","Bloquer le passage empêche les mules de gagner la place."],
+[736,615,"Lavoir","Rada attend des nouvelles de Tovan et Nela, le ruban bleu à la main.","Une alerte générale suffit pour mettre les familles à l’abri."],
+[915,196,"Demeure de Yelena Voss","Du balcon, elle voit le pont, le lavoir et la cour du grenier.","Si les cibles sont connues, Yelena fait porter les semences dans sa cour."],
+[1230,462,"Grenier commun","Yelena garde les clés. Les familles y entreposent les semences.","Avec Oggdug, l’ogre force la porte. Sans lui, les voleurs chargent par l’arrière."],
+[266,323,"Enclos des mules","La cheville du haut manque à la barrière près du pont.","À midi, deux gobelins forcent la barrière. Si la cheville a été remplacée, les gardes les entendent."],
+[685,407,"Logement des gardes","Deux gardes surveillent le pont et le grenier.","Avertis des cibles, les deux gardes attendent les pillards au grenier."],
+[336,526,"Ancien pesage","Le contact d’Azkar attend la livraison à l’ouest du pont.","Depuis cet abri, on peut guetter la barrière et l’accès ouest du pont."],
+[1397,132,"Route des mines","Le chemin monte vers la source des Aulnes puis le ravin.","Les torches annoncent l’assaut. Les traces du retour mènent au repaire H."]
+];
+const map=document.querySelector('.map'), key=document.querySelector('#key'), frame=document.querySelector('figure');
+function select(n,fromKey){
+ document.querySelectorAll('[data-n]').forEach(e=>e.classList.toggle('active',Number(e.dataset.n)===n));
+ const target=document.querySelector((fromKey?'.pin':'.entry')+'[data-n="'+n+'"]');
+ target.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+places.forEach(([x,y,name,detail,raid],i)=>{
+ const n=i+1, pin=document.createElement('button'),entry=document.createElement('button');
+ pin.textContent=n;pin.className='pin';pin.setAttribute('aria-label',name);pin.title=name;
+ pin.style.left=x/1536*100+'%';pin.style.top=y/1024*100+'%';
+ entry.className='entry';entry.innerHTML='<b>'+n+'</b><span><strong>'+name+'</strong><span class="calm">'+detail+'</span><span class="raid">'+raid+'</span></span>';
+ pin.dataset.n=entry.dataset.n=n;
+ pin.onclick=()=>select(n,false);entry.onclick=()=>select(n,true);
+ map.append(pin);key.append(entry);
+});
+for(const button of document.querySelectorAll('[data-mode]'))button.onclick=()=>{
+ for(const option of document.querySelectorAll('[data-mode]'))option.setAttribute('aria-pressed',option===button);
+ for(const mode of ['attack','plain'])document.body.classList.toggle(mode,button.dataset.mode===mode);
+};
+const zoom=document.querySelector('#zoom');
+zoom.onclick=()=>{
+ const on=document.body.classList.toggle('zoom');zoom.setAttribute('aria-pressed',on);zoom.textContent=on?'Zoom −':'Zoom +';
+ frame.scrollLeft=(frame.scrollWidth-frame.clientWidth)/2;frame.scrollTop=(frame.scrollHeight-frame.clientHeight)/2;
+};
+document.querySelector('#save').href=document.querySelector('img').src;
+</script></html>
