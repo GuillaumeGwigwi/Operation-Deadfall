@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {hbfm} from 'marked-hbfm/src/index.js';
+import {hbfm} from './engine.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const out=path.join(root,'sources/propositions/politique-thay-mj/recherche-style/typographie');
 fs.mkdirSync(out,{recursive:true});

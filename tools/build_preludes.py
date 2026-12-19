@@ -1,6 +1,7 @@
 """Build two private, standalone prelude readers with official Homebrewery CSS.
 Run: uv run --with playwright --with beautifulsoup4 python3 tools/build_preludes.py
 """
+from contextlib import asynccontextmanager
 import argparse,asyncio,base64,gzip,hashlib,html,json,re,subprocess
 from pathlib import Path
 from bs4 import BeautifulSoup,Tag
@@ -97,19 +98,31 @@ def documents(spec):
     blocks=[str(n) for n in soup.children if isinstance(n,Tag)]
     return [{'title':spec['title'],'blocks':blocks,'entries':entries}]
 
-async def build(only=None):
-    subprocess.run(['node',str(ROOT/'tools/homebrewery/render_preludes.mjs')],check=True,cwd=ROOT)
-    specs=json.loads((SOURCE/'rendered.json').read_text())
-    if only:specs=[spec for spec in specs if spec['id']==only]
-    if not specs:raise ValueError('Prélude inconnu')
-    css=CSS.read_text();encoded=base64.b64encode(gzip.compress(css.encode(),mtime=0)).decode()
-    report=[]
+@asynccontextmanager
+async def measurement_page(css):
     async with async_playwright() as pw:
         exes=sorted(Path('/home/gwi/.cache/ms-playwright').glob('chromium-*/**/chrome'))
         browser=await pw.chromium.launch(executable_path=str(exes[-1]),headless=True,args=['--no-sandbox'])
         page=await browser.new_page(viewport={'width':1200,'height':1300})
         await page.set_content('<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>'+css+'</style></head><body><div class="brewRenderer"><div class="pages"><div class="page"><h1>Document</h1><p>Texte de mesure avec les polices officielles.</p></div></div></div></body></html>')
         await page.evaluate('document.fonts.ready')
+        try:
+            yield page
+        finally:
+            await browser.close()
+
+
+async def build(only=None, engine=None):
+    cmd = ['node', str(ROOT/'tools/homebrewery/render_preludes.mjs')]
+    if engine:
+        cmd.extend(['--engine', engine])
+    subprocess.run(cmd, check=True, cwd=ROOT)
+    specs=json.loads((SOURCE/'rendered.json').read_text())
+    if only:specs=[spec for spec in specs if spec['id']==only]
+    if not specs:raise ValueError('Prélude inconnu')
+    css=CSS.read_text();encoded=base64.b64encode(gzip.compress(css.encode(),mtime=0)).decode()
+    report=[]
+    async with measurement_page(css) as page:
         for spec in specs:
             docs=documents(spec);entries=[]
             for i,doc in enumerate(docs):
@@ -132,10 +145,11 @@ async def build(only=None):
             target=ROOT/'site'/spec['file'];target.write_text(template,encoding='utf-8')
             report.append({'file':str(target),'bytes':target.stat().st_size,'documents':len(docs),'pages':sum(len(d['pages']) for d in docs),'rooms':sum(e['kind']=='room' for e in entries),'official_css_sha256':hashlib.sha256(css.encode()).hexdigest(),'pagination':'Measured with official CSS and loaded fonts in Chromium'})
             print(json.dumps(report[-1],ensure_ascii=False))
-        await browser.close()
     report_path=SOURCE/'build-report.json'
     if only and report_path.exists():
         updated={r['file'] for r in report};report=[r for r in json.loads(report_path.read_text()) if r['file'] not in updated]+report
     report_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--only',choices=['cavernes','alaor']);args=parser.parse_args();asyncio.run(build(args.only))
+    parser=argparse.ArgumentParser();parser.add_argument('--only',choices=['cavernes','alaor']);parser.add_argument('--engine', choices=['classic', 'official'])
+    args=parser.parse_args()
+    asyncio.run(build(args.only, args.engine))

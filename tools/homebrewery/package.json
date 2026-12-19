@@ -1,1 +1,1 @@
-{"name":"deadfall-atlas-renderer","private":true,"type":"module","dependencies":{"marked-hbfm":"1.0.1"}}
+{"name":"deadfall-atlas-renderer","private":true,"type":"module","dependencies":{"marked-hbfm":"1.0.1","marked-hbfm-official":"npm:marked-hbfm@1.0.3"}}

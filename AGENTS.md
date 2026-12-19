@@ -6,6 +6,8 @@ Cette règle s’applique uniquement aux **livres**. Un livre est un document qu
 
 Pour tout nouveau livre, utiliser exclusivement les éléments de mise en page et les styles officiels de Homebrewery. Présenter directement les pages du livre, sans interface de lecture ajoutée autour. Conserver ce format lors des mises à jour.
 
+Pour chaque nouveau livre, laisser l’utilisateur choisir le moteur de génération avant le premier rendu, sauf s’il a déjà exprimé son choix. Proposer **Officiel** (`--engine official`, version du moteur Markdown utilisée par NaturalCrit pour Homebrewery 3.24.2) ou **Classique** (`--engine classic`, version historique du dépôt). Les deux modes utilisent les styles Homebrewery V3 et la pagination du projet. Si l’utilisateur délègue le choix, privilégier Officiel pour un nouveau livre. Pour une mise à jour, conserver le moteur identifié dans les sources ou les métadonnées, sauf demande contraire. En cas de doute, demander lequel utiliser. Ne pas ajouter de sélecteur au livre livré. Voir [le guide de génération](tools/homebrewery/README.md).
+
 Avant de modifier un livre existant, vérifier son format. S’il n’est pas au format Homebrewery, le signaler explicitement à l’utilisateur avant toute modification et préciser le format constaté. Ne pas le convertir automatiquement.
 
 ## Sites à partager
