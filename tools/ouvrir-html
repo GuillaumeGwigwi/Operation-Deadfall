@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Ouvre un livrable local dans le navigateur Windows depuis WSL.
+set -euo pipefail
+site=$(realpath "$(dirname "$0")/../site")
+if [[ $# != 1 ]]; then
+    echo "Usage : tools/ouvrir-html site/livre.html" >&2
+    exit 2
+fi
+file=$(realpath -e -- "$1")
+if [[ ! -f "$file" || "$file" != "$site/"*.html ]]; then
+    echo "Fichier HTML attendu dans site/" >&2
+    exit 2
+fi
+if [[ -n ${WSL_DISTRO_NAME:-} ]]; then
+    export DEADFALL_HTML="$file"
+    export WSLENV="DEADFALL_HTML/p${WSLENV:+:$WSLENV}"
+    exec powershell.exe -NoProfile -NonInteractive -Command '
+        $ErrorActionPreference = "Stop"
+        $book = Get-Item -LiteralPath $env:DEADFALL_HTML
+        Start-Process -FilePath $book.FullName
+        Write-Output ([uri]$book.FullName).AbsoluteUri
+    '
+fi
+exec xdg-open "$file"

@@ -1,11 +1,21 @@
 # Conventions du projet Operation Deadfall
 
+## Livres — format Homebrewery
+
+Cette règle s’applique uniquement aux **livres**. Un livre est un document que l’utilisateur désigne comme tel ou qui est conçu comme un ouvrage à lire ou à consulter, organisé en pages ou en chapitres. Se fonder sur l’usage prévu, quel que soit le nom du fichier ou son extension. Les notes de travail, fiches isolées, outils interactifs et sites qui ne sont pas des livres sont hors périmètre.
+
+Pour tout nouveau livre, utiliser exclusivement les éléments de mise en page et les styles officiels de Homebrewery. Présenter directement les pages du livre, sans interface de lecture ajoutée autour. Conserver ce format lors des mises à jour.
+
+Avant de modifier un livre existant, vérifier son format. S’il n’est pas au format Homebrewery, le signaler explicitement à l’utilisateur avant toute modification et préciser le format constaté. Ne pas le convertir automatiquement.
+
 ## Sites à partager
 
 Tous les sites demandés pour ce projet doivent être livrés en fichiers HTML autonomes dans `site/`.
 Chaque HTML livré doit embarquer son CSS, son JavaScript, ses données, ses images et, si nécessaire, ses polices. Il doit rester utilisable après copie du seul fichier dans un dossier vide, sans serveur, installation ni connexion Internet. Aucun CDN, fichier voisin, import JavaScript, feuille CSS externe ou image externe ne peut être nécessaire à son fonctionnement.
 Les sources d’édition peuvent être séparées, mais elles restent dans `sources/site/`, et les outils de génération dans `tools/`. Ne pas présenter un ensemble HTML + JS + CSS + assets comme le livrable final.
 Vérifier dans un navigateur une copie isolée du HTML : images, interactions, mobile et absence de requêtes vers des fichiers voisins ou Internet. Signaler la taille du fichier si les images rendent le partage volumineux.
+
+Quand tu présentes un HTML du projet à l’utilisateur, ouvre-le directement avec `tools/ouvrir-html site/nom-du-fichier.html`, sauf demande contraire. Donner aussi le lien `file://` Windows renvoyé par la commande pour pouvoir le rouvrir depuis le navigateur.
 
 ## Public joueurs
 

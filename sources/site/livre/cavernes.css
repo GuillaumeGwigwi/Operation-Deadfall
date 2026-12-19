@@ -1,0 +1,53 @@
+
+.brewRenderer .pages [id] { scroll-margin-top: 1rem }
+.page a.footnote { text-decoration: none }
+.page a.footnote:hover, #sommaire a:hover { text-decoration: underline }
+#sommaire a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1em;
+  padding: .32em 0;
+  break-inside: avoid;
+  text-decoration: none;
+  color: inherit;
+}
+#sommaire .level-1 {
+  margin-top: .65em;
+  font: 1.4em MrEavesRemake, serif;
+  color: var(--HB_Color_HeaderText);
+  break-after: avoid;
+}
+#sommaire .level-2 { padding-left: 1em }
+@media screen {
+  body { background: #d7cebc }
+  .brewRenderer { height: auto; overflow: visible; padding: 18px 0 1px }
+  .brewRenderer .pages > .page { margin-bottom: 18px; box-shadow: 0 3px 12px #362c2133 }
+}
+@media screen and (max-width: 835px) {
+  .brewRenderer { padding: 0 }
+  .brewRenderer .pages > .page {
+    width: 100%;
+    height: auto;
+    columns: 1;
+    contain: none;
+    content-visibility: visible;
+    overflow: visible;
+    padding: 2rem clamp(1.25rem, 6vw, 3rem) 5rem;
+    font-size: 1.05rem;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+  .page h1 { font-size: 2em }
+  .page table { table-layout: fixed; font-size: .85em }
+  .page .block img { display: block; max-width: 100%; margin: auto }
+  .page .block img[width="768"] { max-width: 16rem }
+}
+@media print, screen and (min-width: 836px) {
+  #sommaire .level-1:nth-child(6 of .level-1) { break-before: column }
+}
+@media screen and (max-width: 835px) {
+  .page :is(h1,h2,h3) { hyphens: manual; text-wrap: balance; margin-bottom: .35em }
+  .page :is(p,.block,table) + :is(h1,h2,h3) { margin-top: 1em }
+  .page p { line-height: 1.35 }
+}
