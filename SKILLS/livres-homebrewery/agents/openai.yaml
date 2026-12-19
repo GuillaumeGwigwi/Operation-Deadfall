@@ -1,0 +1,4 @@
+interface:
+  display_name: "Livres Homebrewery"
+  short_description: "Créer, réviser et vérifier les livres du projet"
+  default_prompt: "Utilise $livres-homebrewery pour préparer une épreuve du livre et contrôler sa pagination."

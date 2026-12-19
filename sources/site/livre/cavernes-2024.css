@@ -1,0 +1,171 @@
+.pages .page {
+  --side: 59px;
+  padding: 54px var(--side) 74px;
+  column-gap: 30px;
+  column-fill: balance;
+  content-visibility: visible;
+  font-size: 15.6px;
+  --ink: #1d2025;
+  --wine: #692338;
+  --slate: #354c5b;
+  --HB_Color_Accent: #dce5e7;
+  --HB_Color_HeaderText: var(--wine);
+  color: var(--ink);
+}
+/* Éclaircir uniquement la texture native, sans filtrer les images ni le texte. */
+.pages .page:not(.frontCover) {
+  background-color: #f7f5f0;
+  background-blend-mode: luminosity;
+}
+.pages .page:not(.frontCover)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgb(255 255 255 / 48%);
+  pointer-events: none;
+}
+.page a { color: inherit; text-decoration: none }
+.page a:hover, .page button:hover { text-decoration: underline }
+.page.story :is(h1,h2,h3), .atlas h2 { text-wrap: balance; break-after: avoid; margin: 0 0 7px; color: var(--wine) }
+.page.story h1 { font-size: 39px; margin-bottom: 15px }
+.page.story h2 { font-size: 28px }
+.page.story h3 { font-size: 22px; border: 0 }
+.page.story h3 a { color: var(--slate); margin-right: .18em }
+.page.story .key { display:block; font: bold 14px ScalySansSmallCapsRemake; letter-spacing: 1.7px; margin-bottom: 5px }
+.page.story :is(p,.block,table) + :is(h2,h3) { margin-top: 17px }
+.page.story p { line-height: 1.29; orphans: 3; widows: 3 }
+.page.story code { overflow-wrap: anywhere; font-size: .79em }
+.page.story :is(.descriptive,.quote,blockquote) { border-image: none; box-shadow: none; border: 0; border-left: 3px solid var(--slate); padding: 11px 15px; background: var(--HB_Color_Accent); color: var(--ink) }
+.page.story .descriptive p { font: 16px/1.26 ScalySansRemake }
+.page.story table, .page.atlas table { display: table; font: 15px/1.16 ScalySansRemake; margin: 12px 0; break-inside: avoid }
+.page:is(.story,.atlas) table :is(th,td) { padding: 5px 8px; vertical-align: top }
+.page:is(.story,.atlas) table th { border-bottom: 1px solid var(--slate); font-weight: bold; color: var(--slate) }
+.page:is(.story,.atlas) table tbody tr:nth-child(odd) { background: var(--HB_Color_Accent) }
+.page:is(.story,.atlas) table tbody tr:nth-child(even) { background: #fcfcfa }
+.page:is(.story,.atlas) table :is(td,td a) { color: var(--ink) }
+.page.story table.wide td:first-child { width: 20% }
+.page.story .scene { margin: -54px calc(-1 * var(--side)) 25px; height: var(--art); width: auto }
+.scene img, .portrait img { display: block; width: 100%; height: 100%; object-fit: cover }
+.story .portrait { float:right; width: calc(100% + var(--side)); margin: -54px calc(-1 * var(--side)) 15px 0; height: 480px; break-inside: avoid }
+.page.frontCover { padding: 0; columns: 1; background: #261e18 }
+.page.frontCover::after { display:none }
+.page.frontCover > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position: center }
+.page.frontCover > a { position:absolute; inset:0; background:linear-gradient(#06122145,transparent 35%,transparent 78%,#090912ed); display:flex; flex-direction:column; align-items:center; padding: 6% 6% 9%; text-shadow: 0 2px 6px #180900 }
+.page.frontCover a h1 { font: 104px/.89 MrEavesRemake; color: #fff4d9; margin: 24px auto; text-align:center; text-transform:uppercase; letter-spacing:-2px; border:0 }
+.page.frontCover a h5, .page.frontCover a p { color:white; font: 22px/1.2 ScalySansSmallCapsRemake; letter-spacing: 3px; text-align:center }
+.page.frontCover a p { margin-top: auto; text-wrap: balance; letter-spacing: 1px }
+#sommaire a { padding: .23em 0; gap: .5em }
+#sommaire .level-1 { margin-top: .5em; font-size: 1.26em; break-before: auto }
+#sommaire .wide:last-child { margin-top: 24px }
+.page.atlas { columns:1; display:grid; grid-template-columns: 39% 1fr; gap: 25px; grid-template-rows: auto 1fr; align-items:start }
+.atlas .map { grid-column:1/-1; margin:-54px calc(-1 * var(--side)) 0; cursor:zoom-in }
+.map img { width:100%; display:block }
+.map img[hidden] { display:none }
+.page.atlas table { margin:0 }
+.page.atlas td:last-child { text-align:center }
+.atlas .legend h2 { margin: 6px 0 16px; font-size:32px }
+.atlas .legend p { font: italic 15px BookInsanityRemake; margin: 18px 0 6px }
+.atlas .versions { display:flex; flex-wrap:wrap; gap:12px }
+.atlas button, .atlas .save { background:none; padding: 3px 0; border:0; font: bold 16px ScalySansRemake; color:var(--wine); cursor:pointer }
+.atlas button[aria-pressed=true] { border-bottom:2px solid var(--wine) }
+.page.atlas.vertical { grid-template-columns: 57% 1fr; grid-template-rows:auto 1fr }
+.vertical .map { grid-column:1; grid-row:1/3; margin-right:0 }
+dialog { background:#151210; padding:0; border:0; max-width:100vw; max-height:100dvh; margin:auto; overflow:auto }
+dialog::backdrop { background:#151210ed }
+dialog img { display:block; max-width:100vw; max-height:100dvh; cursor:zoom-in }
+dialog img.zoom { max-width:none; max-height:none; cursor:zoom-out }
+dialog button { position:fixed; top:12px; right:12px; background:#221b18; border:1px solid white; color:white; font-size:26px; width:44px; height:44px; cursor:pointer }
+body:has(dialog[open]) { overflow:hidden }
+@media screen and (max-width:835px) {
+  .pages .page { --side:6vw }
+  .pages .page.frontCover { height:130vw; padding:0 }
+  .page.frontCover a h1 { font-size:12vw }
+  .page.frontCover a :is(h5,p) { font-size: 4vw }
+  .page.story .scene,.page.story .portrait,.page.atlas .map { float:none; width:100vw; height:auto; margin:-2rem -6vw 1.4rem }
+  .page.story .portrait { height:98vw }
+  .page.atlas { display:block }
+  .page.atlas table { margin-top:20px; table-layout:auto }
+  .pages .page.story table { table-layout:auto; font-size:14px }
+  .page.story table :is(th,td) { padding:4px }
+  .page.story h1 { font-size:32px }
+}
+@media print, screen and (min-width:836px) {
+  .pages .page.story { font-size:14.7px }
+  .page.story p { line-height:1.24 }
+  .page.story .portrait { float:none; margin:-54px 0 15px calc(-1 * var(--side)); height:460px }
+  .page.story .portrait + h1 { column-span:none; font-size:34px }
+}
+.page.frontCover a h1 + p:first-letter, .page.frontCover a h1 + p::first-letter { all:inherit; float:none; margin:0 }
+.pages .page .footnote, .pages .page .pageNumber { color:var(--slate) }
+.page.story .scene, .page.story .portrait { overflow:hidden }
+.scene img { transform:scale(1.22) }
+.portrait img { transform:scale(1.2); transform-origin:50% 30% }
+@media print, screen and (min-width:836px) {
+  .pages :is([data-start="30"],[data-start="164"],[data-start="230"],[data-start="243"]) p { line-height:1.36 }
+  .pages [data-start="230"] h3 { margin-top:26px }
+}
+.pages .page.frontCover { overflow:clip }
+[data-start="85"] .scene img { object-position:50% 32% }
+[data-start="230"] .wide { margin-top:26px }
+@media print, screen and (min-width:836px) {
+  .pages [data-start="53"] p { line-height:1.19 }
+  .pages [data-start="39"] .portrait { height:560px }
+  .pages [data-start="150"] .portrait,.pages [data-start="160"] .portrait { height:535px }
+}
+@media screen and (max-width:835px) {
+  .pages .page .footnote { width:auto; left:62px; right:62px; text-align:center }
+  .pages .page .pageNumber { bottom:30px }
+}
+@media print, screen and (min-width:836px) {
+  [data-start="179"] .scene img, [data-start="216"] .scene img { object-position:50% 12%; transform:scale(1.16); transform-origin:50% 28% }
+  [data-start="267"] .portrait img { object-position:50% 0 }
+  [data-start="70"] p { line-height:1.215 }
+  .page.atlas.vertical { grid-template-columns: 67% 1fr }
+  .page.atlas.vertical table { font-size:14px }
+}
+@media screen and (max-width:835px) {
+  .pages .page { overflow-x:clip }
+  html, body { overflow-x: clip }
+  .pages .page.frontCover a h1 { font-size:11.5vw }
+}
+
+/* Le bord peint regarde le texte. Le masque V3 est retourné avec son contenu. */
+.page.story :is(.portrait,.scene)[class*="imageMaskEdge"] {
+  position:relative; inset:auto; z-index:auto; background:none;
+  mask-image:var(--wc); mask-size:100% 340%; mask-position:50% 64%;
+  mask-repeat:no-repeat; transform:scaleY(-1);
+}
+.page.story .scene[class*="imageMaskEdge"] { width:calc(100% + 2 * var(--side)); margin-bottom:10px }
+.page.story .portrait[class*="imageMaskEdge"] { width:calc(100% + var(--side)); margin-bottom:4px }
+.page.story :is(.portrait,.scene) img { scale:1 -1; transform-origin:center }
+.page.story .portrait img { object-position:50% 20%; transform:scale(1.16) }
+.page.story[data-start="267"] .portrait img { object-position:50% 0 }
+.page.story[data-start="85"] .scene img { transform:scale(1.28) }
+@media print, screen and (min-width:836px) {
+  .pages .page[data-start="109"] .portrait { height:319px }
+  .pages .page:is([data-start="90"],[data-start="109"],[data-start="179"]) h3 { margin-top:10px }
+}
+@media screen and (max-width:835px) {
+  .page.story :is(.scene,.portrait)[class*="imageMaskEdge"] { width:100vw }
+}
+@media print, screen and (min-width:836px) {
+  .pages .page.story:is([data-start="109"],[data-start="179"]) { font-size:13.8px }
+  .pages .page.story:is([data-start="109"],[data-start="179"]) p { line-height:1.2 }
+  .pages .page.story:is([data-start="109"],[data-start="179"]) h3 { font-size:20px; margin:9px 0 5px }
+  .pages .page.story[data-start="160"] .portrait { height:695px }
+  .pages .page.story[data-start="160"] p { line-height:1.38 }
+  .pages .page.story[data-start="46"] p { line-height:1.36 }
+}
+.page.story .briefing { margin-top:35px }
+.atlas > p { grid-column:1/-1; margin:0; line-height:1.28 }
+.page.atlas:has(> p) { grid-template-rows:auto auto 1fr; row-gap:14px }
+.page.atlas:has(> p) table :is(td,th) { padding-block:4px }
+@media screen and (max-width:835px) { .page.atlas > p { margin-top:16px } }
+@media print, screen and (min-width:836px) {
+  .page.story .portrait[class*="imageMaskEdge"] {
+    mask-image:var(--wc),linear-gradient(to right,black 86%,transparent);
+    mask-size:100% 340%,100% 100%; mask-composite:intersect;
+  }
+  .page.story[data-start="179"] .scene img { object-position:50% 10%; transform-origin:center }
+}

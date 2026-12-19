@@ -2,6 +2,8 @@
 
 ## Livres — format Homebrewery
 
+Pour créer ou réviser un livre, lire [le skill livres-homebrewery](SKILLS/livres-homebrewery/SKILL.md). Les Cavernes du Chaos sont le prototype du générateur commun en cours de développement. Ses réglages graphiques restent à affiner avec l’utilisateur.
+
 Cette règle s’applique uniquement aux **livres**. Un livre est un document que l’utilisateur désigne comme tel ou qui est conçu comme un ouvrage à lire ou à consulter, organisé en pages ou en chapitres. Se fonder sur l’usage prévu, quel que soit le nom du fichier ou son extension. Les notes de travail, fiches isolées, outils interactifs et sites qui ne sont pas des livres sont hors périmètre.
 
 Pour tout nouveau livre, utiliser exclusivement les éléments de mise en page et les styles officiels de Homebrewery. Présenter directement les pages du livre, sans interface de lecture ajoutée autour. Conserver ce format lors des mises à jour.

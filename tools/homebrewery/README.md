@@ -22,6 +22,8 @@ python3 tools/build_livre_cavernes.py --engine classic --output site/cavernes-cl
 
 Avec `--engine`, le générateur repart du Markdown et inscrit la version dans la balise HTML `meta name="generator"`. Sans cette option, il reprend les pages du lecteur déjà généré. Sans `--output`, il écrit le livre à son emplacement habituel.
 
+Pour les Cavernes, `--engine official` recompose le livre MJ en 41 pages avec la pagination éditoriale de `tools/cavernes_official.py`. Cette édition utilise FFmpeg pour embarquer les peintures originales en WebP, les styles V3 complétés par `sources/site/livre/cavernes-2024.css` et les 35 cartes de Marc Moureau dans `sources/site/livre/plans/`. Les fichiers reprennent les noms des cartes 1.01 à 1.12 référencées dans `sources/raw/chaos-caves/chaos-caves.html` sous `https://5e.tools/img/adventure/HotB/`. Après modification du manuscrit, contrôler les limites des pages et les liens des salles dans Chromium. Le mode sans option reprend toujours l’ancien lecteur et ne contient pas les plans.
+
 Les scripts `render_*.mjs` acceptent aussi `--engine`, puis à défaut la variable `HOMEBREWERY_ENGINE`, puis `classic` pour préserver les commandes existantes. Pour un nouveau générateur, importer `hbfm` et `renderer` depuis `./engine.mjs`. Exécuter chaque version dans un processus distinct pour isoler les extensions de Marked.
 
 Pour vérifier les deux modes sans modifier les livrables, lancer `node --test tests/homebrewery-engines.test.mjs`.

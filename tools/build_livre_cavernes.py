@@ -44,6 +44,9 @@ def from_reader(prelude):
 
 
 def build(target, engine=None, prelude="cavernes"):
+    if prelude == "cavernes" and engine == "official":
+        from cavernes_official import build as compose
+        return compose(target)
     title_text, pages, official, renderer = (
         asyncio.run(from_source(engine, prelude)) if engine else from_reader(prelude)
     )
