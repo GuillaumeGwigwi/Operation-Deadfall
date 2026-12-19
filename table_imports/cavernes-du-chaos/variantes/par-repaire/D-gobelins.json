@@ -8,6 +8,7 @@
     {
       "id": "cdc-d4",
       "name": "D4 · Le trône d’anniversaire",
+      "subcategory": "Cavernes du Chaos · D · Les gobelins",
       "description": "Une cheffe gobeline et quatre guerriers gobelins dansent autour d’un siège bancal. La cheffe porte un chapeau de fête et souffle dans un mirliton. En voyant des intrus, elle exige de savoir qui les a invités.\nLes gobelins sont hostiles, mais un test de Charisme (Persuasion) DD 13 peut désamorcer la rencontre. Un présent impressionnant, un objet magique ou un cadeau préparé dans la salle voisine obtient le même résultat sans test ; une offrande d’au moins 10 po convient également. La cheffe admet alors les nouveaux venus à sa fête, ce qui permet de négocier la libération de Vinx et la restitution de sa tenture. Elle n’est pas obligée de rendre les deux gratuitement. En cas d’échec du test, les gobelins attaquent les intrus.\nLa tenture, d’une valeur de 90 po, et un objet magique sont cachés sous le coussin du trône. Si Vinx apprend que les personnages veulent conserver la tenture, elle exige qu’ils lui rendent son héritage et les combat s’ils refusent. Un passage à l’ouest rejoint le poste des hobgobelins ; la fête n’en fait pas des alliés sûrs des visiteurs.",
       "tactics": "Torches, lumière vive. Accepter les cadeaux avant de lancer les dés. Négocier séparément la libération et la tenture.",
       "objectives": "Retrouver Vinx en D2 et récupérer son héritage.",
@@ -33,6 +34,7 @@
     {
       "id": "cdc-d4v",
       "name": "D4 · La tenture de Vinx",
+      "subcategory": "Cavernes du Chaos · D · Les gobelins",
       "description": "La tenture, d’une valeur de 90 po, et un objet magique sont cachés sous le coussin du trône. Si Vinx apprend que les personnages veulent conserver la tenture, elle exige qu’ils lui rendent son héritage et les combat s’ils refusent. Un passage à l’ouest rejoint le poste des hobgobelins ; la fête n’en fait pas des alliés sûrs des visiteurs.",
       "tactics": "Torches, lumière vive. Uniquement si le groupe refuse de rendre la tenture. Vinx est normalement une alliée.",
       "objectives": "Restituer l’héritage et éviter le duel.",
@@ -52,6 +54,7 @@
     {
       "id": "cdc-d5",
       "name": "D5 · Le passage entoilé",
+      "subcategory": "Cavernes du Chaos · D · Les gobelins",
       "description": "Une araignée géante se cache dans le tunnel méridional. Elle attaque les créatures non gobelines qui entrent dans son territoire. Les toiles gênent le déplacement sans immobiliser : ce sont des terrains difficiles. Une masse de toile de 3 mètres de côté a une CA de 10 et 5 points de vie ; elle est vulnérable au feu et insensible aux dégâts contondants, perforants, de poison et psychiques.\nUne porte secrète, repérable par un test de Sagesse (Perception) DD 15 lors d’une recherche, rejoint la réserve d’Oggdug. Les gobelins connaissent ce chemin et l’évitent lorsqu’ils entendent le dragonnet rouge de l’autre côté.",
       "tactics": "Torches, lumière vive. Profiter du terrain difficile pour isoler le premier intrus.",
       "objectives": "Franchir les toiles et trouver le passage vers E3.",

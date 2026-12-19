@@ -8,6 +8,7 @@
     {
       "id": "cdc-c4",
       "name": "C4 · Le couloir du charognard",
+      "subcategory": "Cavernes du Chaos · C · Le laboratoire de la nothic",
       "description": "Le charognard rampant se déplace au plafond et attaque les autres créatures à vue. Il cherche à se nourrir ; ses attaques et leurs effets sont ceux de son profil. Les personnages peuvent chercher à l’attirer hors du passage plutôt que de combattre dans la galerie.",
       "tactics": "Obscurité. Surveiller le plafond. La bête attaque à vue.",
       "objectives": "Dégager le couloir et rapporter la nouvelle à la nothic.",
@@ -26,6 +27,7 @@
     {
       "id": "cdc-c5",
       "name": "C5 · Le laboratoire isolé",
+      "subcategory": "Cavernes du Chaos · C · Le laboratoire de la nothic",
       "description": "La nothic tourne entre ses paillasses, suivie d’une épée volante animée. Les deux sont d’abord indifférentes. La créature demande aux visiteurs de tuer le charognard afin de pouvoir reprendre ses recherches.\nEn échange, elle offre les possessions du mort de sa cellule. Elle connaît les cultistes, qui lui ont proposé de les rejoindre ; elle les a chassés parce qu’ils voulaient emporter un livre. Si l’on évoque une cloche, elle désigne sa bibliothèque et prévient que les « chanteurs aux os » habitent derrière les galeries de l’ours-hibou. Elle ne connaît pas tous les corridors du sanctuaire.\nLa clé de la réserve est sur une table. La voler sans être remarquée nécessite un test de Dextérité (Escamotage) DD 14. Une tentative découverte déclenche la colère de la nothic et de sa garde. Si les personnages lui parlent de son ancienne forme, elle oscille entre avidité et peur ; elle ne retrouve pas miraculeusement ses souvenirs à la première conversation.",
       "tactics": "Obscurité. Proposer d’abord le marché. L’épée défend sa maîtresse si on la menace.",
       "objectives": "Obtenir l’accès à la cellule ou la piste de la cloche en C3.",

@@ -8,6 +8,7 @@
     {
       "id": "cdc-g2",
       "name": "G2 · Le bassin trouble",
+      "subcategory": "Cavernes du Chaos · G · Les galeries de l’ours-hibou",
       "description": "Deux vases grises se cachent dans un bassin profond d’une soixantaine de centimètres, qui constitue un terrain difficile. Elles attaquent à moins de 1,50 mètre. L’eau contient une coupe sertie de pierres valant 100 po et un objet magique. Ce qui brille n’est pas un indice nécessaire au culte : les personnages peuvent refuser ce risque.",
       "tactics": "Obscurité. Révéler les vases à 1,50 m, dans le terrain difficile.",
       "objectives": "Récupérer la coupe ou renoncer à la plongée.",
@@ -27,6 +28,7 @@
     {
       "id": "cdc-g5",
       "name": "G5 · La tanière et le ressaut",
+      "subcategory": "Cavernes du Chaos · G · Les galeries de l’ours-hibou",
       "description": "L’ours-hibou tourne entre des nids de feuilles et de branches. Hostile, il attaque les autres créatures à vue. À l’extrémité méridionale, un passage se trouve à 3 mètres au-dessus du sol. Gravir la paroi glissante exige un test de Force (Athlétisme) DD 15. La bête ne poursuit pas les intrus au-delà de ce ressaut.",
       "tactics": "Obscurité. Poursuivre les intrus jusqu’à l’étroiture, puis abandonner la chasse.",
       "objectives": "Gagner le ressaut ou se mettre à couvert en G3.",
@@ -45,6 +47,7 @@
     {
       "id": "cdc-g6",
       "name": "G6 · Les logements des fidèles",
+      "subcategory": "Cavernes du Chaos · G · Les galeries de l’ours-hibou",
       "description": "Quatre cultistes se reposent sur des lits, sous des tentures montrant des créatures et des cérémonies sinistres. Ils portent les robes sombres et les broches du crâne fendu. Leur conversation suffit à comprendre qu’ils ne sont pas de simples voyageurs.\nIls sont hostiles aux étrangers, mais un test de Charisme (Tromperie ou Persuasion) DD 13 peut éviter le combat ; une tenue du culte donne l’Avantage. Un faux novice peut obtenir une invitation à rencontrer Narthus dans le sanctuaire, à condition de ne pas prétendre déjà le connaître. Les cultistes savent comment contourner l’ours-hibou et où mène l’escalier du fond. Leurs coffres de lit contiennent chacun 5 po et des effets personnels.",
       "tactics": "Torches. Écouter la couverture des personnages avant de faire attaquer les fidèles.",
       "objectives": "Se faire inviter auprès de Narthus.",
@@ -63,6 +66,7 @@
     {
       "id": "cdc-g7",
       "name": "G7 · La crypte de l’ancien prêtre",
+      "subcategory": "Cavernes du Chaos · G · Les galeries de l’ours-hibou",
       "description": "Un nécrophage buveur de vie (Wight Lifedrinker) repose dans un sarcophage. Cet ancien chef du culte s’est relevé après sa mort ; ouvrir sa sépulture le réveille et déclenche son attaque. Un objet magique a été enfermé avec lui.",
       "tactics": "Obscurité. Attendre l’ouverture de la sépulture.",
       "objectives": "Refermer la crypte ou vaincre son gardien.",

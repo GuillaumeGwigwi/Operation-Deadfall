@@ -4,7 +4,11 @@
 
 Activer **HotB** dans la bibliothèque MJ de La Guilde et le laisser actif pendant la partie. Importer [cavernes-du-chaos.json](cavernes-du-chaos.json) pour obtenir les 37 rencontres. L’aperçu doit afficher 37 rencontres et aucune nouvelle créature. Si des références manquent, vérifier la version de La Guilde et le bestiaire actif avant de valider.
 
-La variante [rencontres seules](variantes/rencontres-seules.json) est désormais identique au fichier principal. Pour un import par repaire, les neuf rencontres modifiées se trouvent dans les lots A, B, C, D, G et K. Les identifiants sont conservés. Une réimportation remplace les rencontres de même identifiant et conserve les anciennes fiches maison en bibliothèque.
+Les 37 rencontres se rangent dans 11 sous-catégories repliables, de « Cavernes du Chaos · A · Les kobolds » à « Cavernes du Chaos · K · Le sanctuaire du culte ». Chaque rencontre porte son classement dans le champ `subcategory`. D4 propose deux scènes distinctes, la fête et le conflit éventuel avec Vinx. Les 28 salles sans combat dédié figurent dans les notes des rencontres voisines.
+
+**Réimportation** — Les identifiants sont conservés. Réimporter le fichier remplace les rencontres correspondantes, y compris les notes et les classements personnalisés. Exporter d’abord la bibliothèque pour garder une copie des modifications faites à la main.
+
+La variante [rencontres seules](variantes/rencontres-seules.json) est identique au fichier principal. Pour importer un seul groupe, choisir le JSON correspondant dans [par repaire](variantes/par-repaire/). Si vous utilisez [l’archive](variantes/repaires-A-K.zip), décompressez-la avant de sélectionner un JSON.
 
 ## Vérification des profils
 

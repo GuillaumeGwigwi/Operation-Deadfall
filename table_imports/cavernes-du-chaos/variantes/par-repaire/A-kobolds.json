@@ -8,6 +8,7 @@
     {
       "id": "cdc-a2",
       "name": "A2 · La sentinelle kobold",
+      "subcategory": "Cavernes du Chaos · A · Les kobolds",
       "description": "Un guerrier kobold monte une garde distraite. Son attitude initiale est indifférente. Il veut surtout éviter de porter seul la responsabilité du dragonnet. Une explication pacifique, une plaisanterie ou une chanson peuvent le disposer favorablement : un test de Charisme (Persuasion, Tromperie ou Représentation) DD 10 convient selon l’approche.\nEn cas de réussite, il prévient les personnages que les « nombreuses-pattes » occupent la galerie voisine. En cas d’échec menaçant, il fuit vers ses compagnons en criant. Il n’attaque pas d’emblée un groupe qui lui parle sans le menacer.",
       "tactics": "Obscurité. La sentinelle vient au bruit de la chute. Lui laisser poser sa question.",
       "objectives": "Obtenir son avertissement sans provoquer l’alerte.",
@@ -26,6 +27,7 @@
     {
       "id": "cdc-a3",
       "name": "A3 · Le dépotoir aux mille-pattes",
+      "subcategory": "Cavernes du Chaos · A · Les kobolds",
       "description": "Deux mille-pattes géants fouillent les déchets. Ils attaquent les créatures qui entrent dans leur réduit. Les kobolds les redoutent. Si les personnages les débarrassent de cette menace, ils obtiennent un accueil favorable auprès des occupants du repaire, même si les premières paroles ont été maladroites.",
       "tactics": "Obscurité. Les deux bêtes jaillissent des détritus dès qu’on entre.",
       "objectives": "Libérer la galerie pour gagner la confiance des kobolds.",
@@ -44,6 +46,7 @@
     {
       "id": "cdc-a4",
       "name": "A4 · Les couchages en désordre",
+      "subcategory": "Cavernes du Chaos · A · Les kobolds",
       "description": "Cinq guerriers kobolds discutent devant leurs lits de paille. Ils sont indifférents, sauf si le groupe a tué leur sentinelle. L’un veut rapporter le petit dragon ; un autre soutient qu’un dragon adulte fera d’eux les maîtres du ravin. Aucun ne sait combien de temps il faudrait attendre.\nLa discussion peut renseigner les personnages : les kobolds ont vu une naine traînée vers les cavernes où l’on entend chanter. Ils ignorent son nom. Dans le bric-à-brac des couchages se trouvent 25 po et le petit trésor magique indiqué dans l’annexe des récompenses.",
       "tactics": "Obscurité. Vérifier le sort de la sentinelle avant de fixer leur attitude.",
       "objectives": "Retrouver la piste de la naine près des chants.",
@@ -62,6 +65,7 @@
     {
       "id": "cdc-a5",
       "name": "A5 · Le dragonnet dans le garde-manger",
+      "subcategory": "Cavernes du Chaos · A · Les kobolds",
       "description": "Un dragonnet de cuivre est assis entre des sacs de grains et des viandes salées. Deux guerriers kobolds lui présentent des débris brillants. Le dragonnet connaît assez son état pour savoir qu’il n’est pas chez lui, mais ne sait pas retrouver son nid. Il n’a pas encore de nom.\nUn personnage peut l’apaiser par un test de Charisme (Persuasion, Tromperie ou Représentation) DD 10. Offrir au moins 10 po donne l’Avantage au test. S’il est calmé, le dragonnet demande de l’aide pour décider s’il doit rester ou repartir. Les kobolds acceptent sa décision. Les personnages n’ont pas à lui promettre une adoption pour obtenir un renseignement.\nEn cas d’échec du test d’apaisement, ou si les personnages tentent de voler son maigre trésor, le dragonnet attaque. Il se défend également si on l’attaque ; les kobolds se tiennent à l’écart du combat. Si le dragonnet vainc tous les personnages, ceux-ci se réveillent une heure plus tard à l’extérieur de la caverne, avec 1 point de vie chacun. Son tas contient 25 po et un objet magique. Une solution pacifique peut faire du repaire un endroit où reprendre souffle, sans transformer le dragonnet en compagnon de combat automatique.",
       "tactics": "Obscurité. Les deux kobolds restent à l’écart. Attendre la tentative d’apaisement.",
       "objectives": "Calmer le petit ou quitter la grotte en vie.",

@@ -8,6 +8,7 @@
     {
       "id": "cdc-k2",
       "name": "K2 · Zurf le gardien",
+      "subcategory": "Cavernes du Chaos · K · Le sanctuaire du culte",
       "description": "Un zombie ogre se tient dans le couloir. Il s’agit de Zurf, reconnaissable par Oggdug ou par une description donnée par son frère. Il laisse passer ceux qui portent les vêtements du culte et attaque les autres.\nLes personnages peuvent tromper le gardien, le contourner ou le détruire. Si Oggdug les a accompagnés jusque-là, il reconnaît Zurf, mais n’ose pas s’en approcher.",
       "tactics": "Flammes rouges, lumière vive sauf en K1. Vérifier les habits de chaque visiteur. Oggdug reste à distance. Robe sombre et broche au crâne fendu. La robe rouge seule ne suffit pas.",
       "objectives": "Passer le gardien ou libérer Zurf de sa servitude.",
@@ -27,6 +28,7 @@
     {
       "id": "cdc-k4",
       "name": "K4 · Les morts dans l’attente",
+      "subcategory": "Cavernes du Chaos · K · Le sanctuaire du culte",
       "description": "Quatre zombies errent dans une pièce nue. Ils attaquent les vivants qui ne portent pas la tenue du culte. Lorsque la cloche sonne, ils rejoignent l’autel s’ils peuvent encore s’y rendre. Une porte bloquée ou une diversion réellement mise en place peut les retarder ; leurs renforts ne traversent pas la pierre.",
       "tactics": "Flammes rouges, lumière vive sauf en K1. Les morts ignorent les tenues du culte. Au son de la cloche, rejoindre K5 si possible.",
       "objectives": "Bloquer le passage vers l’autel ou neutraliser les morts.",
@@ -45,6 +47,7 @@
     {
       "id": "cdc-k5",
       "name": "K5 · L’autel et la cloche",
+      "subcategory": "Cavernes du Chaos · K · Le sanctuaire du culte",
       "description": "Trois autels font face à une estrade garnie de cinq sièges. Des tentures violettes pendent aux murs. Au centre de la salle, une cloche de fer noir est suspendue à un support. Narthus projette du sang sur des amas d’ossements en récitant ses litanies.\nNarthus est hostile aux personnages, même s’ils portent une tenue volée. Il peut les prendre pour des candidats venus se soumettre, mais les questionne avant de les laisser approcher. S’il est interrompu ou démasque une menace, il appelle les intrus des blasphémateurs et tente de sonner la cloche.\nLa sonnerie. Une créature à 1,50 mètre ou moins peut sonner la cloche au prix d’une action Bonus. Les quatre amas d’os de cette salle se relèvent alors en squelettes hostiles ; les zombies de la pièce voisine accourent. Les morts-vivants suivent les ordres de Narthus. Les quatre amas ne fournissent pas une réserve infinie de nouveaux squelettes à chaque sonnerie.\nLes personnages peuvent empêcher le geste, éloigner le battant avec leurs moyens, isoler les renforts ou viser l’officiant. Narthus n’obtient pas une action gratuite entre deux tours parce que le récit veut qu’il termine sa cérémonie. Son profil particulier doit être disponible au MJ avant le combat.",
       "tactics": "Flammes rouges, lumière vive sauf en K1. Au tour de Narthus, action bonus à 1,50 m de la cloche. Quatre amas en tout. Vérifier la route depuis K4. Ne faire entrer que les renforts encore disponibles.",
       "objectives": "Empêcher la sonnerie et emporter la cloche à la source des Aulnes.",
@@ -130,6 +133,7 @@
     {
       "id": "cdc-k7",
       "name": "K7 · Ivlis devant son trophée",
+      "subcategory": "Cavernes du Chaos · K · Le sanctuaire du culte",
       "description": "Dans une chambre richement meublée, Ivlis s’agenouille devant une tête de démon fixée au mur. Elle s’adresse à son trophée lorsqu’elle se croit seule. La tête ne répond pas par un pouvoir nouveau.\nIvlis tente d’abord de séduire les personnages par des promesses de puissance, de richesses et d’immortalité. Elle leur demande de se soumettre au culte et d’accepter de devenir des morts-vivants. À un Mage Rouge, elle présente son culte comme une voie qu’aucun zulkir ne lui a offerte. À un guerrier, elle promet de ne plus craindre la mort. Elle n’a aucune raison de raconter tout son passé avant qu’on puisse l’interrompre.\n« Vos maîtres vous féliciteront tant que vous leur serez utiles. Ici, vous pourriez cesser de demander leur permission. »\nCes paroles ouvrent une décision, pas une soumission automatique. Si les personnages refusent ou attaquent, Ivlis combat. Lorsque ses points de vie tombent à 15 ou moins, elle tente de fuir par la porte secrète pour reconstituer son culte ailleurs. Si elle s’échappe, elle emporte ce qu’elle peut réellement atteindre ; elle ne récupère pas la cloche à distance.",
       "tactics": "Flammes rouges, lumière vive sauf en K1. Proposer le marché avant l’initiative. À 15 PV ou moins, Ivlis cherche la sortie secrète.",
       "objectives": "Empêcher sa fuite ou récupérer le brouillon pour Yelena.",

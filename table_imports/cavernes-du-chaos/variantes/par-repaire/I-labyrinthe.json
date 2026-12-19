@@ -8,6 +8,7 @@
     {
       "id": "cdc-i2",
       "name": "I2 · Les striges endormies",
+      "subcategory": "Cavernes du Chaos · I · Le labyrinthe",
       "description": "Trois striges pendent au plafond parmi les dépouilles desséchées de petits animaux. Elles s’éveillent sous une lumière vive ou au moindre bruit dépassant un murmure. Les personnages peuvent voir la faible lueur des scarabées voisins sans que celle-ci réveille les parasites.",
       "tactics": "Obscurité, sauf lueur des scarabées. Réveiller les parasites au bruit ou à la lumière vive.",
       "objectives": "Passer en chuchotant vers la lueur de I3.",
@@ -26,6 +27,7 @@
     {
       "id": "cdc-i3",
       "name": "I3 · Les scarabées lumineux",
+      "subcategory": "Cavernes du Chaos · I · Le labyrinthe",
       "description": "Deux scarabées de feu géants cherchent des larves au pied de vieux murs. Ils sont indifférents et se défendent si on les attaque. Un test de Sagesse (Dressage) DD 12 permet de gagner la confiance de l’un d’eux ; agiter une lumière donne l’Avantage. Un scarabée favorable suit le personnage dans ces galeries et éclaire les lieux. Sa lumière lui donne l’Avantage pour remarquer les portes secrètes, comme dans l’aventure d’origine. Il ne quitte pas ce domaine.\nLa porte vers le repaire des gobelours et celle qui donne sur la cache du labyrinthe se découvrent par une recherche et un test de Sagesse (Perception) DD 15, si aucune autre approche ne les a déjà révélées.",
       "tactics": "Obscurité, sauf lueur des scarabées. Ils se défendent seulement en cas d’agression.",
       "objectives": "Gagner un guide lumineux pour découvrir les passages.",
@@ -44,6 +46,7 @@
     {
       "id": "cdc-i4",
       "name": "I4 · Le labyrinthe de terre et de brique",
+      "subcategory": "Cavernes du Chaos · I · Le labyrinthe",
       "description": "Le minotaure rôde entre des piliers épais. Les marques de cornes et les traces de sabots permettent de suivre ses déplacements. Il attaque à vue et ne répond pas aux supplications. Une diversion, une fuite ou un contournement peuvent néanmoins réussir ; la victoire n’exige pas forcément de le tuer.",
       "tactics": "Obscurité, sauf lueur des scarabées. Suivre les traces entre les piliers. Le minotaure charge à vue.",
       "objectives": "Le détourner pour accéder à la cache.",

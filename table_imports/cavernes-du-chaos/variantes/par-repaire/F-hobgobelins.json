@@ -8,6 +8,7 @@
     {
       "id": "cdc-f1",
       "name": "F1 · La barricade et le bluff",
+      "subcategory": "Cavernes du Chaos · F · Les hobgobelins",
       "description": "Une sentinelle se tient derrière deux barricades de lances. Elle somme les visiteurs de décliner leur intention et invoque les trente guerriers de sa garnison. Un test de Sagesse (Intuition) DD 13 révèle son bluff. Un test de Charisme (Persuasion) DD 14 peut la rendre indifférente ; avoir décelé son mensonge donne l’Avantage. Elle prévient alors le groupe de l’arrivée du cube, sans lui ouvrir librement le poste.\nUne barricade constitue un terrain difficile et inflige 1d6 dégâts perforants à une créature qui la traverse. Elle procure un abri partiel. Elle possède une CA de 15, 4 points de vie et l’immunité aux dégâts de poison et psychiques. Si la sentinelle est débordée, elle sonne du cor et se replie vers le dortoir.",
       "tactics": "Obscurité. Tenir les barricades. Si la défense cède, sonner du cor puis se replier en F4.",
       "objectives": "Déceler le bluff et obtenir un avertissement.",
@@ -26,6 +27,7 @@
     {
       "id": "cdc-f2",
       "name": "F2 · Le circuit du cube",
+      "subcategory": "Cavernes du Chaos · F · Les hobgobelins",
       "description": "Un cube gélatineux parcourt les galeries dans le sens inverse des aiguilles d’une montre. Il accomplit un tour en une minute environ et s’écarte parfois vers le passage des gobelins. Les barricades le maintiennent hors des pièces habitées. Une troupe attentive peut l’attirer vers l’entrée et refermer la porte derrière lui.\nLe cube n’est pas dressé au point de reconnaître des alliés. Il menace toute créature qu’il peut engloutir, y compris les hobgobelins imprudents.",
       "tactics": "Obscurité. Faire avancer le cube à contresens des aiguilles d’une montre, y compris vers les soldats.",
       "objectives": "Le détourner ou s’abriter derrière une barricade.",
@@ -44,6 +46,7 @@
     {
       "id": "cdc-f4",
       "name": "F4 · Le dernier coffre",
+      "subcategory": "Cavernes du Chaos · F · Les hobgobelins",
       "description": "Un hobgobelin défend un coffre près de douze couchettes, dont quatre seulement ont servi récemment. Si le cor a retenti, les deux archers le rejoignent. Il refuse de livrer les derniers biens de sa compagnie et combat les intrus qui tentent de les prendre.\nLe coffre contient des fourrures valant 75 po, 20 po et un objet magique. Un accord conclu avec la sentinelle peut éviter d’arriver ici comme des assaillants ; il ne transforme pas le gardien en hôte généreux.",
       "tactics": "Obscurité. Au cor, déplacer les archers de F5. Conserver les PV de la sentinelle si elle se replie ici. Ne faire entrer que les renforts encore disponibles.",
       "objectives": "Passer sans dépouiller la compagnie ou prendre le coffre.",
@@ -89,6 +92,7 @@
     {
       "id": "cdc-f5",
       "name": "F5 · La salle d’exercice",
+      "subcategory": "Cavernes du Chaos · F · Les hobgobelins",
       "description": "Deux hobgobelins tirent sur des cibles de paille. S’ils n’ont pas été avertis d’une trêve et n’ont pas rejoint le dortoir, ils attaquent les intrus. Le râtelier vidé montre les pertes de la compagnie. Une conversation peut apprendre que des cultistes tentent parfois de recruter des guerriers pour « la vie d’après », proposition qu’ils méprisent.",
       "tactics": "Obscurité. Jouer seulement si les archers sont encore ici et ignorent la trêve.",
       "objectives": "Obtenir la piste des recruteurs du culte.",

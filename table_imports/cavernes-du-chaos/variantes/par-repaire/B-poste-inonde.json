@@ -8,6 +8,7 @@
     {
       "id": "cdc-b2",
       "name": "B2 · Le guetteur de vapeur",
+      "subcategory": "Cavernes du Chaos · B · Le poste inondé",
       "description": "Le méphite est indifférent et s’ennuie. Il siffle pour attirer un visage près de la fente, puis souffle une vapeur inoffensive en riant. Si on le rejoint par l’intérieur, il feint la bonne volonté et propose de montrer « les trésors des anciens soldats » dans le dortoir occupé par les kuo-toa. Il espère assister à une bagarre.",
       "tactics": "Obscurité. Le guetteur tente de conduire les visiteurs en B6.",
       "objectives": "Éviter de se faire attirer au dortoir.",
@@ -26,6 +27,7 @@
     {
       "id": "cdc-b5",
       "name": "B5 · Le bassin chaud",
+      "subcategory": "Cavernes du Chaos · B · Le poste inondé",
       "description": "Un méphite poursuit une grenouille au-dessus d’une nappe d’eau tiède profonde d’une trentaine de centimètres. Le bassin est un terrain difficile. Le méphite reste indifférent tant que personne ne gâche son jeu ; s’il se bat, les méphites des postes voisins le rejoignent.",
       "tactics": "Obscurité. Faire entrer les autres méphites seulement si le jeu dégénère. Ne faire entrer que les renforts encore disponibles.",
       "objectives": "Traverser le bassin sans interrompre la chasse à la grenouille.",
@@ -71,6 +73,7 @@
     {
       "id": "cdc-b6",
       "name": "B6 · L’ancien dortoir",
+      "subcategory": "Cavernes du Chaos · B · Le poste inondé",
       "description": "Deux maraudeurs kuo-toa gravent des signes sur les murs. Hostiles, ils cherchent à maîtriser les intrus pour les enfermer, puis se disputent déjà ce qu’ils en feront. Les méphites leur apportent parfois des visiteurs sans que les deux groupes soient de véritables alliés.",
       "tactics": "Obscurité. Les maraudeurs veulent des captifs. Les méphites observent.",
       "objectives": "Éviter la capture ou organiser une évasion depuis B3.",
@@ -89,6 +92,7 @@
     {
       "id": "cdc-b7",
       "name": "B7 · La fontaine rompue",
+      "subcategory": "Cavernes du Chaos · B · Le poste inondé",
       "description": "La source jaillit d’une fontaine brisée et coule vers le bassin. Le troisième méphite écoute le bruit de l’eau. Il attaque s’il est rudement dérangé et appelle alors les autres. Les personnages peuvent aussi l’observer, passer discrètement ou profiter d’une diversion.",
       "tactics": "Obscurité. Un dérangement brutal provoque son appel. Ne faire entrer que les renforts encore disponibles.",
       "objectives": "Passer à la faveur du bruit de l’eau.",
@@ -134,6 +138,7 @@
     {
       "id": "cdc-b8",
       "name": "B8 · Les coffres de la réserve",
+      "subcategory": "Cavernes du Chaos · B · Le poste inondé",
       "description": "Une porte fermée mais non verrouillée donne sur deux coffres. L’un est une mimique, qui attaque lorsqu’une créature s’approche à 1,50 mètre. Le véritable coffre contient 150 po et un objet magique.",
       "tactics": "Obscurité. Attendre qu’un explorateur soit à portée du faux coffre.",
       "objectives": "Identifier le véritable coffre.",

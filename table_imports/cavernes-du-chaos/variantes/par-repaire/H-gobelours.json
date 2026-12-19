@@ -8,6 +8,7 @@
     {
       "id": "cdc-h2",
       "name": "H2 · La table de guerre",
+      "subcategory": "Cavernes du Chaos · H · Les gobelours",
       "description": "Deux gobelours se penchent sur un plan grossier du hameau. L’un veut se glisser dans les enclos et ouvrir les portes ; l’autre veut une attaque de face avec Oggdug. Des marques entourent le grenier et les logements des gardes. Ce dessin permet d’avertir Yelena de cibles concrètes.\nLes deux combattants sont hostiles et répondent à une intrusion découverte par la violence. Ils ne connaissent ni le pouvoir exact de la cloche ni un projet de conquête de Thay. Si l’un s’échappe, il cherche ses compagnons dans ce repaire.",
       "tactics": "Obscurité. Laisser entendre la dispute avant la charge. Un fuyard cherche le chef.",
       "objectives": "Rapporter le plan du raid à Yelena.",
@@ -26,6 +27,7 @@
     {
       "id": "cdc-h3",
       "name": "H3 · L’escalier au rondin",
+      "subcategory": "Cavernes du Chaos · H · Les gobelours",
       "description": "Deux guerriers gobelins gardent un escalier. Un rondin de 3 mètres de long est retenu au sommet. À la détection d’un intrus au sud, lancez l’initiative. À leur tour, les gobelins tentent de gagner le sommet. Une créature à 1,50 mètre ou moins du rondin immobile peut le pousser dans l’escalier au prix d’une action. Toutes les créatures sur sa trajectoire effectuent un jet de sauvegarde de Dextérité DD 13. Un échec inflige 2d6 dégâts contondants et renverse la créature ; une réussite réduit les dégâts de moitié sans la renverser.\nLe dispositif est visible avant son déclenchement. Les personnages peuvent arrêter les gardes, éviter l’axe ou employer leurs propres moyens pour immobiliser le bois.",
       "tactics": "Obscurité. Courir au sommet. Une seule action de rondin pour toute la scène.",
       "objectives": "Sortir de l’axe ou empêcher la poussée.",
@@ -45,6 +47,7 @@
     {
       "id": "cdc-h5",
       "name": "H5 · Le chef et ses deux souffre-douleur",
+      "subcategory": "Cavernes du Chaos · H · Les gobelours",
       "description": "Le troisième gobelours réprimande Gargle et Yams, deux guerriers gobelins qui se sont endormis. Il leur ordonne d’attaquer les personnages et les rejoint. Les deux subalternes sont indifférents et ne l’aiment pas.\nUn personnage peut les convaincre qu’ils n’ont rien à gagner à mourir pour lui : test de Charisme (Tromperie ou Persuasion) DD 10, ou Charisme (Intimidation) DD 11. Le test s’effectue avec l’Avantage si le chef est déjà vaincu. Si leur attitude devient favorable, une offre d’au moins 2 po peut les décider à aider contre les autres gobelours et à révéler la porte secrète. Ils ignorent ce qui vit de l’autre côté.\nLa porte se découvre également par un test de Sagesse (Perception) DD 15 lors d’une recherche. Elle mène aux galeries du minotaure. Dans les fourrures se trouvent 25 po et un objet magique.",
       "tactics": "Obscurité. Le chef envoie Gargle et Yams au contact. Leur laisser le temps de changer de camp.",
       "objectives": "Briser l’autorité du chef et trouver la porte du labyrinthe.",

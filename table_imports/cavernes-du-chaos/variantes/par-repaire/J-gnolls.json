@@ -8,6 +8,7 @@
     {
       "id": "cdc-j3",
       "name": "J3 · La chapelle vide",
+      "subcategory": "Cavernes du Chaos · J · Les gnolls",
       "description": "Deux gnolls examinent les murs. Ils attaquent les intrus et attirent les deux autres. Si les personnages ne laissent qu’un survivant, celui-ci peut se rendre. Un test de Charisme (Intimidation) DD 13 lui fait révéler ce qu’il cherchait : « un trésor dans la bouche du rieur ». S’il prend la fuite sans parler, les lieux permettent toujours de découvrir l’illusion.",
       "tactics": "Obscurité. Les gnolls de J4 accourent. Décompter les pertes sur quatre au total. Ne faire entrer que les renforts encore disponibles.",
       "objectives": "Interroger le dernier survivant sur le diable rieur.",
@@ -40,6 +41,7 @@
     {
       "id": "cdc-j4",
       "name": "J4 · Le diable qui rit",
+      "subcategory": "Cavernes du Chaos · J · Les gnolls",
       "description": "Une mosaïque noire et rouge montre un diable au-dessus d’une estrade. Deux gnolls se trouvent ici s’ils n’ont pas rejoint le combat voisin. Le visage est un mur illusoire : le toucher révèle immédiatement qu’il n’a aucune substance. Un test d’Intelligence (Investigation) DD 15 peut aussi identifier l’illusion.",
       "tactics": "Obscurité. Uniquement si les deux fouilleurs sont encore ici.",
       "objectives": "Traverser le visage illusoire.",
@@ -58,6 +60,7 @@
     {
       "id": "cdc-j5",
       "name": "J5 · La crypte cachée",
+      "subcategory": "Cavernes du Chaos · J · Les gnolls",
       "description": "Quatre sarcophages entourent un coffre. Chacun contient un zombie, ancien explorateur animé par le magicien qui protégeait ce trésor. Toucher le coffre ou un sarcophage réveille les gardiens. Les restes d’un voleur portent 15 po et une pierre valant 100 po ; le coffre contient un objet magique.\nLes fresques démoniaques et les morts-vivants témoignent de la longue histoire du lieu.",
       "tactics": "Obscurité. Attendre le premier contact avec un sarcophage ou le coffre.",
       "objectives": "Accéder au trésor de la crypte.",

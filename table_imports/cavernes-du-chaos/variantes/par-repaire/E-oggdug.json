@@ -8,6 +8,7 @@
     {
       "id": "cdc-e2",
       "name": "E2 · Le mercenaire sur ses fourrures",
+      "subcategory": "Cavernes du Chaos · E · Oggdug et Dent-de-Braise",
       "description": "Un ogre est allongé sur des peaux d’ours et se cure les dents avec une épée rouillée. Son premier accueil est hostile : il exige un paiement ou ordonne aux intrus de partir. Un personnage peut l’amuser, le tromper ou l’apaiser par un test de Charisme approprié DD 10. En cas d’échec ou de tentative pour réduire son prix, il attaque. En cas de violence, Oggdug appelle Dent-de-Braise lorsqu’il perd la moitié de ses points de vie.\nEngager Oggdug. Il réclame 25 po aux nouveaux clients pour un combat, puis 50 po pour chaque engagement suivant. Le dragon reçoit la moitié de ses gains. L’ogre accepte de combattre dans le ravin, sauf près de l’ours-hibou et dans le sanctuaire. Il ne devient pas une recrue permanente du groupe.\nSon frère. Si on lui demande pourquoi, Oggdug cesse de fanfaronner. Zurf, son frère aîné, a été tué par l’ours-hibou. Les cultistes ont emporté les restes et les ont relevés. Oggdug a vu son frère garder leur couloir ; il ne veut plus le revoir ainsi. Il peut indiquer l’entrée du sanctuaire sans demander aux personnages de venger Zurf. S’ils proposent de mettre fin à cette servitude, cela lui donne une raison personnelle de leur parler, mais ne supprime pas sa peur.\nSous les peaux sont cachés 60 po, du fromage et de l’eau-de-vie. Oggdug défend ces modestes richesses si quelqu’un essaie de les prendre.",
       "tactics": "Lumière faible le jour, obscurité la nuit. À mi-vie, appeler Dent-de-Braise si le dragonnet peut intervenir. Ne faire entrer que les renforts encore disponibles.",
       "objectives": "Recruter l’ogre, obtenir la piste de Zurf ou se dégager.",
@@ -42,6 +43,7 @@
     {
       "id": "cdc-e3",
       "name": "E3 · Le perchoir du dragonnet",
+      "subcategory": "Cavernes du Chaos · E · Oggdug et Dent-de-Braise",
       "description": "Dent-de-Braise, dragonnet rouge, domine la pièce depuis une corniche haute de 3 mètres. Il réclame 10 po par personnage pour ne pas les brûler. Un test de Charisme (Persuasion) DD 13 peut éviter ce tribut ; flatter sa grandeur donne l’Avantage. Un paiement ou une réussite lui fait ordonner aux personnages de quitter la caverne tant qu’ils le peuvent : ils peuvent repartir sans combat, pas explorer librement son antre. En cas d’échec du test ou s’ils refusent de partir, il attaque.\nS’il est combattu, Oggdug vient voir ce qui se passe. Selon la relation nouée auparavant, l’ogre peut défendre son associé ou profiter du conflit pour se débarrasser d’un partenaire trop exigeant. Le trésor du dragon comprend 50 po et un objet magique parmi des armes et provisions abîmées. La porte secrète vers les gobelins est trop étroite pour l’ogre et donne sur le territoire de l’araignée.",
       "tactics": "Lumière faible le jour, obscurité la nuit. Le dragon réclame son tribut depuis la corniche. Décider du camp d’Oggdug avant de l’ajouter. Ne faire entrer que les renforts encore disponibles.",
       "objectives": "Obtenir le droit de repartir ou vaincre le dragonnet.",
