@@ -37,10 +37,10 @@
       "tactics": "Torches, lumière vive. Uniquement si le groupe refuse de rendre la tenture. Vinx est normalement une alliée.",
       "objectives": "Restituer l’héritage et éviter le duel.",
       "events": "",
-      "gmNotes": "Adaptation — Vinx (base La Guilde — Éclaireur).\nD2 · Vinx dans l’impasse — La naine est ligotée près de vieux tonneaux. La libérer demande une action et aucun test. Elle est soulagée de reconnaître que Yelena a envoyé du secours, mais sa colère revient dès qu’on évoque la tenture volée. Vinx sait que la tenture se trouve dans la chambre de la cheffe.\nVinx peut raconter ce qu’elle a vu : des gobelours ont demandé des lances et parlé d’une attaque prochaine ; l’un voulait engager l’ogre ; des silhouettes en robes sombres traversent parfois le ravin sans être inquiétées par les pillards. Elle ne sait pas ce qu’elles font dans le sanctuaire. Si le groupe souhaite poursuivre, elle peut l’accompagner et montrer les entrées qu’elle a reconnues ; si les joueurs préfèrent la ramener, elle peut accepter de récupérer plus tard son bien familial.\nAvant sa capture, elle a caché un objet magique dans un tonneau. Si les personnages l’aident à retrouver la tenture, elle leur remet ce bien en remerciement.",
+      "gmNotes": "D2 · Vinx dans l’impasse — La naine est ligotée près de vieux tonneaux. La libérer demande une action et aucun test. Elle est soulagée de reconnaître que Yelena a envoyé du secours, mais sa colère revient dès qu’on évoque la tenture volée. Vinx sait que la tenture se trouve dans la chambre de la cheffe.\nVinx peut raconter ce qu’elle a vu : des gobelours ont demandé des lances et parlé d’une attaque prochaine ; l’un voulait engager l’ogre ; des silhouettes en robes sombres traversent parfois le ravin sans être inquiétées par les pillards. Elle ne sait pas ce qu’elles font dans le sanctuaire. Si le groupe souhaite poursuivre, elle peut l’accompagner et montrer les entrées qu’elle a reconnues ; si les joueurs préfèrent la ramener, elle peut accepter de récupérer plus tard son bien familial.\nAvant sa capture, elle a caché un objet magique dans un tonneau. Si les personnages l’aident à retrouver la tenture, elle leur remet ce bien en remerciement.",
       "groups": [
         {
-          "templateId": "eclaireur",
+          "templateId": "hotb-vinx",
           "count": 1,
           "hpMode": "template",
           "playerName": "Vinx",

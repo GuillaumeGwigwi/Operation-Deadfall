@@ -12,10 +12,10 @@
       "tactics": "Obscurité. Révéler les vases à 1,50 m, dans le terrain difficile.",
       "objectives": "Récupérer la coupe ou renoncer à la plongée.",
       "events": "",
-      "gmNotes": "Adaptation — Vase grise du bassin (base La Guilde — Vase grise).\nG1 · Les os de l’entrée — Des os rongés se mêlent aux restes d’animaux, de monstres et de voyageurs. Les traces de bec permettent de comprendre que le responsable n’est pas une bande de pillards.",
+      "gmNotes": "G1 · Les os de l’entrée — Des os rongés se mêlent aux restes d’animaux, de monstres et de voyageurs. Les traces de bec permettent de comprendre que le responsable n’est pas une bande de pillards.",
       "groups": [
         {
-          "templateId": "vase-grise",
+          "templateId": "hotb-gray-ooze-glob",
           "count": 2,
           "hpMode": "template",
           "playerName": "Masse grisâtre",
@@ -67,10 +67,10 @@
       "tactics": "Obscurité. Attendre l’ouverture de la sépulture.",
       "objectives": "Refermer la crypte ou vaincre son gardien.",
       "events": "",
-      "gmNotes": "Adaptation — Nécrophage buveur de vie (base La Guilde — Nécrophage).",
+      "gmNotes": "",
       "groups": [
         {
-          "templateId": "necrophage",
+          "templateId": "hotb-wight-lifedrinker",
           "count": 1,
           "hpMode": "template",
           "playerName": "Ancien prêtre",

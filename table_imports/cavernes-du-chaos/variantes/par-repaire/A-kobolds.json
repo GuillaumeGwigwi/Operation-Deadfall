@@ -3,61 +3,7 @@
   "version": 1,
   "kind": "encounter",
   "credit": "Ce contenu reprend des éléments du System Reference Document 5.2 (« SRD 5.2 ») de Wizards of the Coast LLC, disponible sur https://www.dndbeyond.com/srd, sous licence Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode). Traduction et adaptation françaises : La Guilde. Adaptation pour Gauros. Les noms de scène et les règles de décor figurent dans les rencontres.",
-  "creatures": [
-    {
-      "id": "cdc-mille",
-      "name": "Mille-pattes géant",
-      "type": "Bête",
-      "size": "P",
-      "cr": "1/4",
-      "ac": 13,
-      "hp": 4,
-      "hpFormula": "1d6+1",
-      "speed": "9 m, escalade 9 m",
-      "abilities": {
-        "str": 5,
-        "dex": 14,
-        "con": 12,
-        "int": 1,
-        "wis": 7,
-        "cha": 3
-      },
-      "senses": "Vision aveugle 9 m",
-      "languages": "—",
-      "actions": [
-        {
-          "id": "crocs",
-          "name": "Morsure",
-          "category": "action",
-          "resolution": "attack",
-          "attackBonus": 4,
-          "melee": true,
-          "damage": [
-            {
-              "dice": "1d4+2",
-              "type": "perforant"
-            }
-          ],
-          "range": "1,5 m",
-          "onHit": {
-            "save": {
-              "ability": "con",
-              "dc": 11,
-              "onSuccess": "none"
-            },
-            "damage": [
-              {
-                "dice": "2d6",
-                "type": "poison"
-              }
-            ]
-          }
-        }
-      ],
-      "initBonus": 2,
-      "gmNotes": "Profil maison pour Gauros. Valeurs proposées, à ajuster selon la table."
-    }
-  ],
+  "creatures": [],
   "encounters": [
     {
       "id": "cdc-a2",
@@ -84,10 +30,10 @@
       "tactics": "Obscurité. Les deux bêtes jaillissent des détritus dès qu’on entre.",
       "objectives": "Libérer la galerie pour gagner la confiance des kobolds.",
       "events": "",
-      "gmNotes": "Adaptation — Mille-pattes géant (profil maison).",
+      "gmNotes": "",
       "groups": [
         {
-          "templateId": "cdc-mille",
+          "templateId": "hotb-giant-centipede",
           "count": 2,
           "hpMode": "template",
           "playerName": "Mille-pattes géant"
