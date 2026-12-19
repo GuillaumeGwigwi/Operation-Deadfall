@@ -169,7 +169,7 @@ Dans G, seuls les logements des cultistes sont éclairés. Des appliques à flam
 
 ## Repos, alertes et retraites
 
-**Sur la piste.** Compter aussi deux heures pour rentrer, sauf moyen de transport plus rapide. Envoyer un témoin ou transmettre un message permet de prévenir Yelena en poursuivant l’exploration. Un repos fait avancer l’heure. Les kobolds reconnaissants offrent un abri. Pour une nuit tranquille, le pont est plus sûr.
+**Sur la piste.** Compter aussi deux heures pour rentrer, sauf moyen de transport plus rapide. Envoyer un témoin ou transmettre un message permet de prévenir Yelena en poursuivant l’exploration. Un repos fait avancer l’heure. Les kobolds reconnaissants peuvent offrir un abri pour la nuit. Les aventuriers peuvent également regagner Pont-des-Aulnes, où Yelena leur offre le gîte et le couvert. Ce retour leur permet de prévenir les habitants et de participer à la défense du hameau si nécessaire.
 
 **Dans le ravin.** Les renforts se déplacent par les voies praticables. Une fuite peut donner l’alerte dans le repaire voisin. Si un garde est en mission, barrer son nom dans sa salle jusqu’à son retour. Si les deux lieutenants ont disparu ou si la bourse manque, personne ne va engager l’ogre.
 
