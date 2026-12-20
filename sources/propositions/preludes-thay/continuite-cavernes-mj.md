@@ -2,7 +2,7 @@
 
 ## Avant le lavoir, p. 4
 
-Azkar Vyr et le fils de Varek et Dorna se connaissent de loin. Ils sont tous deux membres des Neuf Plumes, appelées aussi la Neuvième Plume dans les carnets. Chacun ignore que l’autre est membre et qu’il a reçu le même objectif. Le nom du goliath reste au choix du joueur. L’accroche personnelle du troisième PJ reste ouverte.
+Azkar Vyr et le fils de Varek et Dorna se connaissent de loin. Le goliath est membre des Neuf Plumes. Azkar travaille pour elles par l’intermédiaire de l’enchanteresse, sans connaître leur nom ni leur organisation. Chacun ignore que l’autre travaille pour les mêmes commanditaires et a reçu le même objectif. Au pont, ne pas nommer les Plumes devant Azkar. Le nom du goliath reste au choix du joueur. L’accroche personnelle du troisième PJ reste ouverte.
 
 Transmettre uniquement la réplique concernée. Les lieux de remise sont des choix de mise en scène modifiables. Si l’un des contacts se déplace, reporter son nouveau rendez-vous p. 41.
 
