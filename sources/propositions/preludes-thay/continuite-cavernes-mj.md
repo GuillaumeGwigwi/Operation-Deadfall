@@ -2,7 +2,7 @@
 
 ## Avant le lavoir, p. 4
 
-Azkar Vyr et le fils de Varek et Dorna se connaissent de loin. Le goliath est membre des Neuf Plumes. Azkar travaille pour elles par l’intermédiaire de l’enchanteresse, sans connaître leur nom ni leur organisation. Chacun ignore que l’autre travaille pour les mêmes commanditaires et a reçu le même objectif. Au pont, ne pas nommer les Plumes devant Azkar. Le nom du goliath reste au choix du joueur. L’accroche personnelle du troisième PJ reste ouverte.
+Azkar Vyr et le fils de Varek et Dorna se connaissent de loin. Le goliath est membre des Neuf Plumes. Azkar travaille pour elles par l’intermédiaire de l’enchanteresse, sans connaître leur nom ni leur organisation. Le fils de Mara et d’Olek a reçu la lettre du Raton, un autre relais des Neuf Plumes. Les trois personnages ignorent qu’ils ont les mêmes commanditaires et le même objectif. Ne pas nommer les Plumes devant Azkar ou le jeune explorateur. Les noms du goliath et de l’explorateur restent au choix des joueurs.
 
 Transmettre uniquement la réplique concernée. Les lieux de remise sont des choix de mise en scène modifiables. Si l’un des contacts se déplace, reporter son nouveau rendez-vous p. 41.
 
@@ -17,6 +17,12 @@ Lui indiquer le chemin de Pont-des-Aulnes. L’ordre ne révèle rien sur le Pot
 > Les plaintes des convoyeurs remontent toutes au même endroit. Un artefact provoque ce tumulte. Identifie-le, récupère-le intact. Je prendrai livraison à l’ancien pesage, sur cette rive.
 
 Laisser partir le contact avant d’ouvrir la scène commune. Yelena demande des nouvelles de Vinx. Son offre donne à tout le groupe une raison d’enquêter.
+
+### Pour le fils des intendants, avant le lavoir
+
+La lettre du Raton (p. 10 de *La petite porte*) remplace l’accroche ouverte de la p. 4 des *Cavernes*. Elle lui demande de rencontrer Yelena Voss à Pont-des-Aulnes le 12 Mirtul au matin, sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar, au réceptionniste du 7, ruelle des Trois-Dés, et demander un reçu au nom du Raton.
+
+Au dénouement, ajouter cette troisième destination aux deux remises locales de la p. 41. Si l’objet part pour Eltabbar, distinguer son départ du village de sa livraison au comptoir. Un reçu du fort ou de l’ancien pesage ne prouve pas une remise au Raton.
 
 ## Pendant la partie
 
@@ -38,6 +44,6 @@ Le plan de Pont-des-Aulnes se trouve p. 5. Les repères renvoient aux scènes. L
 
 ## À conserver pour la campagne
 
-Noter séparément les deux comptes rendus, les confidences volontaires, le sort des enfants de Rada, celui de Vinx et les personnes ayant lu le brouillon. Une demande de protection ne prouve aucune réponse de Szass Tam. En 1491, Orso raconte son propre souvenir. En 1501, reprendre les noms retenus et les rencontres effectivement jouées. Distinguer les morts du sanctuaire des victimes du Malefice Mortum.
+Noter séparément les trois comptes rendus, les confidences volontaires, le sort des enfants de Rada, celui de Vinx et les personnes ayant lu le brouillon. Une demande de protection ne prouve aucune réponse de Szass Tam. En 1491, Orso raconte son propre souvenir. En 1501, reprendre les noms retenus et les rencontres effectivement jouées. Distinguer les morts du sanctuaire des victimes du Malefice Mortum.
 
-Les carnets [d’Azkar](carnet-azkar-mj.md) et [du goliath](carnet-goliath-mj.md) fixent les antécédents. La [relecture initiale](critique-narrative-cavernes-mj.md) porte sur la version antérieure. Le hameau, la famille de Rada, les modalités des ordres et le calendrier du raid relèvent de cette adaptation.
+Les carnets [d’Azkar](carnet-azkar-mj.md), [du goliath](carnet-goliath-mj.md) et [du fils des intendants](carnet-petite-porte-mj.md) fixent les antécédents. La [relecture initiale](critique-narrative-cavernes-mj.md) porte sur la version antérieure. Le hameau, la famille de Rada, les modalités des ordres et le calendrier du raid relèvent de cette adaptation.
