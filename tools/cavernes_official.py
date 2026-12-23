@@ -22,7 +22,7 @@ NAMES = dict(zip('RABCDEFGHIJK', [
 PAGES = [(4,0),(15,0),(24,315),(30,0),(39,0),(47,0),(53,400),(59,0),(70,0),
          (85,490),(90,225),(109,0),(129,0),(142,490),(150,0),(160,0),
          (166,0),(181,293),(200,0),(218,335),(232,0),(245,0),
-         (260,420),(269,0),(280,300),(293,0),(307,0)]
+         (260,420),(269,0),(280,300),(293,0),(307,0),(316,0),(319,0),(326,0)]
 PORTRAITS = {39:42,109:121,129:136,150:155,160:161,269:270}
 SCENES = {24:2,53:54,85:86,90:105,142:143,181:193,218:228,260:261,280:282}
 # Choix du bord par illustration, indépendant des déplacements de pages.
@@ -100,7 +100,7 @@ def village(number, headings):
       <div class="map" role="button" tabindex="0" aria-label="Agrandir le plan de Pont-des-Aulnes">{''.join(images)}</div>
       <div class="legend"><h5>Marches de Gauros</h5><h2><a href="#{headings[24][0]}">Pont-des-Aulnes</a></h2>
       <div class="versions">{''.join(controls)}</div>
-      <p>Du pont, comptez une heure à pied jusqu’à la source et deux jusqu’au ravin.</p>
+      <p><a href="#{headings[316][0]}"><strong>Habitants (p. {headings[316][1]})</strong></a> · Du pont, comptez une heure à pied jusqu’à la source et deux jusqu’au ravin.</p>
       <p><a href="#{headings[59][0]}"><strong>Raid du 13 Mirtul.</strong></a> Le trait plein indique l’assaut avec Oggdug. Les pointillés montrent la diversion et le vol sans lui.</p>
       <a class="save" download>Télécharger le plan</a></div>
       <table><thead><tr><th>Nº</th><th>Lieu</th><th>Page</th></tr></thead><tbody>{''.join(rows)}</tbody></table>
@@ -113,7 +113,7 @@ def build(target):
     spec = next(s for s in result['specs'] if s['id']=='cavernes')
     images = BeautifulSoup(spec['html'],'html.parser').select('img')
     blocks = [BeautifulSoup(b,'html.parser').find() for b in documents(spec)[0]['blocks']]
-    if len(blocks)!=316 or [i for i,b in enumerate(blocks) if b.img]!=sorted([*PORTRAITS.values(),*SCENES.values()]):
+    if len(blocks)!=333 or [i for i,b in enumerate(blocks) if b.img]!=sorted([*PORTRAITS.values(),*SCENES.values()]):
         raise ValueError('Revoir les sauts de page du manuscrit')
     art = dict(zip(sorted([*PORTRAITS.values(),*SCENES.values()]),images,strict=True))
     def picture(i):
@@ -162,7 +162,7 @@ def build(target):
         body = ''.join(content)
         if start in (59, 307):
             bottom = footer(n, 'Plan du raid', 'plan-hameau-raid')
-        elif start in (4, 15, 24, 30, 39, 47, 280, 293):
+        elif start in (4, 15, 24, 30, 39, 47, 280, 293, 316, 319, 326):
             bottom = footer(n, 'Plan du hameau', 'plan-hameau')
         else:
             bottom = footer(n, 'Plans')

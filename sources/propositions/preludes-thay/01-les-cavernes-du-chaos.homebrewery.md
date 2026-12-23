@@ -704,3 +704,74 @@ Par exemple, Vinx garde une potion de soins pour son sauveteur. Le nain de C6 pe
 **Si personne ne les arrête.** Les pillards emportent les semences et s’enfuient à la première résistance sérieuse. Les gardes restent auprès des familles. Si elles n’ont pas été prévenues, des habitants sont blessés près des enclos. Les traces de la charrette remontent jusqu’à H. Le grain reste récupérable jusqu’au lendemain midi, quand le chef partage le butin.
 
 **Profils à préparer.** Dans le bestiaire *Heroes of the Borderlands*, repérer notamment Vinx, Narthus et Ivlis. Pour l’assaut, préparer les guerriers gobelours, les guerriers gobelins et l’ogre. Pour le rite, prévoir aussi les quatre squelettes, les quatre zombies et le zombie ogre si le passage de K2 reste ouvert. Utiliser les plans de Marc Moureau pour les positions initiales. Les déplacements et accords conclus depuis l’arrivée du groupe priment sur les pions imprimés.
+
+## Les gens de Pont-des-Aulnes
+
+Le 12 au matin, **Tovan, Nela et Vinx manquent à l’appel**. Leurs proches ignorent ce qu’ils sont devenus. Les numéros renvoient au [plan du hameau](#plan-hameau). Voir aussi [le pont et le lavoir](#p44) et [les préparatifs du raid](#p45).
+
+| Personnage | Caractère et façon de parler | En jeu · repères du MJ |
+|:--|:--|:--|
+| **Rada** · lavandière (2), mère de Tovan et Nela | **Chaleureuse et tenace.** Elle tutoie facilement. Elle parle de ses enfants en racontant de petites histoires. Dès qu’un témoin se présente, elle le laisse finir, puis reprend ses mots un à un. | Si on lui assure que Nela va bien, elle demande ce que sa fille a dit exactement. Nela lui a déjà caché une jambe cassée. Rada reconnaît le sifflet de Tovan à ses trois entailles et le registre de route de Nela à sa couture bleue. |
+| **Yelena Voss** · Mage Rouge (3), responsable du péage | **Autoritaire et pragmatique.** Elle vouvoie, pose une question précise, puis attend en silence. Quand on conteste une décision, elle demande à son interlocuteur ce qu’il ferait à sa place. | Si on réclame ses deux gardes, elle demande qui protégera les familles. Dès que les PJ identifient les cibles du raid, elle donne des ordres pour mettre les mules et les semences à l’abri. Elle offre 300 po si Vinx est libre (un mot signé suffit), 150 po pour une preuve de sa mort. |
+| **Boril** · charretier rescapé (5) | **Consciencieux et rongé par la culpabilité.** Il décrit chaque chariot dans l’ordre. À l’instant où il a dû choisir entre fuir et suivre Nela, il se met à parler de sa roue cassée. | Si on lui demande pourquoi il a fui, il se justifie. En l’aidant à réparer, on le laisse reprendre son récit. Il a vu les gobelours emmener Tovan et Nela courir après eux. Il montre la cheville manquante de la barrière et propose de guider les PJ jusqu’à la source. |
+| **Vinx** · éclaireuse naine, captive en [D2](#plan-D) | **Débrouillarde et fière.** Elle parle vite, donne des consignes courtes et se moque de ses geôliers. Elle hésite à avouer qu’elle s’est fait prendre en suivant la piste d’une tenture volée à sa famille il y a deux ans. | Elle veut récupérer la tenture volée. Si les PJ cherchent un messager, elle accepte de la laisser pour prévenir le pont. Elle a entendu que les pillards partiraient le 13 au crépuscule. Elle a vu Nela suivre de son plein gré deux fidèles vers G. |
+| **Nela** · comptable du convoi, en [G6](#plan-G) | **Méthodique et obstinée.** Elle demande des noms, des heures et des preuves. Sur un seul point, elle se contente d’une promesse. Ivlis lui a assuré qu’elle pourrait parler à son frère, même mort. | Si on la traite de naïve, elle défend ceux qui l’ont nourrie et hébergée. Elle veut poser une dernière question à Tovan. Lui montrer son sifflet ou lui raconter comment le culte a fait du cadavre de Zurf un gardien la décide à partir. |
+| **Tovan** · muletier, frère de Nela | **Patient avec les bêtes, timide en société.** Le faire connaître par les souvenirs de ses proches. Rada se rappelle qu’il parlait tout bas aux mules et cachait sa dent cassée quand il riait. | Les gobelours l’ont tué. En [H4](#plan-H) se trouvent ses restes, son manteau et son sifflet de cuivre. Deux coups brefs rappellent ses mules. Si on rend le sifflet à Rada, elle le garde en main sans souffler dedans. |
+
+## Au pont et au lavoir
+
+[Plan du hameau](#plan-hameau) · [Rada, Yelena et le convoi](#p43) · [Grenier, enclos et piste](#p45)
+
+| Au pont (1) | Caractère et façon de parler | Indices et coups de main |
+|:--|:--|:--|
+| **Savel** · contact d’Azkar | **Discret et courtois.** Il vouvoie Azkar comme un client de passage. En public, il s’en tient au montant du reçu. | Il remet le croquis à Azkar seul et repart avant l’entretien chez Yelena. |
+| **Dimo** · préposé au péage | **Pointilleux et prudent.** Il recompte à mi-voix avant de répondre. | Son relevé du 6 Mirtul confirme que Tovan fermait la marche. |
+| **Anka** · charpentière | **Franche et exigeante.** Elle montre le geste, puis le fait refaire. | Une fois les familles à l’abri, elle prête ses tréteaux pour barrer le pont. |
+| **Pavel** · apprenti d’Anka | **Enthousiaste et impressionnable.** Il parle fort devant ses amis. Devant Anka, il cherche ses mots. | Il veut prendre un tour de garde. Si on l’aide à poser la dernière planche du pont, il va s’inscrire chez Darva. |
+
+##### Au lavoir et dans les maisons
+
+| Qui et où | Caractère et façon de parler | Indices et coups de main |
+|:--|:--|:--|
+| **Lida** · couturière (2) | **Bavarde et observatrice.** Elle décrit les gens par leurs habits. | Elle a donné à Nela le ruban bleu qui tient son registre de route. |
+| **Vera** · cuisinière (3) | **Généreuse et énergique.** Elle tutoie et distribue les corvées en plaisantant. | Elle emballe la part de Vinx pour qui part à sa recherche. |
+| **Milen** · voisin de Rada (2) | **Prévenant et réservé.** Il parle à mi-voix et hésite à demander de l’aide. | Il a préparé du pain pour Rada. Il peut l’héberger si on l’aide à monter un lit à l’étage. |
+| **Ossia** · soigneuse (2) | **Calme et attentive.** Elle pose une question, puis laisse durer le silence. | Elle a soigné Boril. Elle suggère de lui parler pendant qu’il travaille. |
+
+##### Les gardes et les témoins du passage
+
+| Qui et où | Caractère et façon de parler | Indices et coups de main |
+|:--|:--|:--|
+| **Darva** · garde à la porte de Yelena (3) | **Organisée et directe.** Elle demande à chacun son nom et ses disponibilités, même aux curieux. | Personne ne s’est inscrit pour la nuit. Elle propose de réveiller les volontaires. |
+| **Kiril** · garde du grenier (4) | **Vigilant et protecteur.** Il répond brièvement, puis demande des nouvelles de sa sœur Lida. | Darva et lui sont les deux seuls gardes. Il veut savoir qui préviendra les familles si tous deux restent au grenier. |
+| **Zora** · marchande de galettes (1) | **Moqueuse et méfiante.** Elle plaisante à voix haute, puis baisse le ton dès que les volets de Yelena s’ouvrent. | Elle soupçonne Dimo de favoriser les mines au péage, sans preuve. |
+| **Sten** · berger (8) | **Patient et précis.** Il trace le chemin au sol et distingue soigneusement ce qu’il a vu de ce qu’il suppose. | Son chien a trouvé le sac de Vinx. Sten peut montrer l’endroit. Il a remis le sac à Yelena sans avoir vu la naine ni ses ravisseurs. |
+
+## Préparer le hameau au raid
+
+[Plan du raid](#plan-hameau-raid) · [Les deux gardes](#p44) · [Yelena et Boril](#p43)
+
+| Au grenier (4) | Caractère et façon de parler | Indices et coups de main |
+|:--|:--|:--|
+| **Goran** · semeur | **Méfiant et scrupuleux.** Il recompte les sacs et demande qui en répondra. | Il aide au transfert si on note la destination de chaque sac. Sa marque figure trois grains noirs. |
+| **Tessa** · vannière | **Ingénieuse et économe.** Elle propose de fabriquer ce qui manque avec des matériaux de récupération. | Elle fournit la balle de céréales pour remplir les sacs destinés à tromper les pillards. |
+| **Ilko** · portefaix | **Serviable et peu bavard.** Il compte les distances en allers-retours. | Il montre où cacher une charrette derrière le grenier. |
+| **Brana** · glaneuse | **Fière et inquiète.** Elle détaille le travail que lui a coûté chaque poignée de grain. | Sa marque a pâli sous la pluie. Goran reconnaît le sac à la pièce de cuir qu’il a cousue dessous. |
+
+##### Aux enclos et au logement des gardes
+
+| Qui et où | Caractère et façon de parler | Indices et coups de main |
+|:--|:--|:--|
+| **Mira** · palefrenière (5) | **Douce et ferme.** Elle parle lentement et fait baisser la voix aux autres. | Elle attire la première mule avec de l’avoine. Les autres suivent. |
+| **Radek** · maréchal-ferrant (5) | **Pratique et impatient.** Il interrompt les explications pour demander les mesures. | Il remplace sur demande la cheville de la barrière. Le 13 à midi, le choc du fer alertera les gardes. |
+| **Sonia** · bourrelière (5) | **Curieuse et minutieuse.** Elle examine le cuir du bout des doigts et explique comment elle reconnaît une trace. | Elle prête des licols. Si les liens sont coupés le 13, elle montre la coupe nette qui exclut les dents d’une mule. |
+| **Efrem** · vieux muletier (6) | **Autoritaire et malicieux.** Il fait répéter à chacun sa consigne. | Depuis son banc, il répartit les volontaires si on convient d’un signal. |
+
+##### De la maison des gardes à la route des mines
+
+| Qui et où | Caractère et façon de parler | Indices et coups de main |
+|:--|:--|:--|
+| **Dalia** · porteuse d’eau (6) | **Dévouée et anxieuse.** Elle enchaîne les questions sur le sort de son père. | Elle court prévenir les familles dès qu’on aide Efrem à se mettre à l’abri. |
+| **Vasko** · ancien peseur (7) | **Nostalgique et rusé.** Il raconte comment il piégeait les fraudeurs. | La fosse de l’ancienne balance offre une cache à deux guetteurs. |
+| **Kosta** · charbonnier (7) | **Prévoyant et solidaire.** Il demande toujours si sa mère a besoin de lui. | Une fois le sac de Brana récupéré, il prête sa carriole aux blessés. |
+| **Irena** · chevrière (8) | **Enjouée et indépendante.** Elle taquine ceux qui se vantent de marcher vite. | Elle indique la source à une heure de marche. Avec Mira, elle peut éloigner les mules. |
