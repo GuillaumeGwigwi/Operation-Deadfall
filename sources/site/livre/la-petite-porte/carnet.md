@@ -98,27 +98,31 @@
 
 # À l’Oie couronnée
 
-Les soirs où le maître de maison reçoit à dîner trente ou quarante personnes, tu manges tout seul dans le petit office, assis sur un sac de riz. À travers la cloison, tu entends ta mère réclamer les plats et ton père compter les assiettes à mesure qu’on les lui rapporte. Il en manque presque toujours une.
+Tes parents, **Mara et Olek**, s’occupent de la maison d’un dignitaire d’Eltabbar. Vous habitez tous les trois au-dessus des cuisines.
 
-C’est la tienne. Ton père la met de côté pour le jeu que tes parents ont inventé les soirs de réception. Ils tiennent une auberge, l’Oie couronnée, et tu es leur seul client.
+Ce soir, le maître a invité quarante personnes à dîner. Tes parents doivent servir les invités. Ils n’ont pas le temps de manger avec toi.
 
-Tu te lèves sur ton sac et tu frappes deux petits coups, puis un grand, au volet de bois qui sépare l’office de la cuisine.
+Alors, pour que tu te sentes moins seul, ils ont inventé un jeu. La cuisine devient une auberge, l’Oie couronnée. Tes parents jouent les aubergistes et toi, tu es un prince en voyage.
+
+Dans la petite pièce où tu manges, un volet en bois donne sur la cuisine. C’est la porte de l’auberge. Tu grimpes sur un sac de riz pour frapper à la porte.
+
+**Deux petits coups, puis un grand.** C’est votre signal.
 
 <p class="replique">« Complet ! » crie ton père.</p>
 
-Tu redescends. Il faut lui laisser le temps de se déguiser. La dernière fois, il avait deux défenses de sanglier en panais. Ce soir, quand le volet s’ouvre, il porte les moustaches rousses de ton soldat de bois.
+Tu souris. Il dit toujours ça. Tu sais qu’il va t’ouvrir dès qu’il aura fini de se déguiser.
 
-<p class="replique">« Ah ! C’est vous, mon prince. Je crois qu’on peut encore vous trouver une table. Vous avez fait bon voyage ? »</p>
+Le volet s’ouvre. Ce soir, ton père s’est collé sous le nez les moustaches rousses de ton soldat de bois.
 
-Ce soir, tu décides que des brigands t’ont attaqué dans les montagnes. Ils t’ont tout pris, jusqu’à ton cheval, et tu as dû faire le reste du chemin sur le dos de ton écuyer.
+<p class="replique">« Ah ! C’est vous, mon prince ! Pour vous, on a toujours une place. Vous avez fait bon voyage ? »</p>
 
-<p class="replique">« Le pauvre homme ! dit ta mère en passant la tête sous le bras de ton père. J’espère que tu lui as donné à boire. »</p>
+<p class="replique">« Oh non ! Des brigands m’ont pris mon cheval ! Mon écuyer a dû me porter sur son dos jusqu’ici. »</p>
 
-Tu avais oublié qu’il fallait s’occuper de l’écuyer. Ta mère te passe deux gobelets.
+<p class="replique">« Le pauvre ! dit ta mère. Tu lui as donné à boire ? »</p>
 
-Ce soir, à l’Oie couronnée, on sert du canard aux figues. Tu as droit à la cuisse, avec toute la peau croustillante que tu aimes, et, pour l’écuyer, à une seconde part de gâteau.
+Tu secoues la tête. Ta mère te tend deux gobelets, un pour toi et un pour ton écuyer imaginaire.
 
-Tes parents, **Mara et Olek**, sont les intendants d’un des dignitaires d’Eltabbar. Depuis que tu es tout petit, vous habitez chez lui, dans trois pièces au-dessus des cuisines. Parfois, les invités restent jusqu’au matin.
+Elle t’a gardé la cuisse du canard aux figues, avec toute la peau croustillante que tu aimes. Et comme vous êtes deux, tu as droit à deux parts de gâteau.
 
 Tu t’endors avant le dessert des grandes personnes. Quand ton père te soulève, tu lui passes les bras autour du cou. Tu sens sous ta joue un peu de la colle qui lui a servi à fixer les moustaches.
 
