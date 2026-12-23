@@ -20,7 +20,11 @@ La lettre ne confirme ni la présence de magie ni la nature de la source.
 
 ### Au pont, pour Azkar seul
 
-> Les plaintes des convoyeurs remontent toutes au même endroit. Un artefact provoque ce tumulte. Identifie-le, récupère-le intact. Je prendrai livraison à l’ancien pesage, sur cette rive.
+Le contact tend un reçu à vérifier. Remettre à Azkar seul [le croquis de la cloche](../../../table_imports/cavernes-du-chaos/images/lettres/croquis-azkar.png) à cet instant. Le billet de départ ne révèle ni la forme de l’objet ni le lieu de livraison.
+
+> Rapportez cette cloche intacte à votre atelier, à Eltabbar. Quelqu’un viendra l’y chercher.
+>
+> Une fois votre mission accomplie, votre demande d’entrevue pour faire examiner votre candidature au rang de Mage rouge sera transmise.
 
 Laisser partir le contact avant d’ouvrir la scène commune. Yelena demande des nouvelles de Vinx. Son offre donne à tout le groupe une raison d’enquêter.
 
@@ -28,7 +32,7 @@ Laisser partir le contact avant d’ouvrir la scène commune. Yelena demande des
 
 La lettre du Raton (p. 10 de *La petite porte*) fixe la mission présentée p. 4 des *Cavernes*. Elle lui demande de rencontrer Yelena Voss à Pont-des-Aulnes le 12 Mirtul au matin, sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar, au réceptionniste du 7, ruelle des Trois-Dés, et demander un reçu au nom du Raton.
 
-Suivre les trois destinations p. 41. Si l’objet part pour Eltabbar, distinguer son départ du village de sa livraison au comptoir. Une remise à l’atelier du Potier ou à l’ancien pesage ne prouve pas une remise au Raton.
+Suivre les trois destinations p. 41. À Eltabbar, distinguer la collecte à l’atelier d’Azkar, la remise à l’atelier du Potier et la livraison au comptoir du Raton. Seul le comptoir délivre le reçu du Raton. L’ancien pesage sert de poste de guet pendant le raid.
 
 ## Pendant la partie
 

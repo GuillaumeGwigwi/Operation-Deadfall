@@ -80,7 +80,7 @@ def village(number, headings):
     places = [
         ('Pont et péage', 15), ('Lavoir de Rada', 24), ('Demeure de Yelena Voss', 39),
         ('Grenier commun', 307), ('Enclos des mules', 47), ('Logement des gardes', 311),
-        ('Ancien pesage', 294), ('Route des mines', 53),
+        ('Ancien pesage', 311), ('Route des mines', 53),
     ]
     rows = []
     for i, (name, block) in enumerate(places, 1):

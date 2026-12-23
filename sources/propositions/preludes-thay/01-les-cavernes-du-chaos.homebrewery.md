@@ -43,7 +43,7 @@ Pont-des-Aulnes vit du passage des muletiers. Le grain monte aux mines, le miner
 
 **La faveur du goliath.** Son supérieur doit une faveur à Yelena Voss. Il envoie le goliath la voir à Pont-des-Aulnes le 12 Mirtul au matin et enquêter sur les troubles. Si la magie est à l’œuvre, le goliath doit en rapporter la source intacte à l’atelier du Potier, à l’insu de Yelena. Sa lettre laisse ouverte la cause des troubles.
 
-**Azkar, le 12 au matin.** Sur le pont, le contact annoncé par l’enchanteresse lui tend un reçu à vérifier. « Les plaintes des convoyeurs remontent toutes au même endroit. Un artefact provoque ce tumulte. Identifie-le, récupère-le intact. Je prendrai livraison à l’ancien pesage, sur cette rive. » Le contact se retire avant l’entretien chez Yelena.
+**Azkar, le 12 au matin.** Sur le pont, le contact lui tend un reçu à vérifier. Glisser à Azkar seul le croquis joint au reçu. Il doit rapporter la cloche intacte à son atelier d’Eltabbar. Quelqu’un viendra l’y chercher. Sa demande d’entrevue sera alors transmise. Le contact se retire avant l’entretien chez Yelena.
 
 **La lettre du Raton.** Le 12 au matin, le fils de Mara et d’Olek doit interroger Yelena Voss sur le ravin sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar et demander un reçu. Sa lettre contient déjà toutes ses instructions.
 
@@ -57,7 +57,7 @@ Remettre chaque lettre en privé. Jouer seul avec Azkar la rencontre du pont. R�
 | Il insiste pour garder un objet intact. | Il tient à le préserver. On peut lui demander pourquoi. | Son destinataire et son appartenance. |
 | Il quitte le groupe avec le chargement. | Quiconque le voit partir peut le suivre. | Le résultat de son entretien, sauf témoin. |
 
-Le contact du pont reste discret en public. Si un joueur se confie, lui demander ce qu’il dit et à qui. Les trois personnages ignorent la forme de l’artefact et le fait qu’ils travaillent pour le même commanditaire. Voir « Une seule relique » pour la remise.
+Le contact du pont reste discret en public. Si un joueur se confie, lui demander ce qu’il dit et à qui. Après le rendez-vous, seul Azkar sait qu’il cherche une cloche. Aucun ne sait qu’ils ont le même commanditaire. Voir « Une seule relique » pour la remise.
 
 ## Au lavoir
 
@@ -663,7 +663,7 @@ Demander qui passe le premier, qui porte la charge et qui parle à Rada. Si l’
 
 ## Une seule relique
 
-**Trois destinations.** À l’ancien pesage, le contact d’Azkar peut organiser le transport. Le goliath doit livrer sa trouvaille à l’atelier du Potier sans en parler à Yelena. À Eltabbar, au 7, ruelle des Trois-Dés, le réceptionniste prend le paquet au nom du Raton et remet un reçu à conserver jusqu’au paiement. Qui porte la cloche et qui la voit changer de mains ?
+**Trois destinations.** À Eltabbar, quelqu’un viendra chercher la cloche intacte à l’atelier d’Azkar. Le goliath doit la livrer à l’atelier du Potier à l’insu de Yelena. Au 7, ruelle des Trois-Dés, le réceptionniste du Raton prend le paquet et remet un reçu à garder jusqu’au paiement. Qui porte la cloche et qui la voit changer de mains ?
 
 **Trois rapports.** Interroger chaque personnage en privé. Noter le détenteur, les témoins et les reçus. Seule la remise au comptoir vaut livraison au Raton. Les Plumes peuvent reconnaître une récupération commune sans révéler leur rôle à Azkar ni au jeune homme. Si la cloche est brisée, chacun peut produire un éclat et expliquer sa décision. L’ordre demeure inaccompli.
 
@@ -699,7 +699,7 @@ Par exemple, Vinx garde une potion de soins pour son sauveteur. Le nain de C6 pe
 
 **Avant la nuit.** Une alerte générale, même transmise par Vinx seule, suffit à mettre les familles à l’abri. Si le groupe fournit aussi les cibles de H2 ou une description équivalente, Yelena vide les enclos, déplace les semences dans sa cour et poste ses deux gardes au grenier. Les pillards trouvent des sacs de balle et se retirent. Une information arrivée en pleine attaque permet encore de rediriger les gardes.
 
-**Si les aventuriers sont là.** Décrire les torches qui descendent de la montagne. Demander où chacun se poste et qui donne le signal. Une équipe peut détacher les mules de la charrette, bloquer le pont ou tendre une embuscade. En cas de combat, placer les adversaires selon leurs tâches. Les guetteurs restent à leur poste tant qu’ils ignorent que le chef est en difficulté.
+**Si les aventuriers sont là.** Décrire les torches qui descendent de la montagne. Demander où chacun se poste et qui donne le signal. On peut détacher les mules, bloquer le pont ou tendre une embuscade à l’ancien pesage, à l’ouest. En cas de combat, placer les adversaires selon leurs tâches. Les guetteurs restent à leur poste tant qu’ils ignorent que le chef est en difficulté.
 
 **Si personne ne les arrête.** Les pillards emportent les semences et s’enfuient à la première résistance sérieuse. Les gardes restent auprès des familles. Si elles n’ont pas été prévenues, des habitants sont blessés près des enclos. Les traces de la charrette remontent jusqu’à H. Le grain reste récupérable jusqu’au lendemain midi, quand le chef partage le butin.
 
