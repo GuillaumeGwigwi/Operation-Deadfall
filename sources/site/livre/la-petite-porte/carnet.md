@@ -454,8 +454,6 @@ Gardez le silence sur cette mission, y compris devant dame Voss.
 **Le Raton**<br>**7, ruelle des Trois-Dés**<br>**Eltabbar**
 
 Le réceptionniste vous attendra au comptoir. Donnez-lui le paquet et demandez un reçu. Je vous conseille de le garder jusqu’à ce que vous ayez touché votre argent.
-
-*Le Raton*
 }}
 }}
 
@@ -531,7 +529,7 @@ Le hameau des Marches de Gauros où tu dois rencontrer Yelena Voss le 12 Mirtul 
 
 #### Le Raton
 
-Il signe la lettre. À Eltabbar, le réceptionniste du 7, ruelle des Trois-Dés, doit prendre livraison de l’artefact en son nom.
+Son nom figure au dos de la lettre. À Eltabbar, le réceptionniste du 7, ruelle des Trois-Dés, doit prendre livraison de l’artefact en son nom.
 
 #### Miette
 

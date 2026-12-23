@@ -2,15 +2,21 @@
 
 ## Avant le lavoir, p. 4
 
-Azkar Vyr et le fils de Varek et Dorna se connaissent de loin. Le goliath est membre des Neuf Plumes. Azkar travaille pour elles par l’intermédiaire de l’enchanteresse, sans connaître leur nom ni leur organisation. Le fils de Mara et d’Olek a reçu la lettre du Raton, un autre relais des Neuf Plumes. Les trois personnages ignorent qu’ils ont les mêmes commanditaires et le même objectif. Ne pas nommer les Plumes devant Azkar ou le jeune explorateur. Les noms du goliath et de l’explorateur restent au choix des joueurs.
+Azkar Vyr et le fils de Varek et Dorna se connaissent de loin. Le goliath est membre des Neuf Plumes. Azkar travaille pour elles par l’intermédiaire de l’enchanteresse, sans soupçonner leur existence pendant tout le prélude. Le fils de Mara et d’Olek a reçu la lettre du Raton, un autre relais des Neuf Plumes. Les trois personnages ignorent qu’ils ont les mêmes commanditaires et le même objectif. Ne pas nommer les Plumes devant Azkar ou le jeune explorateur. Les noms du goliath et de l’explorateur restent au choix des joueurs.
 
-Transmettre uniquement la réplique concernée. Les lieux de remise sont des choix de mise en scène modifiables. Si l’un des contacts se déplace, reporter son nouveau rendez-vous p. 41.
+Remettre les lettres séparément. Jouer en privé la rencontre d’Azkar sur le pont.
 
-### Au fort de Thazar, pour le goliath seul
+### La lettre du supérieur, pour le goliath seul
 
-> On dit que les bêtes descendent toutes vers le même ravin. Un artefact provoque tout ce remue-ménage. Trouve-le, rapporte-le entier au fort. Si tu as besoin d’un chariot, viens me chercher.
+> Je dois une faveur à Yelena Voss. Je vous demande de la lui rendre à ma place.
+>
+> Le 12 Mirtul au matin, présentez-vous chez elle à Pont-des-Aulnes. Découvrez ce qui trouble les alentours du village.
+>
+> Si la magie est à l’œuvre, trouvez-en la source et rapportez-la intacte. Dame Voss n’a pas à le savoir.
+>
+> Si vous trouvez quelque chose, livrez-le à l’atelier du Potier.
 
-Lui indiquer le chemin de Pont-des-Aulnes. L’ordre ne révèle rien sur le Potier, l’épée ou Delraz.
+La lettre ne confirme ni la présence de magie ni la nature de la source.
 
 ### Au pont, pour Azkar seul
 
@@ -20,9 +26,9 @@ Laisser partir le contact avant d’ouvrir la scène commune. Yelena demande des
 
 ### Pour le fils des intendants, avant le lavoir
 
-La lettre du Raton (p. 10 de *La petite porte*) remplace l’accroche ouverte de la p. 4 des *Cavernes*. Elle lui demande de rencontrer Yelena Voss à Pont-des-Aulnes le 12 Mirtul au matin, sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar, au réceptionniste du 7, ruelle des Trois-Dés, et demander un reçu au nom du Raton.
+La lettre du Raton (p. 10 de *La petite porte*) fixe la mission présentée p. 4 des *Cavernes*. Elle lui demande de rencontrer Yelena Voss à Pont-des-Aulnes le 12 Mirtul au matin, sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar, au réceptionniste du 7, ruelle des Trois-Dés, et demander un reçu au nom du Raton.
 
-Au dénouement, ajouter cette troisième destination aux deux remises locales de la p. 41. Si l’objet part pour Eltabbar, distinguer son départ du village de sa livraison au comptoir. Un reçu du fort ou de l’ancien pesage ne prouve pas une remise au Raton.
+Suivre les trois destinations p. 41. Si l’objet part pour Eltabbar, distinguer son départ du village de sa livraison au comptoir. Une remise à l’atelier du Potier ou à l’ancien pesage ne prouve pas une remise au Raton.
 
 ## Pendant la partie
 

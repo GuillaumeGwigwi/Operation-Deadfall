@@ -8,7 +8,7 @@
 
 {{note
 ##### Livre du maître du jeu
-Lire séparément les deux ordres des Neuf Plumes avant la scène du lavoir. Pour montrer le ravin ou une salle, télécharger uniquement la variante **Joueurs** du plan. Garder le livre et les légendes du MJ hors de la vue du groupe.
+Préparer les trois missions en privé avant la scène du lavoir. Pour montrer le ravin ou une salle, télécharger uniquement la variante **Joueurs** du plan. Garder le livre et les légendes du MJ hors de la vue du groupe.
 }}
 
 # Mener le prélude
@@ -37,19 +37,19 @@ Pont-des-Aulnes vit du passage des muletiers. Le grain monte aux mines, le miner
 
 **À qui appartiennent les morts ?** À Thay, un nécromancien peut exercer ouvertement. Ici, une mère voudrait savoir où repose son fils. Un ogre a vu son frère mort monter la garde. Laisser les personnages décider ce qu’ils doivent aux uns et aux autres.
 
-## Deux ordres sous le sceau du secret
+## Trois missions secrètes
 
-**À jouer en tête-à-tête.** Azkar Vyr et le goliath du *Bout de craie* se connaissent de loin. Tous deux appartiennent aux Neuf Plumes. Chacun ignore l’affiliation et la mission de l’autre. Ils savent qu’un artefact provoque le tumulte du ravin. Ils en ignorent la forme, le nom et l’emplacement précis.
+**Pour le MJ.** Les Neuf Plumes cherchent à récupérer un seul artefact. Seul le goliath en est membre. Azkar ignore leur existence pendant tout le prélude. Le fils de Mara et d’Olek ne connaît que le surnom du Raton. Azkar et le goliath se connaissent de loin. Aucun des trois ne sait ce que les autres cherchent.
 
-**Le goliath, au fort de Thazar.** La lettre de son supérieur l’a conduit au fort avant le 12 Mirtul. À l’écart, un intermédiaire lui donne la suite de la commission. « On dit que les bêtes descendent toutes vers le même ravin. Un artefact provoque tout ce remue-ménage. Trouve-le, rapporte-le entier au fort. Si tu as besoin d’un chariot, viens me chercher. » Il lui indique la route de Pont-des-Aulnes.
+**La faveur du goliath.** Son supérieur doit une faveur à Yelena Voss. Il envoie le goliath la voir à Pont-des-Aulnes le 12 Mirtul au matin et enquêter sur les troubles. Si la magie est à l’œuvre, le goliath doit en rapporter la source intacte à l’atelier du Potier, à l’insu de Yelena. Sa lettre laisse ouverte la cause des troubles.
 
-**Azkar, le 12 au matin.** Sur le pont, le contact annoncé par Sira lui tend un reçu à vérifier. « Les plaintes des convoyeurs remontent toutes au même endroit. Un artefact provoque ce tumulte. Identifie-le, récupère-le intact. Je prendrai livraison à l’ancien pesage, sur cette rive. » Le contact se retire avant l’entretien chez Yelena.
+**Azkar, le 12 au matin.** Sur le pont, le contact annoncé par l’enchanteresse lui tend un reçu à vérifier. « Les plaintes des convoyeurs remontent toutes au même endroit. Un artefact provoque ce tumulte. Identifie-le, récupère-le intact. Je prendrai livraison à l’ancien pesage, sur cette rive. » Le contact se retire avant l’entretien chez Yelena.
 
-**Le troisième personnage.** L’offre de Yelena est publique. Laisser sa raison personnelle de venir à Gauros en suspens. Lui donner le même accès aux témoins et aux décisions du groupe.
+**La lettre du Raton.** Le 12 au matin, le fils de Mara et d’Olek doit interroger Yelena Voss sur le ravin sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar et demander un reçu. Sa lettre contient déjà toutes ses instructions.
 
 ## Garder les confidences
 
-Jouer les deux entretiens séparément ou transmettre les seules paroles de chaque contact par écrit. À la table, reprendre au lavoir. Si les personnages se reconnaissent, leur demander où ils se sont déjà croisés.
+Remettre chaque lettre en privé. Jouer seul avec Azkar la rencontre du pont. Réunir les trois personnages au lavoir, en contrebas de la maison de Yelena. Si deux se reconnaissent, leur demander où ils se sont déjà croisés.
 
 | Ce qui se voit | Ce que chacun peut en déduire | Ce qui reste privé |
 |:--|:--|:--|
@@ -57,7 +57,7 @@ Jouer les deux entretiens séparément ou transmettre les seules paroles de chaq
 | Il insiste pour garder un objet intact. | Il tient à le préserver. On peut lui demander pourquoi. | Son destinataire et son appartenance. |
 | Il quitte le groupe avec le chargement. | Quiconque le voit partir peut le suivre. | Le résultat de son entretien, sauf témoin. |
 
-Aucun des deux contacts ne donne de signe de reconnaissance en public. Les Neuf Plumes attendent une seule pièce. Traiter chaque compte rendu à part, y compris si l’objet disparaît. Voir « Une seule relique » pour la remise. Si un joueur choisit de se confier, lui demander exactement ce qu’il dit et à qui.
+Le contact du pont reste discret en public. Si un joueur se confie, lui demander ce qu’il dit et à qui. Les trois personnages ignorent la forme de l’artefact et le fait qu’ils travaillent pour le même commanditaire. Voir « Une seule relique » pour la remise.
 
 ## Au lavoir
 
@@ -663,9 +663,9 @@ Demander qui passe le premier, qui porte la charge et qui parle à Rada. Si l’
 
 ## Une seule relique
 
-**Entretiens privés.** Demander séparément à chaque agent ce qu’il fait pour honorer son ordre. À l’ancien pesage, le contact d’Azkar peut organiser le transport. Au fort, le correspondant du goliath peut envoyer un chariot. Si le groupe met la charge sous scellés pour l’expédier, fixer avec lui le porteur, la destination et le moment du départ. Jusqu’à la remise, suivre le trajet de l’objet et les témoins.
+**Trois destinations.** À l’ancien pesage, le contact d’Azkar peut organiser le transport. Le goliath doit livrer sa trouvaille à l’atelier du Potier sans en parler à Yelena. À Eltabbar, au 7, ruelle des Trois-Dés, le réceptionniste prend le paquet au nom du Raton et remet un reçu à conserver jusqu’au paiement. Qui porte la cloche et qui la voit changer de mains ?
 
-**Deux rapports.** Le premier contact qui prend livraison en accuse réception à son mandataire. Les Plumes peuvent créditer les deux agents d’une récupération commune d’après leurs récits, sans les nommer l’un à l’autre. Si un autre détient le fer, le second contact demande où il se trouve. Si la cloche est brisée, chacun peut produire un éclat et expliquer sa décision. L’ordre demeure inaccompli. Noter la réponse de chaque agent pour la suite.
+**Trois rapports.** Interroger chaque personnage en privé. Noter le détenteur, les témoins et les reçus. Seule la remise au comptoir vaut livraison au Raton. Les Plumes peuvent reconnaître une récupération commune sans révéler leur rôle à Azkar ni au jeune homme. Si la cloche est brisée, chacun peut produire un éclat et expliquer sa décision. L’ordre demeure inaccompli.
 
 **Le brouillon.** Si on le lui remet, Yelena retourne le papier, passe le pouce sur le pli et demande « Vous avez trouvé la réponse ? » Laisser parler les joueurs. Elle attend ensuite le dernier chariot avec Rada.
 

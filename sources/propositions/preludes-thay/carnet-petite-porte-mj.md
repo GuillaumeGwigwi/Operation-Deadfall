@@ -14,7 +14,7 @@ Si le garçon voit l’ombre de l’espadon à la lumière d’une lampe, décri
 
 ## La lettre du Raton (p. 10)
 
-Le Raton sert de relais aux Neuf Plumes. Le maître a travaillé trente ans pour elles. Le jeune homme ne connaît que le surnom du signataire, le risque qu’il court en parlant et les consignes de la lettre. Il ignore qui emploie les autres personnages. La remise du médaillon ne vaut pas acceptation du pacte.
+Le Raton sert de relais aux Neuf Plumes. Le maître a travaillé trente ans pour elles. Le jeune homme ne connaît que le surnom de son correspondant, le risque qu’il court en parlant et les consignes de la lettre. Il ignore qui emploie les autres personnages. La remise du médaillon ne vaut pas acceptation du pacte.
 
 Le 12 Mirtul 1483 CV au matin, il vient à Pont-des-Aulnes interroger Yelena Voss sur le ravin. Elle ne doit rien apprendre de sa mission. Il ignore la nature de l’artefact. S’il le rapporte intact au 7, ruelle des Trois-Dés à Eltabbar, le réceptionniste prend le paquet au nom du Raton et lui remet un reçu. Le Raton n’a pas promis de le recevoir en personne.
 
