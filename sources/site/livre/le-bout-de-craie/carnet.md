@@ -20,10 +20,11 @@
 }
 .pages #p2 .wide[class*="imageMaskEdge"] img { transform:translateY(-8%) scale(1.16,-1.16); object-position:50% 0% }
 .pages #p3 .wide[class*="imageMaskEdge"] { mask-position:50% 67% }
+.pages #p11 #craie { mask-position:50% 68% }
 .pages .page .footnote { color:#745037 }
 .pages .page h5 { letter-spacing:.075em; color:#584334 }
 .pages .page h1 + p { break-inside:avoid-column }
-/* Le guillemet ouvre chaque prise de parole dans le retrait. */
+/* Retrait des tirets de dialogue. */
 .pages .page p {
   text-align:justify; text-align-last:start; hyphens:auto;
   hyphenate-limit-chars:7 3 3; orphans:2; widows:2;
@@ -41,13 +42,13 @@
     position:absolute; inset:auto 0 0; width:100%; margin:0; transform:none;
   }
   .pages .page .bas[class*="imageMaskEdge"] img { transform:none }
-  .pages .page .bas[class*="imageMaskEdge"] { mask-position:50% 66% }
+  .pages .page .bas[class*="imageMaskEdge"] { mask-position:50% 70% }
   .pages .page:has(.bas)::after { display:none }
-  .pages .page:has(.bas) :is(.footnote,.pageNumber) { top:18px; bottom:auto }
+  .pages .page:has(.bas) :is(.footnote,.pageNumber) { top:18px; bottom:auto }
   .pages .page:has(.bas) .pageNumber { top:20px }
   .pages .page:has(h5) { font-size:15.6px }
-  .pages .page:has(h5) p { line-height:1.32; text-wrap:pretty }
-  .pages .page:has(h5) h1 { font-size:39px; margin-bottom:15px }
+  .pages .page:has(h5) p { line-height:1.28; text-wrap:pretty }
+  .pages .page:has(h5) h1 { font-size:36px; margin-bottom:15px }
 }
 @media screen and (max-width:835px) {
   .pages .page .wide[class*="imageMaskEdge"] {
@@ -63,23 +64,50 @@
 .pages .page .descriptive { break-inside:avoid; }
 .pages .page .descriptive p { text-align:left }
 .pages .page .footnote { white-space:nowrap }
+.pages #boutique img { object-position:85% center }
+.pages #suite-16 img { object-position:24% center }
+.pages #tour img { object-position:34% center }
+.pages #voyage img { object-position:70% center }
+.pages .page h4 { break-after:avoid }
+.pages .page h4 + p { break-inside:avoid }
 @media print, screen and (min-width:836px) {
-  .pages .page:has(h5) p { line-height:1.28 }
-  .pages .page:has(h5) h1 { font-size:36px }
   .pages .page:has(h5) p.replique { margin-block:.25em }
   .pages .page:has(h5) .descriptive p { font-size:14px; line-height:1.26 }
   .pages .page:has(.bas) { column-fill:balance }
+  .pages :is(#p3,#p4,#p9,#p10,#p16) { font-size:16.5px }
+  .pages :is(#p3,#p4,#p9,#p10,#p16) p { line-height:1.39 }
+  .pages #p6 { font-size:14.9px }
+  .pages #p6 p { line-height:1.23 }
+  .pages #p7 p { line-height:1.41 }
+  .pages #p7 .descriptive p { font-size:15px; line-height:1.32 }
+  .pages #p16 { font-size:17.5px }
+  .pages #p19 p { line-height:1.24 }
+  .pages #p18 table { font-size:14px; margin-bottom:15px }
+  .pages #p18 table td { padding:.28em .5em }
+  .pages #p16 #suite-16 img { object-position:48% center }
+  .pages #p16 p { line-height:1.55 }
+  .pages :is(#p4,#p9) p { line-height:1.48 }
   #sommaire { columns:2; column-gap:32px }
 }
 @media screen and (max-width:835px) {
   .pages .page .footnote { font-size:11px }
-  .pages .page .wide.panorama { height:39vw }
+  .pages #p7 #sommier { height:45.5vw; mask-position:50% 69% }
+  .pages #p11 #craie { height:33.4vw }
+  .pages #p15 #voyage { height:31vw }
+  .pages #p11 #craie, .pages #p8 #maison { mask-position:50% 68% }
+  .pages #p3 #cour, .pages #p5 #suite-5 { height:33.4vw }
+  .pages #p5 #suite-5 img { object-position:50% 0% }
+  .pages #p18 table { table-layout:auto; font-size:14px }
+  .pages #p18 table td { padding:.35em; line-height:1.2; hyphens:none }
+  .pages #p18 table :is(td,th):first-child { width:23%; white-space:nowrap }
+  .pages #p18 table :is(td,th):last-child { width:14% }
+  .pages .page .wide.panorama[class*="imageMaskEdge"] { height:28vw }
 }
 </style>
 
 {{frontCover}}
 
-<img src="0.webp" alt="Une poupée à la craie jaune dans de trop grands souliers." style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1">
+<img src="0.webp" alt="Le regard baissé, tu dessines à la craie jaune la poupée d’Iva dans ses grands souliers. Par la fenêtre, on aperçoit le canal." style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1">
 
 <h1 style="font-size:min(10vw,2.2cm);line-height:1;margin:0;-webkit-text-stroke:min(.7vw,5px) #11262a">Le bout de craie</h1>
 
@@ -91,12 +119,12 @@
 
 \page
 
-<div class="wide imageMaskEdge3" style="--art:490px;--focus:30%"><img src="ville.webp" alt="La forteresse Eltab au-dessus des toits de la capitale."></div>
+<div class="wide imageMaskEdge3" style="--art:578px;--focus:30%"><img src="ville.webp" alt="La forteresse Eltab au-dessus des toits de la capitale."></div>
 
 <h1>Sommaire</h1>
 
 {{wide
-<div id="sommaire" style="font-size:1.12em"><a href="#p3"><span>La cour des Trois-Auges</span><span>3</span></a>
+<div id="sommaire" style="font-size:1.2em"><a href="#p3"><span>La cour des Trois-Auges</span><span>3</span></a>
 <a href="#p4"><span>Les deux cuivres</span><span>4</span></a>
 <a href="#p5"><span>La Patiente</span><span>5</span></a>
 <a href="#p6"><span>Le prix d’une place</span><span>6</span></a>
@@ -117,7 +145,7 @@
 
 \page
 
-<div id="cour" class="wide panorama imageMaskEdge1" style="--art:395px;--focus:50%"><img src="1.webp" alt="Eni, Boro et toi à la course de bateaux en coques de noix."></div>
+<div id="cour" class="wide panorama imageMaskEdge1" style="--art:286px;--focus:50%"><img src="1.webp" alt="Dans la cour du lavoir, Eni, Boro et toi faites la course avec vos bateaux en coques de noix."></div>
 
 {{wide
 ##### Quartier des canaux · Les étés de ton enfance
@@ -127,7 +155,7 @@
 
 Quand il pleut sur Eltabbar, le toit de tes parents fuit. Ton père pose une tasse au milieu de la table. À force, tu connais le bruit des gouttes. Même dans le noir, tu sais quand la tasse est presque pleine.
 
-Tu as grandi au-dessus du lavoir, dans les deux pièces où vivent tes parents. Vous êtes tous les trois des goliaths de la terre. Ta peau a la couleur d’un calcaire rosé. Ton visage paraît presque humain, avec quelques taches de naissance blanches sur le front et les tempes.
+Tu as grandi au-dessus du lavoir, dans les deux pièces où vivent tes parents. Vous êtes tous les trois des goliaths de la terre. Tu as les grandes taches couleur de craie de ton père. Sur ta peau brune et rosée, elles descendent de ton crâne chauve jusqu’au cou. Chez ta mère, de fines lignes ocre ondulent des tempes à la nuque.
 
 Tes parents tiennent un petit atelier près du bazar. Sur l’enseigne, on lit « La Reliure ». Ton père, Varek, recoud les pages. Ta mère, Dorna, pose les couvertures et tient les comptes. Les scribes du quartier leur confient leurs registres. Les étudiants passent aussi, surtout avant les examens. La boutique vous fait vivre, mais une année à la Tour de l’Arcane coûte bien trop cher pour vous.
 
@@ -149,7 +177,7 @@ Eni travaille aujourd’hui sur un bac. Quand elle te voit sur le quai, elle ten
 
 \page
 
-<div id="boutique" class="wide bas panorama imageMaskEdge3" style="--art:404px;--focus:50%"><img src="2.webp" alt="Teren te paie pour avoir trié les bouts de chandelle."></div>
+<div id="boutique" class="wide bas panorama imageMaskEdge3" style="--art:286px;--focus:50%"><img src="2.webp" alt="Teren te paie pour avoir trié les bouts de chandelle."></div>
 
 {{wide
 ##### À sept ans · La boutique de Teren
@@ -177,7 +205,7 @@ Teren connaissait les gens par leurs commandes. Les mèches les plus fines allai
 
 \page
 
-<div id="suite-5" class="wide panorama imageMaskEdge5" style="--art:399px;--focus:50%"><img src="3.webp" alt="Tu écoutes deux marchands en livrant les livres et les chandelles."></div>
+<div id="suite-5" class="wide panorama imageMaskEdge5" style="--art:280px;--focus:0%"><img src="3.webp" alt="Derrière la porte de la salle de pesée, tu retiens un sourire en écoutant les deux associés."></div>
 
 {{wide
 ##### Eltabbar · Les tournées de Teren
@@ -213,7 +241,7 @@ Teren a soufflé la bougie. Cette fois, il vous a fallu une heure pour la rallum
 
 \page
 
-<div id="ecolage" class="wide panorama imageMaskEdge2" style="--art:280px;--focus:50%"><img src="4.webp" alt="Près du bac, Teren te tend le billet."></div>
+<div id="ecolage" class="wide panorama imageMaskEdge2" style="--art:250px;--focus:50%"><img src="4.webp" alt="Près du bac, Teren te tend le billet."></div>
 
 {{wide
 ##### Il y a un an · La veille du vol
@@ -267,7 +295,7 @@ La cloche du bac a sonné. Teren t’a laissé prendre le premier bateau seul, a
 
 \page
 
-<div id="sommier" class="wide bas imageMaskEdge4" style="--art:372px;--focus:50%"><img src="5.webp" alt="Sous le matelas, un espadon rouillé remplace une latte."></div>
+<div id="sommier" class="wide bas imageMaskEdge4" style="--art:371px;--focus:0%"><img src="5.webp" alt="Sous le lit des Savel, tu découvres la lame enveloppée de tissu à la place d’une latte."></div>
 
 {{wide
 ##### Quartier des canaux · Le jour du vol
@@ -283,9 +311,9 @@ Le Parafe
 
 Tu connaissais la porte. Lise Savel lavait les tabliers des bouchers. Elle conservait dans une boîte à sel les boutons perdus dans son baquet. Une fois par mois, on venait y chercher les siens. Dorna y avait retrouvé un fermoir de ton premier manteau. La fille de Lise s’appelle Iva. Petite, elle courait derrière ta bande pour récupérer les coques de noix écrasées. Quand tu es passé cet après-midi-là, Lise frottait son linge aux auges. Iva, assise sur le seuil, essayait de faire tenir une poupée debout dans ses souliers à elle. Elle t’a laissé entrer comme elle l’avait toujours fait.
 
-Les Savel dormaient à trois dans ce lit. Tu as soulevé le matelas. En dessous, l’espadon remplaçait une planche cassée. Quelqu’un avait entouré la lame d’un vieux chiffon pour protéger le bois. Avec toute cette rouille, tu comprenais que les Savel aient gardé l’épée pour cet usage.
+Les Savel dormaient à trois dans ce lit. Tu t’es allongé par terre pour regarder dessous. Entre deux lattes, un vieux chiffon entourait une barre de fer qui soutenait le matelas. À une extrémité, tu as reconnu la garde rouillée de l’espadon.
 
-La latte de frêne que tu avais apportée s’est mise en place avec un petit claquement sec. Tu as appuyé de tout ton poids dessus avant de rabattre la couverture. Iva était toujours sur le seuil. Elle t’a demandé de lui nouer un lacet. Tu l’as fait d’une main, l’autre serrée sur le paquet sous ton manteau.
+Tu as soulevé le matelas et dégagé l’épée. À sa place, la latte de frêne que tu avais apportée s’est emboîtée avec un petit claquement sec. Tu as appuyé de tout ton poids dessus avant de rabattre la couverture. Iva était toujours sur le seuil. Elle t’a demandé de lui nouer un lacet. Tu l’as fait d’une main, l’autre serrée sur le paquet sous ton manteau.
 
 À la nuit, tu as remis la lame enveloppée à un commis dans l’arrière-boutique de Teren. Il t’a donné un reçu et une invitation pour le lendemain matin. Dans la case réservée à l’expéditeur, le commis avait écrit « Maison Savel ». Tu as retourné le reçu. Tu avais déjà vu assez de factures de ton oncle pour savoir ce qui manquait. Personne n’avait payé les Savel.
 
@@ -295,7 +323,7 @@ La latte de frêne que tu avais apportée s’est mise en place avec un petit cl
 
 \page
 
-<div id="maison" class="wide imageMaskEdge1" style="--art:425px;--focus:50%"><img src="6.webp" alt="Le Potier et toi recueillez les poissons du bassin."></div>
+<div id="maison" class="wide imageMaskEdge1" style="--art:410px;--focus:0%"><img src="6.webp" alt="Le Potier, en robe écarlate, penche son crâne tatoué au-dessus du bassin."></div>
 
 {{wide
 ##### Le lendemain matin · Rue des Cadrans, quartier des mages
@@ -303,7 +331,7 @@ La latte de frêne que tu avais apportée s’est mise en place avec un petit cl
 
 # La maison à l’oreille fendue
 
-Un lièvre de terre cuite surmontait la porte du numéro six. Une de ses oreilles s’était fendue au four. À l’intérieur, une galerie vitrée entourait un bassin presque à sec. De petits poissons blancs se serraient à l’ombre de la dernière feuille de nénuphar. Le Mage Rouge qui t’attendait avait roulé ses manches jusqu’aux coudes. Avec une tasse, il attrapait les poissons un à un et les déposait dans une soupière pleine d’eau.
+Un lièvre de terre cuite surmontait la porte du numéro six. Une de ses oreilles s’était fendue au four. À l’intérieur, une galerie vitrée entourait un bassin presque à sec. De petits poissons blancs se serraient à l’ombre de la dernière feuille de nénuphar. Le Mage Rouge avait retroussé les manches de sa robe écarlate. Quand il se penchait pour attraper un poisson avec sa tasse, tu voyais les tatouages de son crâne se refléter dans l’eau. Il déposait chaque poisson dans une soupière pleine d’eau.
 
 Dans les salons du quartier des mages, tu marchais à petits pas. Tes bottes résonnaient sur le marbre.
 
@@ -331,7 +359,7 @@ Il t’a offert une tartine pour le chemin. Elle était encore chaude quand la p
 
 \page
 
-<div id="tour" class="wide bas imageMaskEdge3" style="--art:397px;--focus:50%"><img src="7.webp" alt="Varek cale ton pupitre dans la salle de classe."></div>
+<div id="rentree" class="wide panorama bas imageMaskEdge3" style="--art:299px;--focus:50%"><img src="7.webp" alt="Varek cale ton pupitre dans la salle de classe."></div>
 
 {{wide
 ##### Tour de l’Arcane · Premier trimestre
@@ -339,7 +367,7 @@ Il t’a offert une tartine pour le chemin. Elle était encore chaude quand la p
 
 # La rentrée
 
-Le jour de la rentrée, Dorna avait élargi ta robe blanche aux épaules. « Essaie de ne pas trop grandir avant l’été », t’avait-elle dit. Varek t’a accompagné jusqu’au quartier des apprentis. Il voulait voir la salle où tu travaillerais. À la porte, l’huissier lui a demandé ce qu’il venait réparer. Ton père a ouvert la bouche. C’est toi qui as répondu « Il vient avec moi ». Dans la salle déserte, il est resté un moment à ajuster une cale sous ton pupitre bancal. Ça, il savait le faire à la perfection.
+Le jour de la rentrée, Dorna avait élargi ta robe bleu nuit aux épaules. « Essaie de ne pas trop grandir avant l’été », t’avait-elle dit. Varek t’a accompagné jusqu’au quartier des apprentis. Il voulait voir la salle où tu travaillerais. À la porte, l’huissier lui a demandé ce qu’il venait réparer. Ton père a ouvert la bouche. C’est toi qui as répondu « Il vient avec moi ». Dans la salle déserte, il est resté un moment à ajuster une cale sous ton pupitre bancal. Ça, il savait le faire à la perfection.
 
 Le Parafe a repris ses lettres au milieu du premier trimestre. Une course après les leçons, parfois deux mois entiers sans nouvelles. Tu savais désormais à qui remettre tes comptes rendus. Tu reconnais ses billets au toucher. Un bord dépasse toujours du pli. Il connaît tes heures de cours. Pour tes frais, il répond au sou près. Quand tu lui demandes pour qui tu travailles, il passe à autre chose. Tu ne lui connais ni visage ni voix.
 
@@ -353,7 +381,7 @@ Au premier exercice oral, Olek est resté debout devant le pupitre, bouche ouver
 
 \page
 
-<div id="suite-10" class="wide imageMaskEdge5" style="--art:368px;--focus:50%"><img src="8.webp" alt="Le muguet et la garde de ton espadon."></div>
+<div id="tour" class="wide panorama imageMaskEdge5" style="--art:320px;--focus:50%"><img src="8.webp" alt="Près du muguet, les arceaux d’or de la garde enserrent un joyau rouge sombre et opaque."></div>
 
 {{wide
 ##### Tour de l’Arcane · Quelques mois plus tard
@@ -361,7 +389,7 @@ Au premier exercice oral, Olek est resté debout devant le pupitre, bouche ouver
 
 # La leçon de botanique
 
-Le jour où votre maîtresse a apporté un brin de muguet fané, tu portais l’espadon des Savel. Depuis des semaines, la rouille tombait par plaques. Une nervure argentée courait désormais du pommeau jusqu’à la pointe. La garde avait pris la courbe souple d’une tige. Tu reconnaissais toujours l’encoche laissée par le lit.
+Le jour où votre maîtresse a apporté un brin de muguet fané, tu portais l’espadon des Savel. La rouille, tombée par plaques, avait révélé une lame noire veinée de cramoisi et bordée d’épines. Là où la garde croisait la lame, de fins arceaux d’or formaient une cage autour d’un joyau opaque, rouge sombre. Tu reconnaissais toujours l’encoche laissée par le lit.
 
 Tu connaissais bien le muguet. Chaque printemps, il en poussait derrière le lavoir. Le matin de ta rentrée, Eni t’en avait glissé un brin à la boutonnière pour te porter chance.
 
@@ -387,7 +415,7 @@ Ce soir-là, en rentrant dans ta chambre du quartier des apprentis, tu as posé 
 
 \page
 
-<div id="craie" class="wide imageMaskEdge2" style="--art:261px;--focus:50%"><img src="9.webp" alt="L’espadon apparaît dans ta main à La Reliure."></div>
+<div id="craie" class="wide panorama imageMaskEdge2" style="--art:287px;--focus:50%"><img src="9.webp" alt="L’espadon apparaît dans ta main à La Reliure."></div>
 
 {{wide
 ##### Eltabbar · Ces derniers jours
@@ -431,7 +459,7 @@ Il s’est essuyé les doigts sur son tablier avant de te rendre ton billet.
 
 \page
 
-<div id="vacances" class="wide imageMaskEdge4" style="--art:310px;--focus:50%"><img src="10.webp" alt="Miren et Olek regardent la chandelle du milieu s’allumer."></div>
+<div id="vacances" class="wide panorama imageMaskEdge4" style="--art:282px;--focus:50%"><img src="10.webp" alt="Miren et Olek regardent la chandelle du milieu s’allumer."></div>
 
 {{wide
 ##### Tour de l’Arcane · Premier matin de vacances
@@ -439,7 +467,7 @@ Il s’est essuyé les doigts sur son tablier avant de te rendre ton billet.
 
 # La dernière chandelle
 
-Voilà un an que tu portes la robe blanche. Ce matin, personne n’a sonné la cloche des cours. Tu trouves pourtant Miren et Olek dans la salle d’étude. Sur la table, Olek a disposé trois bouts de chandelle dans des coquetiers. Entre les trois, Miren a posé son cahier ouvert.
+Voilà un an que tu portes la robe bleu nuit de la Tour. Ce matin, personne n’a sonné la cloche des cours. Tu trouves pourtant Miren et Olek dans la salle d’étude. Sur la table, Olek a disposé trois bouts de chandelle dans des coquetiers. Entre les trois, Miren a posé son cahier ouvert.
 
 <p class="replique">— Celle du milieu, dit-elle. Et cette fois, essaie de me laisser mes notes.</p>
 
@@ -463,7 +491,7 @@ Si la magie est à l’œuvre, trouvez-en la source et rapportez-la intacte. Dam
 Si vous trouvez quelque chose, livrez-le à l’atelier du Potier.
 }}
 
-Tu relis la dernière ligne. Sur ta manche blanche, il reste une petite trace de suie. Tu la frottes du pouce avant de replier la lettre.
+Tu relis la dernière ligne. Sur ta manche bleue, il reste une petite trace de suie. Tu la frottes du pouce avant de replier la lettre.
 
 <div class="wide"></div>
 
@@ -471,7 +499,7 @@ Tu relis la dernière ligne. Sur ta manche blanche, il reste une petite trace de
 
 \page
 
-<div id="depart" class="wide bas imageMaskEdge1" style="--art:337px;--focus:50%"><img src="11.webp" alt="Dorna et toi à La Reliure, la veille du départ."></div>
+<div id="preparatifs" class="wide bas imageMaskEdge1" style="--art:353px;--focus:0%"><img src="11.webp" alt="Dorna et toi à La Reliure, la veille du départ."></div>
 
 {{wide
 ##### La Reliure · 1er Mirtul
@@ -509,7 +537,7 @@ Dorna prend son crayon et raye ton nom sur la feuille des tournées. Tu lui dema
 
 \page
 
-<div id="suite-14" class="wide imageMaskEdge3" style="--art:277px;--focus:50%"><img src="12.webp" alt="La toile, le fil et les provisions de la route."></div>
+<div id="depart" class="wide imageMaskEdge3" style="--art:270px;--focus:50%"><img src="12.webp" alt="La toile, le fil et les provisions de la route."></div>
 
 {{wide
 ##### Eltabbar · Avant le départ pour Pont-des-Aulnes
@@ -543,7 +571,7 @@ Avant de te coucher, tu ranges l’espadon dans le coffre de ta chambre et tu to
 
 \page
 
-<div id="voyage" class="wide imageMaskEdge5" style="--art:315px;--focus:50%"><img src="13.webp" alt="La caravane entre le lac et le Second Escarpement."></div>
+<div id="voyage" class="wide panorama imageMaskEdge5" style="--art:287px;--focus:50%"><img src="13.webp" alt="Au-delà des barges, les quartiers de Keluthar s’étagent sur la colline au-dessus des quais et des remparts."></div>
 
 {{wide
 ##### Du 2 au 5 Mirtul · Le lac Thaylambar
@@ -585,7 +613,7 @@ Le 5 au soir, à Keluthar, tu descends au bord de l’eau. Loin au sud, une aver
 
 \page
 
-<div id="suite-16" class="wide bas imageMaskEdge2" style="--art:485px;--focus:50%"><img src="14.webp" alt="À la halte de midi, tu gardes un œil sur le puits."></div>
+<div id="suite-16" class="wide panorama bas imageMaskEdge2" style="--art:306px;--focus:50%"><img src="14.webp" alt="À la halte de midi, tu gardes un œil sur le puits."></div>
 
 {{wide
 ##### Du 6 au 10 Mirtul · De Delhumide à Denzar
@@ -611,7 +639,7 @@ Le 10 Mirtul, tu arrives à Denzar, sur la rivière Gauros. Les muletiers décha
 
 \page
 
-<div id="suite-17" class="wide imageMaskEdge4" style="--art:505px;--focus:50%"><img src="pont-des-aulnes.webp" alt="Pont-des-Aulnes au bout du sentier."></div>
+<div id="suite-17" class="wide imageMaskEdge4" style="--art:459px;--focus:50%"><img src="pont-des-aulnes.webp" alt="À la suite des muletiers, tu découvres le pont de bois et la maison au toit rouge sur l’autre rive."></div>
 
 {{wide
 ##### Les 11 et 12 Mirtul · Les marches de Gauros
@@ -621,9 +649,9 @@ Le 10 Mirtul, tu arrives à Denzar, sur la rivière Gauros. Les muletiers décha
 
 Le sentier se rétrécit à mesure que vous montez dans les contreforts des monts du Levant. Pour laisser passer les mules qui redescendent chargées de minerai, il faut parfois se ranger contre la roche. Quand tu t’arrêtes pour examiner une empreinte dans la boue, la femme te rappelle. Elle veut gagner le relais avant la nuit. Dans ces collines, les gnolls connaissent aussi les heures de passage des convois.
 
-Au relais, le soir du 11, tu déplies le bordereau sur lequel le muletier t’avait dessiné le lac. Avec ton bout de craie, tu ajoutes le puits, les falaises et, au bord de l’eau, une toute petite silhouette en robe blanche. Tu as hâte de montrer à tes parents tout le chemin que tu as fait.
+Au relais, le soir du 11, tu déplies le bordereau sur lequel le muletier t’avait dessiné le lac. Avec ton bout de craie, tu ajoutes le puits, les falaises et, au bord de l’eau, une toute petite silhouette au crâne rond, avec ta sacoche en bandoulière. Du doigt, tu refais le chemin en sens inverse jusqu’à Eltabbar. Tu souris. Tu as fait tout ça à pied.
 
-Tu te demandes combien de temps il te faudra pour leur raconter ces vacances sans sortir de la salle d’étude.
+« Je reste à la Tour. » Tu revois ta mère rayer ton nom de la feuille des tournées. Tu aurais aimé lui montrer le dessin. Tu le replies et le glisses au fond de ta sacoche.
 
 Le 12 à l’aube, assis sur le banc du relais, tu ouvres ta dernière ration. À côté de toi, une cuillère tinte contre un bol. Tu poses la main sur ton genou.
 
@@ -638,12 +666,26 @@ Une heure de descente et tu arrives à Pont-des-Aulnes. Devant toi, les premiers
 \page
 
 {{wide
-##### Lexique · Carnet d’Eltabbar
+##### Repères · Du lavoir à la Tour
 }}
 
 <span id="lexique"></span>
 
-# Les personnages
+# Lexique des noms et des lieux
+
+{{wide
+### Ton premier voyage
+
+| Mirtul | Étape | Page |
+|:---|:---|:---:|
+| 1er | À La Reliure, tu annonces tes révisions. | [13](#p13) |
+| 2 | Tu quittes Eltabbar avec les muletiers. | [15](#p15) |
+| 5 | Tu longes le lac jusqu’à Keluthar. | [15](#p15) |
+| 6 au 10 | Tu traverses Delhumide et rejoins Denzar. | [16](#p16) |
+| 11 et 12 | Tu passes la nuit au relais et descends au pont. | [17](#p17) |
+}}
+
+### Les personnages
 
 #### Boro
 
@@ -673,6 +715,8 @@ Lavandière de l’impasse des Cuves et mère d’Iva. Chez les Savel, la vieill
 
 Ta camarade de paillasse à la Tour, fille d’une copiste. Elle révise en expliquant les leçons aux autres. C’est elle qui t’a fait remarquer l’ombre du muguet.
 
+\column
+
 #### Olek
 
 Ton camarade de paillasse. Il chante dans la chorale de la Tour et retient les formules en les mettant en musique.
@@ -700,7 +744,7 @@ Ton père. Il recoud les livres à la boutique familiale. C’est lui qui t’a 
 \page
 
 {{wide
-##### Lexique · Carnet d’Eltabbar
+##### Lexique · D’Eltabbar à Gauros
 }}
 
 # Les lieux
@@ -740,6 +784,8 @@ Ta halte du 5 Mirtul, sur la rive nord-ouest du lac.
 #### Lac Thaylambar
 
 Le lac qui borde Eltabbar. Tu en as longé les rives ouest et nord.
+
+\column
 
 #### Maison à l’oreille fendue
 
