@@ -85,8 +85,9 @@
 <a href="#p7"><span>Les frais de port</span><span>7</span></a>
 <a href="#p8"><span>La petite porte</span><span>8</span></a>
 <a href="#p9"><span>Quelques-uns seulement</span><span>9</span></a>
-<a href="#p10"><span>La lettre du Raton</span><span>10</span></a>
-<a href="#p11"><span>Lexique des noms et des lieux</span><span>11</span></a></div>
+<a href="#p10"><span>La lettre et les frais de voyage</span><span>10</span></a>
+<a href="#p11"><span>La part de l’écuyer</span><span>11</span></a>
+<a href="#p12"><span>Lexique des noms et des lieux</span><span>12</span></a></div>
 }}
 
 \page
@@ -404,7 +405,7 @@ Tu ouvres ton cahier.
 
 <p class="replique">« Depuis, je préfère piller une tombe moi-même plutôt que de laisser ses trésors tomber entre de mauvaises mains. Ici, à Thay, on ne fait pas dans le détail. »</p>
 
-Il te tend une lettre cachetée. Au dos, tu lis un nom. *Le Raton*.
+Il te tend une lettre cachetée. Le pli ne porte aucun nom.
 
 <p class="replique">« Un dernier service, mon garçon. Essaie de travailler pour les gens qui m’ont écrit. Ils ont de bonnes pistes. Il leur manque un explorateur. »</p>
 
@@ -433,14 +434,17 @@ Miette lui tient le bout du doigt à deux mains.
 <div><a class="footnote" href="#p2">La petite porte • Sommaire</a></div>
 
 \page
-<div class="wide imageMaskEdge3" style="--art:395px;--focus:50%"><img src="pont-des-aulnes.webp" alt="Pont-des-Aulnes, le lavoir au bord de l’eau et la grande maison au toit rouge."></div>
+<div class="wide imageMaskEdge2" style="--art:280px;--focus:47%"><img src="lettre.webp" alt="Miette se penche entre les barreaux de son médaillon pour lire la lettre avec toi."></div>
 
-{{wide,font-size:18px,max-width:30em,margin:auto
-# La lettre du Raton
+{{wide
+##### Eltabbar · Dix-neuf ans · Avant le départ
+}}
 
-De retour dans ta chambre, tu brises le cachet. Miette s’accroche aux barreaux pour lire avec toi.
+# La lettre et les frais de voyage
 
-{{descriptive,font-size:15.5px
+Dans ta chambre, tu brises le cachet. Miette s’accroche aux barreaux pour lire avec toi. Tu cherches d’abord la signature au bas de la feuille. Il n’y en a pas.
+
+{{descriptive,font-size:1em
 Monsieur,
 
 Le **12 Mirtul** au matin, rendez-vous à **Pont-des-Aulnes**, dans les Marches de Gauros. Demandez à voir **Yelena Voss**. Elle habite la grande maison au toit rouge, au-dessus du lavoir.
@@ -451,11 +455,92 @@ Gardez le silence sur cette mission, y compris devant dame Voss.
 
 À votre retour à **Eltabbar**, voici où me faire parvenir l’objet.
 
-**Le Raton**<br>**7, ruelle des Trois-Dés**<br>**Eltabbar**
+<div style="margin:.6em 0 .6em 2em">Le Raton<br>7, ruelle des Trois-Dés<br>Eltabbar</div>
 
 Le réceptionniste vous attendra au comptoir. Donnez-lui le paquet et demandez un reçu. Je vous conseille de le garder jusqu’à ce que vous ayez touché votre argent.
 }}
+
+
+Le soir même, tu remontes chez le maître avec ton cahier. Il a fait deux fouilles dans les Marches de Gauros. Tu voudrais savoir comment il s’y est rendu.
+
+\column
+
+<p class="replique">« La première fois, à cheval. La seconde, en barge jusqu’à Keluthar. Après, à pied. »</p>
+
+<p class="replique">« Et le cheval ? »</p>
+
+<p class="replique">« Tu as bien le plan de la première fouille ? Regarde où j’ai trouvé l’entrée de la tombe. »</p>
+
+Tu retrouves le dessin. Au milieu d’un champ, les quatre jambes d’un cheval dépassent d’un trou.
+
+<p class="replique">« On l’a sorti ? »</p>
+
+<p class="replique">« Bien sûr. Il m’a fallu six hommes. Prends la barge. »</p>
+
+Sur les quais du quartier des Entrepôts, une batelière te propose une place jusqu’à Keluthar pour une pièce d’or. Départ le 3 Mirtul à l’aube.
+
+L’hiver dernier, tu as déchiffré le même nom sur un miroir et au dos de deux boucles d’oreilles. Silas a retrouvé une descendante de leur propriétaire. Elle lui a acheté le miroir quarante-huit pièces d’or et les boucles soixante-cinq.
+
+Ton dixième t’a rapporté onze pièces d’or et trois d’argent. Une fois la traversée payée, il t’en reste dix d’or et trois d’argent.
+
+À tes parents, tu dis que tu vas relever des inscriptions dans les Marches de Gauros pour le livre du maître. Olek veut savoir qui paie le voyage.
+
+<p class="replique">« Moi. »</p>
+
+Ton père repose sa fourchette.
+
+<p class="replique">« Il va falloir qu’on reparle de tes tarifs. »</p>
+
+<div class="wide"></div>
+
+<div><a class="footnote" href="#p2">La petite porte • Sommaire</a></div>
+
+\page
+<div class="wide imageMaskEdge3" style="--art:322px;--focus:45%"><img src="pont-des-aulnes.webp" style="object-position:18% 50%" alt="Sur la place, la lavandière au ruban bleu lève les yeux vers toi. Face à toi se dresse la maison au toit rouge de Yelena Voss."></div>
+
+{{wide
+##### Du 3 au 12 Mirtul · D’Eltabbar à Pont-des-Aulnes
 }}
+
+# La part de l’écuyer
+
+Le 3 au matin, Mara te rejoint sur le quai. Elle t’a préparé dix rations de voyage. Tu lui demandes comment tu vas faire tenir tout ça dans ton sac. Elle en retire ton deuxième encrier, deux livres et une paire de chaussures.
+
+<p class="replique">« Comme ça. »</p>
+
+En t’embrassant, elle te glisse encore un paquet dans la poche.
+
+Sur le lac Thaylambar, tu passes la première journée à dessiner Eltabbar vue du large. À la tombée du jour, tu ouvres le paquet de ta mère. Deux parts de gâteau aux figues.
+
+Tu poses le médaillon sur ton genou.
+
+<p class="replique">« D’habitude, je mange aussi la part de l’écuyer. »</p>
+
+Tu déposes une miette sur l’ongle de ton pouce. La fée regarde la miette, puis elle te regarde.
+
+<p class="replique">« Pardon. »</p>
+
+Tu lui présentes la part entière. À travers les barreaux, elle entreprend de dégager la plus grosse figue.
+
+Le 5 au soir, la barge accoste à Keluthar. Une marchande de laine cherche quelqu’un pour tenir son registre jusqu’à Denzar. En échange, tu dormiras chaque soir à l’abri avec ses gens.
+
+\column
+
+Le 6, vous longez à pied la rive nord du lac. Tu paies trois pièces d’argent au premier poste fiscal de Delhumide. Dans les pâturages, tu apprends à peser une toison et à déduire le poids de la ficelle. La marchande y tient beaucoup.
+
+Le 10, à Denzar, tu rejoins deux muletiers. Le 11, vous suivez la piste des mines jusqu’au relais des monts du Levant. Le soir, tu leur rédiges une réclamation. On leur a compté deux fois le passage du même chariot.
+
+Le 12 à l’aube, tu ouvres ta dernière ration. Machinalement, tu partages la figue en deux.
+
+Une heure de descente et tu aperçois Pont-des-Aulnes. Du haut du sentier, tu dessines le pont de bois, le lavoir sur l’autre rive et la grande maison au toit rouge juste au-dessus.
+
+Tu fermes les yeux. Comment vas-tu décrire ça au maître ? Tu entends les sabots sur les planches, le torrent sous le pont et, par moments, le claquement d’un battoir. Tu notes les trois bruits dans la marge.
+
+Au péage, un des muletiers paie ton passage pour te remercier de la lettre. **Il te reste dix pièces d’or.**
+
+Tu traverses le pont. Au lavoir, une femme enroule un ruban mouillé autour de son poing. Elle lève les yeux vers toi.
+
+<div class="wide"></div>
 
 <div><a class="footnote" href="#p2">La petite porte • Sommaire</a></div>
 
@@ -474,7 +559,8 @@ Le réceptionniste vous attendra au comptoir. Donnez-lui le paquet et demandez u
 | 17 ans | Tes deux premières pièces d’argent | [7](#p7) |
 | 19 ans | Les trois clochettes d’ombre | [8](#p8) |
 | 19 ans | Les aveux du maître et le médaillon | [9](#p9) |
-| 19 ans | Les instructions du Raton | [10](#p10) |
+| 19 ans | La lettre et les frais de voyage | [10](#p10) |
+| 19 ans | La traversée du lac et la route des mines | [11](#p11) |
 }}
 
 ### Ta famille
@@ -521,6 +607,14 @@ L’auberge que tes parents ouvraient pour toi, les soirs de réception, derriè
 
 La ville où le maître possède une seconde maison. Il s’y rend de temps en temps pour voir comment marchent les affaires de Silas.
 
+#### Keluthar
+
+Tu y as débarqué le 5 Mirtul, après trois jours sur le lac Thaylambar.
+
+#### Denzar
+
+Village de Gauros où tu as quitté la marchande de laine pour suivre la piste des mines.
+
 #### Pont-des-Aulnes
 
 Le hameau des Marches de Gauros où tu dois rencontrer Yelena Voss le 12 Mirtul au matin.
@@ -529,7 +623,7 @@ Le hameau des Marches de Gauros où tu dois rencontrer Yelena Voss le 12 Mirtul 
 
 #### Le Raton
 
-Son nom figure au dos de la lettre. À Eltabbar, le réceptionniste du 7, ruelle des Trois-Dés, doit prendre livraison de l’artefact en son nom.
+Le destinataire du paquet au 7, ruelle des Trois-Dés, à Eltabbar. Seule l’adresse de livraison porte ce nom. Garde le reçu jusqu’au paiement.
 
 #### Miette
 

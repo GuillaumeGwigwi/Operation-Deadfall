@@ -14,8 +14,16 @@ Si le garçon voit l’ombre de l’espadon à la lumière d’une lampe, décri
 
 ## La lettre du Raton (p. 10)
 
-Le Raton sert de relais aux Neuf Plumes. Le maître a travaillé trente ans pour elles. Le jeune homme ne connaît que le surnom de son correspondant, le risque qu’il court en parlant et les consignes de la lettre. Il ignore qui emploie les autres personnages. La remise du médaillon ne vaut pas acceptation du pacte.
+Le [pli remis au joueur](../../../table_imports/cavernes-du-chaos/images/lettres/lettre-du-raton.png) est cacheté, sans nom au dos ni signature. « Le Raton » figure uniquement dans l’adresse de livraison. Ne pas présenter ce nom comme une preuve de l’identité de l’auteur.
+
+Le Raton sert de relais aux Neuf Plumes. Le maître a travaillé trente ans pour elles. Le jeune homme ne connaît que le surnom du destinataire du paquet, le risque qu’il court en parlant et les consignes de la lettre. Il ignore qui emploie les autres personnages. La remise du médaillon ne vaut pas acceptation du pacte.
 
 Le 12 Mirtul 1483 CV au matin, il vient à Pont-des-Aulnes interroger Yelena Voss sur le ravin. Elle ne doit rien apprendre de sa mission. Il ignore la nature de l’artefact. S’il le rapporte intact au 7, ruelle des Trois-Dés à Eltabbar, le réceptionniste prend le paquet au nom du Raton et lui remet un reçu. Le Raton n’a pas promis de le recevoir en personne.
 
 Voir [le suivi des trois missions](continuite-cavernes-mj.md) pour les remises concurrentes.
+
+## La part de l’écuyer (p. 11)
+
+Pour expliquer son absence, il a parlé de relevés pour le livre du maître. Mara lui donne dix rations du 3 au 12 Mirtul inclus. La traversée du lac Thaylambar en barge du 3 au 5 est un choix de campagne. À partir de Keluthar, reprendre les [distances du carnet du goliath](carnet-goliath-mj.md) pour les étapes à pied. Il tient le registre d’une marchande de laine en échange du gîte jusqu’à Denzar le 10. Les muletiers le conduisent au relais le 11, puis à Pont-des-Aulnes le 12 au matin. Commencer au lavoir, juste avant la question de la femme au ruban. Aucun compagnon ne lui a encore été présenté.
+
+Silas lui a versé (48 + 65) ÷ 10 = 11 po et 3 pa. Retirer 1 po pour la traversée et 3 pa au poste fiscal de Delhumide. Un muletier règle le péage du pont en échange d’un courrier. Il reste 10 po à l’arrivée. La traversée et les ventes sont propres à ce récit. Le retour reste à financer.

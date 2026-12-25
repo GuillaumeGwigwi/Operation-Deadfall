@@ -30,7 +30,7 @@ Laisser partir le contact avant d’ouvrir la scène commune. Yelena demande des
 
 ### Pour le fils des intendants, avant le lavoir
 
-La lettre du Raton (p. 10 de *La petite porte*) fixe la mission présentée p. 4 des *Cavernes*. Elle lui demande de rencontrer Yelena Voss à Pont-des-Aulnes le 12 Mirtul au matin, sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar, au réceptionniste du 7, ruelle des Trois-Dés, et demander un reçu au nom du Raton.
+La lettre non signée (p. 10 de *La petite porte*) fixe la mission présentée p. 4 des *Cavernes*. Elle lui demande de rencontrer Yelena Voss à Pont-des-Aulnes le 12 Mirtul au matin, sans lui révéler sa mission. Il doit rapporter l’artefact intact à Eltabbar, au réceptionniste du 7, ruelle des Trois-Dés, et demander un reçu. Le nom du Raton figure uniquement dans l’adresse du destinataire. Le jeune homme rejoint le lavoir après avoir franchi le pont avec les muletiers (p. 11).
 
 Suivre les trois destinations p. 41. À Eltabbar, distinguer la collecte à l’atelier d’Azkar, la remise à l’atelier du Potier et la livraison au comptoir du Raton. Seul le comptoir délivre le reçu du Raton. L’ancien pesage sert de poste de guet pendant le raid.
 
