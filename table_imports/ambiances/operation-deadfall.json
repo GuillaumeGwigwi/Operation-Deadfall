@@ -1,0 +1,639 @@
+{
+  "v": 1,
+  "blocks": [],
+  "categoryOrder": [
+    "scenes",
+    "amb",
+    "fx"
+  ],
+  "cats": [
+    {
+      "id": "od-pont",
+      "name": "Pont-des-Aulnes"
+    },
+    {
+      "id": "od-cavernes",
+      "name": "Cavernes du Chaos"
+    },
+    {
+      "id": "od-action",
+      "name": "Affrontements"
+    },
+    {
+      "id": "od-retour",
+      "name": "Repos et conséquences"
+    },
+    {
+      "id": "od-alaor",
+      "name": "Alaor"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "od-lavoir",
+      "name": "Au lavoir",
+      "cat": "od-pont",
+      "tracks": [
+        {
+          "id": "od-lavoir-jyYnGLh5vL0",
+          "name": "Peaceful Village · Bardify",
+          "vid": "jyYnGLh5vL0",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-lavoir-Wb37MB07xyc",
+          "name": "Peaceful Town · Bardify",
+          "vid": "Wb37MB07xyc",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-eau"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-enquete",
+      "name": "Les six derniers jours",
+      "cat": "od-pont",
+      "tracks": [
+        {
+          "id": "od-enquete-7wBzL62Va1k",
+          "name": "Investigating a Mystery · Bardify",
+          "vid": "7wBzL62Va1k",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-enquete-2m5QCnQV70k",
+          "name": "Midnight Library · Bardify",
+          "vid": "2m5QCnQV70k",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-village"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-voss",
+      "name": "Chez la Mage Rouge",
+      "cat": "od-pont",
+      "tracks": [
+        {
+          "id": "od-voss-2vjrhUcNy8k",
+          "name": "Wizard Tower · Bardify",
+          "vid": "2vjrhUcNy8k",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-voss-2m5QCnQV70k",
+          "name": "Midnight Library · Bardify",
+          "vid": "2m5QCnQV70k",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-feu"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-salle",
+      "name": "La salle commune",
+      "cat": "od-pont",
+      "tracks": [
+        {
+          "id": "od-salle-HH8pp-RifzY",
+          "name": "The Wandering Bard Tavern · Bardify",
+          "vid": "HH8pp-RifzY",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-salle-JvAAj5vFMwY",
+          "name": "Tavern Concert · Bardify",
+          "vid": "JvAAj5vFMwY",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-salle-JyyQlYRqvRs",
+          "name": "Tavern Dance · Bardify",
+          "vid": "JyyQlYRqvRs",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-auberge"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-route",
+      "name": "La route des mines",
+      "cat": "od-pont",
+      "tracks": [
+        {
+          "id": "od-route-bLZApMsorjA",
+          "name": "Wilderness Travel · Bardify",
+          "vid": "bLZApMsorjA",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-route-4Y6n-1XQSfE",
+          "name": "Mysterious Forest · Bardify",
+          "vid": "4Y6n-1XQSfE",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-bois"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-ravin",
+      "name": "Le ravin",
+      "cat": "od-cavernes",
+      "tracks": [
+        {
+          "id": "od-ravin-EApZmmYg_oQ",
+          "name": "Suspense · Bardify",
+          "vid": "EApZmmYg_oQ",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-ravin-4Y6n-1XQSfE",
+          "name": "Mysterious Forest · Bardify",
+          "vid": "4Y6n-1XQSfE",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-vent"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-galeries",
+      "name": "À la torche",
+      "cat": "od-cavernes",
+      "tracks": [
+        {
+          "id": "od-galeries-LAO0LoXDQLs",
+          "name": "Spooky Cave · Bardify",
+          "vid": "LAO0LoXDQLs",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-galeries-KZNoPUbaVnk",
+          "name": "Creepy Dungeon · Bardify",
+          "vid": "KZNoPUbaVnk",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-grotte"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-poste",
+      "name": "Le poste inondé",
+      "cat": "od-cavernes",
+      "tracks": [
+        {
+          "id": "od-poste-KZNoPUbaVnk",
+          "name": "Creepy Dungeon · Bardify",
+          "vid": "KZNoPUbaVnk",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-poste-EApZmmYg_oQ",
+          "name": "Suspense · Bardify",
+          "vid": "EApZmmYg_oQ",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-gouttes"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-fete",
+      "name": "Derrière la tenture",
+      "cat": "od-cavernes",
+      "tracks": [
+        {
+          "id": "od-fete-JyyQlYRqvRs",
+          "name": "Tavern Dance · Bardify",
+          "vid": "JyyQlYRqvRs",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-fete-HH8pp-RifzY",
+          "name": "The Wandering Bard Tavern · Bardify",
+          "vid": "HH8pp-RifzY",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-auberge"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-labyrinthe",
+      "name": "Les détours",
+      "cat": "od-cavernes",
+      "tracks": [
+        {
+          "id": "od-labyrinthe-fHnpVIW7Qx0",
+          "name": "Dark Castle · Bardify",
+          "vid": "fHnpVIW7Qx0",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-labyrinthe-KZNoPUbaVnk",
+          "name": "Creepy Dungeon · Bardify",
+          "vid": "KZNoPUbaVnk",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-grotte"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-sanctuaire",
+      "name": "Sous les voûtes",
+      "cat": "od-cavernes",
+      "tracks": [
+        {
+          "id": "od-sanctuaire-5Y7oXb_Vmsc",
+          "name": "Dark Ritual · Bardify",
+          "vid": "5Y7oXb_Vmsc",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-sanctuaire-KU5EzBErrZ4",
+          "name": "Ancient Evil Awakens · Bardify",
+          "vid": "KU5EzBErrZ4",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-gouttes"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-combat",
+      "name": "Escarmouche",
+      "cat": "od-action",
+      "tracks": [
+        {
+          "id": "od-combat-8Q7cioftmKs",
+          "name": "Ambush! · Bardify",
+          "vid": "8Q7cioftmKs",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-combat-sd1Otp7s1Fk",
+          "name": "Surprise! · Bardify",
+          "vid": "sd1Otp7s1Fk",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [],
+      "shuffle": false
+    },
+    {
+      "id": "od-raid",
+      "name": "Le pont sous attaque",
+      "cat": "od-action",
+      "tracks": [
+        {
+          "id": "od-raid-5TeUMQ37m0g",
+          "name": "Assault of Tenacity · Bardify",
+          "vid": "5TeUMQ37m0g",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-raid-8Q7cioftmKs",
+          "name": "Ambush! · Bardify",
+          "vid": "8Q7cioftmKs",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-vent"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-boss",
+      "name": "Dernier rempart",
+      "cat": "od-action",
+      "tracks": [
+        {
+          "id": "od-boss-tBI63CPbW9c",
+          "name": "Dungeon Boss · Bardify",
+          "vid": "tBI63CPbW9c",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-boss-wz4gTbWZmq0",
+          "name": "The Last Fight · Bardify",
+          "vid": "wz4gTbWZmq0",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [],
+      "shuffle": false
+    },
+    {
+      "id": "od-repos",
+      "name": "Tour de garde",
+      "cat": "od-retour",
+      "tracks": [
+        {
+          "id": "od-repos-7T3SU4Ht1Yw",
+          "name": "Long Rest · Bardify",
+          "vid": "7T3SU4Ht1Yw",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-repos-6H2JbT4BRDU",
+          "name": "City Temple · Bardify",
+          "vid": "6H2JbT4BRDU",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-feu"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-pertes",
+      "name": "Les absents",
+      "cat": "od-retour",
+      "tracks": [
+        {
+          "id": "od-pertes-H14z_OGKPwM",
+          "name": "Cemetery · Bardify",
+          "vid": "H14z_OGKPwM",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-pertes-HNd7P7C-lWg",
+          "name": "Tragic Betrayal · Bardify",
+          "vid": "HNd7P7C-lWg",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-pluie"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-fin",
+      "name": "Retour aux Aulnes",
+      "cat": "od-retour",
+      "tracks": [
+        {
+          "id": "od-fin-S9FsrV72wGY",
+          "name": "The Adventure Ends · Bardify",
+          "vid": "S9FsrV72wGY",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-fin-jyYnGLh5vL0",
+          "name": "Peaceful Village · Bardify",
+          "vid": "jyYnGLh5vL0",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-eau"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-port",
+      "name": "Les quais d’Ala",
+      "cat": "od-alaor",
+      "tracks": [
+        {
+          "id": "od-port-XO1MC0BS3K4",
+          "name": "Seaside Town · Bardify",
+          "vid": "XO1MC0BS3K4",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-port-mq-tLRDdKjQ",
+          "name": "Nautical Wonders · Bardify",
+          "vid": "mq-tLRDdKjQ",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-mer"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "od-falaise",
+      "name": "Vers la falaise",
+      "cat": "od-alaor",
+      "tracks": [
+        {
+          "id": "od-falaise-Y4vSLXjxImY",
+          "name": "Sea Adventure · Bardify",
+          "vid": "Y4vSLXjxImY",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        },
+        {
+          "id": "od-falaise-mq-tLRDdKjQ",
+          "name": "Nautical Wonders · Bardify",
+          "vid": "mq-tLRDdKjQ",
+          "start": 0,
+          "dur": 0,
+          "vol": 45
+        }
+      ],
+      "amb": [
+        "od-mer"
+      ],
+      "shuffle": false
+    }
+  ],
+  "amb": [
+    {
+      "id": "od-eau",
+      "name": "Rivière et oiseaux",
+      "vid": "oOBZPXQGK_I",
+      "start": 0,
+      "dur": 0,
+      "vol": 12
+    },
+    {
+      "id": "od-village",
+      "name": "Vie du village",
+      "vid": "q9yaKpYS9qc",
+      "start": 0,
+      "dur": 0,
+      "vol": 10
+    },
+    {
+      "id": "od-auberge",
+      "name": "Brouhaha de taverne",
+      "vid": "WOtNqISrpyY",
+      "start": 0,
+      "dur": 0,
+      "vol": 9
+    },
+    {
+      "id": "od-feu",
+      "name": "Feu de bois",
+      "vid": "-2HE3cSo_F8",
+      "start": 0,
+      "dur": 0,
+      "vol": 12
+    },
+    {
+      "id": "od-bois",
+      "name": "Forêt",
+      "vid": "F8bYaMoQ2sM",
+      "start": 0,
+      "dur": 0,
+      "vol": 11
+    },
+    {
+      "id": "od-vent",
+      "name": "Vent des hauteurs",
+      "vid": "_8-m1VcYy58",
+      "start": 0,
+      "dur": 0,
+      "vol": 10
+    },
+    {
+      "id": "od-grotte",
+      "name": "Échos de caverne",
+      "vid": "OtfgXgclSxU",
+      "start": 0,
+      "dur": 0,
+      "vol": 11
+    },
+    {
+      "id": "od-gouttes",
+      "name": "Eau souterraine",
+      "vid": "BzO_8QLr3lI",
+      "start": 0,
+      "dur": 0,
+      "vol": 9
+    },
+    {
+      "id": "od-pluie",
+      "name": "Pluie sans tonnerre",
+      "vid": "x2DUx_HiY94",
+      "start": 0,
+      "dur": 0,
+      "vol": 11
+    },
+    {
+      "id": "od-mer",
+      "name": "Ressac",
+      "vid": "zY3w1v1k_I8",
+      "start": 0,
+      "dur": 0,
+      "vol": 12
+    }
+  ],
+  "fx": [],
+  "set": {
+    "master": 65,
+    "musicVol": 45,
+    "fade": 4,
+    "combat": "od-combat"
+  }
+}
