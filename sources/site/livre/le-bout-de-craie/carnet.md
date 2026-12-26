@@ -489,6 +489,8 @@ Le 12 Mirtul au matin, présentez-vous chez elle à Pont-des-Aulnes. Découvrez 
 Si la magie est à l’œuvre, trouvez-en la source et rapportez-la intacte. Dame Voss n’a pas à le savoir.
 
 Si vous trouvez quelque chose, livrez-le à l’atelier du Potier.
+
+Cette mission ne concerne que vous. Si sa véritable nature est révélée, je la tiendrai pour un échec, avec toutes les conséquences que cela implique.
 }}
 
 Tu relis la dernière ligne. Sur ta manche bleue, il reste une petite trace de suie. Tu la frottes du pouce avant de replier la lettre.

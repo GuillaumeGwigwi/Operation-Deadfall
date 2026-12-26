@@ -362,6 +362,8 @@ En rentrant à l’atelier, tu trouves l’enchanteresse assise sur le pas de ta
 
 {{descriptive
 Rends-toi dans les marches de Gauros. Le 12 Mirtul au matin, présente-toi sur le pont du hameau où vit Yelena Voss. Quelqu’un te demandera de vérifier un reçu. Cette personne te décrira l’objet que tu dois récupérer et te dira où le rapporter.
+
+Cette mission ne concerne que toi. Si sa véritable nature est révélée, elle sera considérée comme un échec, avec toutes les conséquences que cela implique.
 }}
 
 Tu tends le billet à l’enchanteresse.

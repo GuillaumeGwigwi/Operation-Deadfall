@@ -57,7 +57,7 @@ Remettre chaque lettre en privé. Jouer seul avec Azkar la rencontre du pont. R�
 | Il insiste pour garder un objet intact. | Il tient à le préserver. On peut lui demander pourquoi. | Son destinataire et son appartenance. |
 | Il quitte le groupe avec le chargement. | Quiconque le voit partir peut le suivre. | Le résultat de son entretien, sauf témoin. |
 
-Le contact du pont reste discret en public. Si un joueur se confie, lui demander ce qu’il dit et à qui. Après le rendez-vous, seul Azkar sait qu’il cherche une cloche. Aucun ne sait qu’ils ont le même commanditaire. Voir « Une seule relique » pour la remise.
+**La clause de secret.** Chaque mission est personnelle. Si sa véritable nature est révélée, elle échoue, même si l’objet est livré intact. Les personnages peuvent enquêter ensemble pour Yelena. Si un joueur se confie, lui demander ce qu’il dit et à qui. Le contact du pont reste discret en public. Après le rendez-vous, seul Azkar sait qu’il cherche une cloche. Aucun ne sait qu’ils ont le même commanditaire. Voir « Une seule relique » pour la remise.
 
 ## Au lavoir
 

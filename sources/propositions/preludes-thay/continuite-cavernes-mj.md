@@ -4,7 +4,7 @@
 
 Azkar Vyr et le fils de Varek et Dorna se connaissent de loin. Le goliath est membre des Neuf Plumes. Azkar travaille pour elles par l’intermédiaire de l’enchanteresse, sans soupçonner leur existence pendant tout le prélude. Le fils de Mara et d’Olek a reçu la lettre du Raton, un autre relais des Neuf Plumes. Les trois personnages ignorent qu’ils ont les mêmes commanditaires et le même objectif. Ne pas nommer les Plumes devant Azkar ou le jeune explorateur. Les noms du goliath et de l’explorateur restent au choix des joueurs.
 
-Remettre les lettres séparément. Jouer en privé la rencontre d’Azkar sur le pont.
+Remettre les lettres séparément. Jouer en privé la rencontre d’Azkar sur le pont. Les trois ordres sont personnels. Le billet d’Azkar et le croquis portent chacun l’avertissement. Si la véritable nature d’une mission est révélée, les commanditaires la tiennent pour un échec, même si l’objet est livré intact. Distinguer les recherches menées pour Yelena de l’objectif secret de chacun.
 
 ### La lettre du supérieur, pour le goliath seul
 
@@ -15,6 +15,8 @@ Remettre les lettres séparément. Jouer en privé la rencontre d’Azkar sur le
 > Si la magie est à l’œuvre, trouvez-en la source et rapportez-la intacte. Dame Voss n’a pas à le savoir.
 >
 > Si vous trouvez quelque chose, livrez-le à l’atelier du Potier.
+>
+> Cette mission ne concerne que vous. Si sa véritable nature est révélée, je la tiendrai pour un échec, avec toutes les conséquences que cela implique.
 
 La lettre ne confirme ni la présence de magie ni la nature de la source.
 
@@ -25,6 +27,8 @@ Le contact tend un reçu à vérifier. Remettre à Azkar seul [le croquis de la 
 > Rapportez cette cloche intacte à votre atelier, à Eltabbar. Quelqu’un viendra l’y chercher.
 >
 > Une fois votre mission accomplie, votre demande d’entrevue pour faire examiner votre candidature au rang de Mage rouge sera transmise.
+>
+> Cette mission ne concerne que vous. Si sa véritable nature est révélée, elle sera considérée comme un échec, avec toutes les conséquences que cela implique.
 
 Laisser partir le contact avant d’ouvrir la scène commune. Yelena demande des nouvelles de Vinx. Son offre donne à tout le groupe une raison d’enquêter.
 

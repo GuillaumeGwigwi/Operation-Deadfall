@@ -434,7 +434,7 @@ Miette lui tient le bout du doigt à deux mains.
 <div><a class="footnote" href="#p2">La petite porte • Sommaire</a></div>
 
 \page
-<div class="wide imageMaskEdge2" style="--art:280px;--focus:47%"><img src="lettre.webp" alt="Miette se penche entre les barreaux de son médaillon pour lire la lettre avec toi."></div>
+<div class="wide imageMaskEdge2" style="--art:242px;--focus:47%"><img src="lettre.webp" alt="Miette se penche entre les barreaux de son médaillon pour lire la lettre avec toi."></div>
 
 {{wide
 ##### Eltabbar · Dix-neuf ans · Avant le départ
@@ -453,6 +453,8 @@ Interrogez-la sur les troubles qui agitent le ravin. Nous avons de bonnes raison
 
 Gardez le silence sur cette mission, y compris devant dame Voss.
 
+Cette mission vous concerne, vous seul. Si sa véritable nature est révélée, nous la tiendrons pour un échec, avec toutes les conséquences que cela implique.
+
 À votre retour à **Eltabbar**, voici où me faire parvenir l’objet.
 
 <div style="margin:.6em 0 .6em 2em">Le Raton<br>7, ruelle des Trois-Dés<br>Eltabbar</div>
@@ -460,10 +462,9 @@ Gardez le silence sur cette mission, y compris devant dame Voss.
 Le réceptionniste vous attendra au comptoir. Donnez-lui le paquet et demandez un reçu. Je vous conseille de le garder jusqu’à ce que vous ayez touché votre argent.
 }}
 
+\column
 
 Le soir même, tu remontes chez le maître avec ton cahier. Il a fait deux fouilles dans les Marches de Gauros. Tu voudrais savoir comment il s’y est rendu.
-
-\column
 
 <p class="replique">« La première fois, à cheval. La seconde, en barge jusqu’à Keluthar. Après, à pied. »</p>
 
